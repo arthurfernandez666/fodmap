@@ -4,6 +4,8 @@ Petite appli web (PWA) pour voir en un coup d'œil quels aliments sont pauvres o
 
 > Outil indicatif, basé sur des sources publiques. Il ne remplace ni l'[app Monash FODMAP](https://www.monashfodmap.com/) ni un·e diététicien·ne.
 
+📄 Documentation complète du projet (démarche, choix, guide d'utilisation) : [docs/DOCUMENTATION.md](docs/DOCUMENTATION.md) · [PDF](docs/DOCUMENTATION.pdf). Pour régénérer le PDF : `python3 tools/md_to_pdf.py docs/DOCUMENTATION.md`.
+
 ## Fonctionnalités
 - Recherche tolérante aux fautes, aux accents et aux synonymes.
 - Feu tricolore par aliment : ✅ OK, ⚠️ Limité (portion max indiquée), ⛔ À éviter.
