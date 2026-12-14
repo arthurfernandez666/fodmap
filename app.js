@@ -157,10 +157,10 @@ function tokenScore(tok, words) {
     else if (w.startsWith(tok)) s = 80;
     else if (tok.length >= 3 && w.includes(tok)) s = 50;
     else if (tok.length >= 4) {
-      const max = tok.length >= 7 ? 2 : 1;
+      const max = tok.length >= 6 ? 2 : 1;
       const d = lev(st, sw, max);
-      if (d <= max) s = 40 - 12 * d;               // faute de frappe : 28 (1 lettre) ou 16 (2 lettres)
-      else if (w.length > tok.length) {
+      if (d <= max) s = d === 1 ? 70 : 45;         // faute de frappe sur le mot entier (1 ou 2 lettres)
+      else if (tok.length >= 5 && w.length > tok.length) {
         const dp = lev(tok, w.slice(0, tok.length), max);
         if (dp <= max) s = 30 - 12 * dp;            // début de mot avec faute
       }
@@ -183,7 +183,8 @@ function score(food, qn) {
   if (food.nameNorm === qn) total += 120;
   else if (food.nameNorm.startsWith(qn)) total += 60;
   else if (food.synNorm.some(s => s === qn)) total += 50;
-  return total;
+  total -= 3 * Math.max(0, food.keys.name.length - toks.length); // à égalité, le nom le plus court d'abord
+  return Math.max(1, total);
 }
 
 /* ---------- Données ---------- */

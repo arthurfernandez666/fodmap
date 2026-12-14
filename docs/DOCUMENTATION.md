@@ -369,3 +369,24 @@ Puis ouvrir http://localhost:8765.
 - Monash University, [importance des portions](https://monashfodmap.com/blog/serving-size-and-fodmaps-why-it-so-important/)
 - Monash University, [où trouve-t-on les FODMAP](https://www.monashfodmap.com/about-fodmap-and-ibs/high-and-low-fodmap-foods/)
 - Varney J. et al., 2017, [*FODMAPs: food composition, defining cutoff values and international application*](https://pubmed.ncbi.nlm.nih.gov/28244665/), Journal of Gastroenterology and Hepatology
+
+---
+
+## 10. Licence, contribution et page du projet
+
+Pour que l'outil puisse être réutilisé et amélioré par d'autres, le projet a été ouvert.
+
+| Question | Options proposées | Choix |
+|---|---|---|
+| Quelle licence libre ? | MIT pour le code + CC BY-SA pour les données ; MIT pour tout ; GPL-3.0 + CC BY-SA | ✅ MIT pour tout |
+| Que faire en plus pour que l'outil soit trouvé et utilisé ? | Réglages du dépôt ; captures d'écran ; guide de contribution ; balises de partage dans l'appli | ✅ Réglages du dépôt, captures d'écran, guide de contribution |
+
+Ce qui a été ajouté :
+
+- **`LICENSE`** : licence MIT. Le code et les données sont libres d'usage, de modification et de redistribution, à condition de conserver la mention de copyright.
+- **`README.md` (français) et `README.en.md` (anglais)** : présentation, captures d'écran, installation, données, contribution et section pour les développeurs. Les deux pages renvoient l'une vers l'autre. La version anglaise précise que l'interface est pour l'instant en français.
+- **`CONTRIBUTING.md`** (français et anglais) : comment signaler une correction ou modifier les données, et les règles à respecter (citer ses sources, ne pas copier de contenu protégé).
+- **Un formulaire « Corriger ou ajouter un aliment »** dans les issues GitHub, pour que n'importe qui puisse proposer une correction sans connaître Git.
+- **Les réglages du dépôt** : description, lien vers l'application et sujets (fodmap, ibs, pwa…), pour que le projet ressorte dans les recherches GitHub.
+
+En préparant les captures, le classement de la recherche a encore été amélioré : « pome » affiche maintenant « Pomme » en premier, une inversion de lettres (« avocta ») est reconnue, et à pertinence égale le nom le plus court passe devant. Le service worker contourne aussi le cache du navigateur, pour que les mises à jour arrivent sans délai.

@@ -1,7 +1,7 @@
 /* Service worker : met l'appli en cache pour un usage hors ligne.
    Stratégie « réseau d'abord » avec délai court : la dernière version est servie
    quand le réseau répond vite (< 2,5 s), sinon la copie en cache (hors ligne, réseau faible). */
-const VERSION = 'fodmap-v1';
+const VERSION = 'fodmap-v2';
 const ASSETS = [
   './',
   'index.html',
@@ -18,7 +18,7 @@ const ASSETS = [
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(ASSETS.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
@@ -34,7 +34,8 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
   e.respondWith((async () => {
     const cache = await caches.open(VERSION);
-    const network = fetch(req).then(res => {
+    // « no-cache » : revalide auprès du serveur (réponse 304 légère) au lieu de lire le cache HTTP.
+    const network = fetch(req, { cache: 'no-cache' }).then(res => {
       if (res.ok) cache.put(req, res.clone());
       return res;
     });

@@ -1,0 +1,42 @@
+name: "🥕 Corriger ou ajouter un aliment · Fix or add a food"
+description: "Une portion fausse, un aliment manquant, une note à améliorer · A wrong serving, a missing food, a note to improve"
+title: "[Aliment] "
+labels: ["données"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Chaque correction rend l'outil plus fiable pour tout le monde.
+        Thanks! Every correction makes the tool more reliable for everyone.
+  - type: dropdown
+    id: type
+    attributes:
+      label: "Type de demande · Request type"
+      options:
+        - "Corriger un aliment existant · Fix an existing food"
+        - "Ajouter un aliment · Add a food"
+        - "Ajouter une alternative ou une note · Add an alternative or a note"
+    validations:
+      required: true
+  - type: input
+    id: aliment
+    attributes:
+      label: "Aliment · Food"
+      placeholder: "ex. Avocat"
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: "Ce qui est faux ou manquant · What is wrong or missing"
+      description: "Portions, couleur (vert/orange/rouge), sous-groupes FODMAP… · Servings, rating, FODMAP subgroups…"
+      placeholder: "ex. Vert jusqu'à 30 g, rouge à 80 g (sorbitol)"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Source"
+      description: "App Monash, article, diététicien·ne… · Monash app, paper, dietitian…"
+    validations:
+      required: false
