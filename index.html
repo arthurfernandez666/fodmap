@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FODMAP — que puis-je manger ?</title>
+  <meta name="description" content="Retrouvez en un coup d'œil les aliments pauvres ou riches en FODMAP, avec les portions.">
+  <meta name="theme-color" content="#f6f7f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151816" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="FODMAP">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <h1 class="brand"><span class="brand-lights" aria-hidden="true"><i></i><i></i><i></i></span>FODMAP</h1>
+      <div class="top-actions">
+        <button class="icon-btn" id="btn-tol" type="button" aria-label="Mes tolérances">
+          <span aria-hidden="true">⚙️</span><span class="btn-label">Mes tolérances</span>
+          <span class="dot" id="tol-dot" hidden></span>
+        </button>
+        <button class="icon-btn" id="btn-help" type="button" aria-label="Aide">
+          <span aria-hidden="true">❓</span><span class="btn-label">Aide</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <span class="search-ico" aria-hidden="true">🔎</span>
+      <input id="search" type="search" placeholder="Rechercher un aliment…" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-label="Rechercher un aliment">
+      <button id="search-clear" class="search-clear" type="button" aria-label="Effacer" hidden>✕</button>
+    </div>
+
+    <div class="collapsible"><div class="collapsible-inner">
+      <div class="row controls">
+        <div class="segmented" role="radiogroup" aria-label="Taille de la base">
+          <button type="button" role="radio" data-base="1">Essentiel</button>
+          <button type="button" role="radio" data-base="2">Courant</button>
+          <button type="button" role="radio" data-base="3">Complet</button>
+        </div>
+      </div>
+      <div class="chips" id="light-chips" aria-label="Filtres rapides">
+        <button type="button" class="chip" data-light="v"><span class="pill v"></span>OK</button>
+        <button type="button" class="chip" data-light="o"><span class="pill o"></span>Limité</button>
+        <button type="button" class="chip" data-light="r"><span class="pill r"></span>À éviter</button>
+        <button type="button" class="chip" data-flag="fav">★ Favoris</button>
+        <button type="button" class="chip" data-flag="trap">⚠️ Pièges</button>
+        <select id="group-filter" class="chip" aria-label="Filtrer par sous-groupe FODMAP">
+          <option value="">Sous-groupe ▾</option>
+        </select>
+      </div>
+      <div class="chips cats" id="cat-chips" aria-label="Catégories"></div>
+    </div></div>
+
+  </header>
+
+  <main id="results" aria-live="polite"></main>
+
+  <footer class="foot">
+    <p>Outil indicatif, basé sur des sources publiques (notamment les travaux de l'université Monash). Il ne remplace ni l'<a href="https://www.monashfodmap.com/" target="_blank" rel="noopener">app Monash FODMAP</a> ni un·e diététicien·ne.</p>
+  </footer>
+
+  <!-- Fiche aliment -->
+  <dialog id="sheet" class="sheet" aria-labelledby="sheet-title">
+    <div class="sheet-inner" id="sheet-body"></div>
+  </dialog>
+
+  <!-- Tolérances -->
+  <dialog id="tol-sheet" class="sheet" aria-labelledby="tol-title">
+    <div class="sheet-inner">
+      <div class="sheet-head">
+        <h2 id="tol-title">Mes tolérances</h2>
+        <button type="button" class="close" data-close aria-label="Fermer">✕</button>
+      </div>
+      <p class="muted">Après la phase de réintroduction, cochez les sous-groupes que vous <strong>tolérez</strong>. Les aliments qui ne posent problème qu'à cause de ceux-ci passeront au vert, marqués « perso ».</p>
+      <div id="tol-list" class="tol-list"></div>
+      <button type="button" class="btn-secondary" id="tol-reset">Tout décocher (vue standard)</button>
+    </div>
+  </dialog>
+
+  <!-- Aide -->
+  <dialog id="help-sheet" class="sheet" aria-labelledby="help-title">
+    <div class="sheet-inner prose">
+      <div class="sheet-head">
+        <h2 id="help-title">Comment ça marche ?</h2>
+        <button type="button" class="close" data-close aria-label="Fermer">✕</button>
+      </div>
+      <h3>Les couleurs</h3>
+      <ul class="legend">
+        <li><span class="pill v"></span><strong>OK</strong> : pauvre en FODMAP à une portion normale.</li>
+        <li><span class="pill o"></span><strong>Limité</strong> : ok en petite quantité ; la portion maximale est indiquée.</li>
+        <li><span class="pill r"></span><strong>À éviter</strong> : riche en FODMAP, même en petite portion.</li>
+      </ul>
+      <h3>La portion compte</h3>
+      <p>Un même aliment peut être vert à 30 g et rouge à 80 g. Touchez un aliment pour voir le détail des portions.</p>
+      <h3>L'effet cumulatif</h3>
+      <p>Plusieurs aliments « verts » qui contiennent le même FODMAP, dans un même repas, peuvent s'additionner. Espacez les repas de 3 à 4 heures.</p>
+      <h3>Les 6 sous-groupes</h3>
+      <ul id="help-groups"></ul>
+      <h3>Les 3 phases du régime</h3>
+      <ol>
+        <li><strong>Élimination</strong> (2 à 6 semaines) : on évite tout ce qui est orange ou rouge.</li>
+        <li><strong>Réintroduction</strong> : on teste un sous-groupe à la fois (filtre « Tous FODMAP »).</li>
+        <li><strong>Personnalisation</strong> : on réintègre ce qu'on tolère (bouton « Mes tolérances »).</li>
+      </ol>
+      <h3>La base</h3>
+      <p><strong>Essentiel</strong> : les aliments du quotidien. <strong>Courant</strong> : la base recommandée. <strong>Complet</strong> : ajoute plats et produits transformés, avec davantage d'estimations.</p>
+      <p>Les fiches marquées <em>confiance moyenne</em> ou <em>estimation</em> sont à vérifier dans l'app Monash.</p>
+      <h3>Installer sur son téléphone</h3>
+      <p><strong>iPhone</strong> : dans Safari, bouton Partager puis « Sur l'écran d'accueil ».<br><strong>Android</strong> : menu ⋮ de Chrome puis « Installer l'application ».<br>L'outil fonctionne ensuite hors ligne.</p>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

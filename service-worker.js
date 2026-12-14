@@ -1,0 +1,46 @@
+/* Service worker : met l'appli en cache pour un usage hors ligne.
+   Stratégie « réseau d'abord » avec délai court : la dernière version est servie
+   quand le réseau répond vite (< 2,5 s), sinon la copie en cache (hors ligne, réseau faible). */
+const VERSION = 'fodmap-v1';
+const ASSETS = [
+  './',
+  'index.html',
+  'styles.css',
+  'app.js',
+  'manifest.webmanifest',
+  'data/niveau-1.txt',
+  'data/niveau-2.txt',
+  'data/niveau-3.txt',
+  'icons/icon.svg',
+  'icons/icon-192.png',
+  'icons/icon-512.png',
+  'icons/apple-touch-icon.png',
+];
+
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', e => {
+  e.waitUntil(
+    caches.keys()
+      .then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k))))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', e => {
+  const req = e.request;
+  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  e.respondWith((async () => {
+    const cache = await caches.open(VERSION);
+    const network = fetch(req).then(res => {
+      if (res.ok) cache.put(req, res.clone());
+      return res;
+    });
+    const cached = await cache.match(req, { ignoreSearch: true });
+    if (!cached) return network;
+    const timeout = new Promise(resolve => setTimeout(() => resolve(cached), 2500));
+    return Promise.race([network.catch(() => cached), timeout]);
+  })());
+});

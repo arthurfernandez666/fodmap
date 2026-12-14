@@ -1,0 +1,126 @@
+# ============================================================
+# Base FODMAP — NIVEAU 2 : COURANT (complète le niveau 1)
+# Même format que niveau-1.txt
+# ============================================================
+
+@ legumes
+Pak choï | 🥬 | à volonté=v | syn: bok choy, chou chinois, pak choi
+Chou blanc | 🥬 | 75 g=v ; 500 g=r:sor | syn: chou, chou vert | ?
+Chou rouge | 🥬 | 75 g=v ; 150 g=o:fru | ?
+Chou kale | 🥬 | à volonté=v | syn: kale, chou frisé
+Choux de Bruxelles | 🥬 | 2 choux (38 g)=v ; 6 choux (114 g)=r:fru | syn: chou de Bruxelles
+Roquette | 🥬 | à volonté=v
+Mâche | 🥬 | à volonté=v | ?
+Blette | 🥬 | 75 g=v | syn: bette, blettes, côte de blette | ?
+Navet | 🥕 | à volonté=v | syn: navets, rutabaga
+Topinambour | 🥔 | 75 g=r:fru | syn: topinambours | alt: Pomme de terre, Panais
+Pousses de soja | 🌱 | à volonté=v | syn: germes de soja, haricots mungo
+Pois mange-tout | 🫛 | 5 cosses (16 g)=v ; 75 g=r:man,fru | syn: mange-tout | ?
+Poivron vert | 🫑 | 75 g=v | ?
+Piment | 🌶️ | 28 g=v | syn: piment rouge, piment vert
+Betterave | 🟣 | 20 g (2 tranches)=v ; 75 g=r:gos,fru | syn: betteraves | ?
+Artichaut | 🌿 | 1 cœur=r:fru | syn: artichauts | alt: Cœurs d'artichaut (conserve) | ?
+Cœurs d'artichaut (conserve) | 🌿 | 75 g=v | syn: artichaut en bocal | ??
+Échalote | 🧅 | 1 c. à s. hachée (10 g)=r:fru | syn: échalotes | alt: Ciboule (partie verte), Ciboulette | !
+Pleurote | 🍄 | 75 g=v | syn: pleurotes, champignon pleurote
+Champignons en conserve | 🍄 | 75 g=v | syn: champignons de Paris en conserve | note: Le mannitol passe en partie dans le liquide : égoutter et rincer. | ?
+
+@ fruits
+Pamplemousse | 🍊 | 80 g (1/2 fruit)=v ; 160 g=r:fru | syn: pomelo | ?
+Raisins secs | 🍇 | 1 c. à s. (13 g)=v ; 30 g=r:fru | syn: raisin sec
+Dattes | 🌴 | 2 dattes (40 g)=r:fru | syn: datte, dattes medjool
+Figue | 🟣 | 1 figue fraîche (50 g)=r:fx,fru | syn: figues | ?
+Nectarine | 🍑 | 1 nectarine=r:sor | syn: nectarines, brugnon
+Prune | 🟣 | 1 prune=r:sor | syn: prunes, mirabelle, reine-claude
+Pruneaux | 🟣 | 2 pruneaux=r:sor,fru | syn: pruneau
+Mûres | 🫐 | 75 g=r:sor | syn: mûre
+Grenade | 🔴 | 45 g (1/4 tasse de grains)=v | syn: grains de grenade | ?
+Papaye | 🍈 | 140 g (1 tasse)=v
+Fruit de la passion | 🟣 | 2 fruits=v | syn: maracuja
+Rhubarbe | 🌿 | à volonté=v
+Litchi | ⚪ | 5 litchis=r:sor | syn: litchis, lychee | ?
+Canneberges séchées | 🔴 | 1 c. à s. (13 g)=v | syn: cranberries
+
+@ feculents
+Pain complet | 🍞 | 1 tranche=v ; 2 tranches=r:fru | syn: pain aux céréales | ?
+Pain de seigle | 🍞 | 1 tranche=r:fru | syn: seigle | alt: Pain au levain (épeautre)
+Pain au levain (blé blanc) | 🍞 | 2 tranches=v | syn: levain de blé | note: Vrai levain uniquement (fermentation longue). | ?
+Sarrasin | 🌾 | à volonté=v | syn: blé noir, kasha, galette de sarrasin
+Millet | 🌾 | à volonté=v
+Couscous | 🍚 | 40 g cuit=v ; 150 g cuit=r:fru | syn: semoule de blé | alt: Quinoa, Riz blanc | ?
+Boulgour | 🌾 | 45 g cuit=v ; 90 g cuit=r:fru | syn: bulgur | ?
+Galettes de riz | 🍘 | 2 galettes=v | syn: galette de riz soufflé
+Tortillas de maïs | 🌮 | 2 tortillas=v | syn: tortilla de maïs, tacos
+Nouilles de riz | 🍜 | à volonté=v | syn: vermicelles de riz, nouilles chinoises de riz
+
+@ proteines
+Agneau | 🍖 | à volonté=v | syn: gigot, côtelette
+Dinde | 🍗 | à volonté=v
+Thon en conserve | 🐟 | à volonté=v | syn: thon | note: Au naturel ou à l'huile ; éviter les sauces.
+Crevettes | 🦐 | à volonté=v | syn: crevette, gambas
+Tofu soyeux | 🍱 | 1/2 tasse (100 g)=r:gos | alt: Tofu ferme
+Tempeh | 🍱 | 100 g=v
+Jambon blanc | 🍖 | à volonté=v | syn: jambon | note: Vérifier l'étiquette (dextrose ok ; éviter oignon, ail, lactose ajoutés).
+Saucisse | 🌭 | 1 saucisse=r:fru | syn: saucisses, chipolata, merguez, saucisse de Toulouse | note: Contient très souvent ail, oignon ou chapelure. Cherchez une liste d'ingrédients simple. | ! ?
+
+@ laitiers
+Cheddar | 🧀 | 40 g=v
+Feta | 🧀 | 40 g=v | syn: féta
+Fromage de chèvre | 🧀 | 40 g=v | syn: chèvre, bûche de chèvre | ?
+Ricotta | 🧀 | 40 g (2 c. à s.)=v ; 80 g=r:lac | ?
+Fromage blanc | 🥛 | 100 g=r:lac | syn: faisselle, petit-suisse | alt: Yaourt sans lactose
+Crème fraîche | 🥛 | 1 c. à s.=v ; 4 c. à s.=r:lac | syn: crème épaisse | ?
+Crème liquide | 🥛 | 60 ml=v | syn: crème fleurette, crème entière | ?
+Lait de soja (protéines de soja) | 🥛 | 250 ml=v | note: Fabriqué à partir de protéines isolées : vérifier l'étiquette.
+Lait de soja (fèves entières) | 🥛 | 250 ml=r:gos | syn: lait de soja | note: La plupart des laits de soja du commerce sont faits de fèves entières. | alt: Lait de soja (protéines de soja), Lait d'amande | !
+Lait d'avoine | 🥛 | 125 ml=v ; 250 ml=r:fru,gos | syn: boisson à l'avoine | ?
+Lait de riz | 🥛 | 200 ml=v | syn: boisson au riz
+
+@ legumineuses
+Lentilles cuites (sèches) | 🫘 | 23 g=v ; 75 g=r:gos | syn: lentilles vertes, lentilles corail | alt: Lentilles (conserve, rincées) | ?
+Pois chiches (secs, cuits) | 🫘 | 75 g=r:gos | alt: Pois chiches (conserve, rincés)
+Haricots rouges | 🫘 | 75 g=r:gos | syn: chili con carne
+Haricots blancs | 🫘 | 75 g=r:gos | syn: flageolets, cassoulet, haricots coco
+Houmous | 🫘 | 2 c. à s.=r:gos,fru | syn: hummus | note: Pois chiches + ail. | !
+Beurre de cacahuète | 🥜 | 2 c. à s.=v | syn: beurre d'arachide
+Pistaches | 🌰 | 15 pistaches=r:gos,fru | syn: pistache | !
+Noisettes | 🌰 | 10 noisettes (15 g)=v ; 20 noisettes=r:gos | syn: noisette | ?
+Noix de pécan | 🌰 | 10 moitiés=v | syn: pécan
+Noix de macadamia | 🌰 | 20 noix=v | syn: macadamia
+Graines de chia | 🌱 | 2 c. à s. (24 g)=v | syn: chia
+Graines de lin | 🌱 | 1 c. à s.=v | syn: lin
+Graines de courge | 🌱 | 2 c. à s.=v | syn: graines de citrouille
+Graines de tournesol | 🌻 | 2 c. à c. (6 g)=v ; 25 g=r:fru | ?
+
+@ condiments
+Ketchup | 🍅 | 1 c. à s. (13 g)=v | note: Certains contiennent oignon ou sirop de glucose-fructose. | ?
+Vinaigre balsamique | 🍶 | 1 c. à s.=v ; 2 c. à s.=r:fx | syn: balsamique | ?
+Vinaigre | 🍶 | à volonté=v | syn: vinaigre de vin, vinaigre de cidre, vinaigre blanc
+Bouillon cube | 🍲 | 1 cube=r:fru | syn: bouillon, cube, fond de volaille | note: Contient presque toujours oignon et ail. Cherchez un bouillon « sans oignon ni ail ». | !
+Sauce tomate du commerce | 🍅 | 4 c. à s.=r:fru | syn: sauce tomate, sauce bolognaise | note: Contient généralement oignon et ail. Préférer une passata nature. | alt: Coulis de tomate (passata) | ! ?
+Épices sèches | 🌶️ | 1 c. à c.=v | syn: cumin, paprika, curcuma, cannelle, curry, muscade, piment d'Espelette
+Ail en poudre | 🧄 | 1 c. à c.=r:fru | syn: ail semoule | alt: Huile infusée à l'ail | !
+Oignon en poudre | 🧅 | 1 c. à c.=r:fru | alt: Ciboulette, Asa-fœtida | !
+Gingembre | 🫚 | à volonté=v | syn: gingembre frais
+Olives | 🫒 | 15 olives=v | syn: olive, olives noires, olives vertes
+
+@ sucres
+Sirop d'agave | 🍯 | 1 c. à s.=r:fx | syn: agave | alt: Sirop d'érable | !
+Chocolat au lait | 🍫 | 20 g=v ; 40 g=r:lac | ?
+Confiture | 🍓 | 2 c. à s.=v | syn: confiture de fraise | note: Fraise, framboise, orange. Éviter abricot, prune, figue.
+Glace | 🍨 | 1 boule (60 g)=r:lac | syn: crème glacée | alt: Sorbet | ?
+Édulcorants polyols | 🍬 | 1 chewing-gum=r:sor,man | syn: chewing-gum sans sucre, bonbons sans sucre, sorbitol, mannitol, xylitol, maltitol, isomalt, E420, E421, E965, E967 | note: Présents dans les produits « sans sucre » et « light ». | alt: Sucre | !
+Inuline | 🌿 | 1 c. à c.=r:fru | syn: chicorée, racine de chicorée, FOS, fructo-oligosaccharides | note: Ajoutée dans de nombreux produits « riches en fibres », yaourts, barres et pains. | !
+Bonbons gélifiés | 🍬 | 5 bonbons=v | syn: bonbons, oursons | note: À base de sucre et glucose. Éviter ceux « sans sucre ». | ?
+
+@ boissons
+Thé vert | 🍵 | 250 ml=v
+Thé noir fort | 🍵 | 250 ml=r:fru | syn: thé infusé longtemps | alt: Thé léger | ?
+Tisane menthe poivrée | 🌿 | 250 ml=v | syn: tisane menthe, infusion menthe
+Tisane camomille | 🌼 | 250 ml=r:fru | syn: camomille | alt: Tisane menthe poivrée
+Bière | 🍺 | 1 bière (330 ml)=v
+Rhum | 🥃 | 1 verre (30 ml)=r:fx | alt: Spiritueux | !
+Spiritueux | 🥃 | 1 verre (30 ml)=v | syn: vodka, gin, whisky
+Jus d'orange | 🧃 | 125 ml=v ; 250 ml=r:fx | syn: jus | ?
+Jus de pomme | 🧃 | 125 ml=r:fx,sor | alt: Jus d'orange
+Sodas | 🥤 | 1 canette (330 ml)=v | syn: soda, coca, limonade | note: En France, sucrés au sucre (ok). Éviter le sirop de glucose-fructose et les versions avec polyols. | ?

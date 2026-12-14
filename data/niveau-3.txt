@@ -1,0 +1,312 @@
+# ============================================================
+# Base FODMAP — NIVEAU 3 : COMPLET (aliments moins courants,
+# produits transformés, plats). Davantage d'estimations :
+# beaucoup d'entrées sont marquées « ? » ou « ?? ».
+# Même format que niveau-1.txt
+# ============================================================
+
+@ legumes
+Cresson | 🥬 | à volonté=v | ?
+Chou-rave | 🥬 | 75 g=v | ?
+Courge spaghetti | 🎃 | 75 g=v | syn: spaghetti squash
+Pâtisson | 🎃 | 75 g=v | ??
+Okra | 🫛 | 75 g (6 gombos)=v | syn: gombo | ?
+Pousses de bambou | 🎋 | à volonté=v | syn: bambou
+Châtaignes | 🌰 | 10 châtaignes (84 g)=v | syn: marrons, châtaigne
+Cœurs de palmier | 🌴 | 40 g=v ; 75 g=r:man | syn: palmier | ??
+Radicchio | 🥬 | à volonté=v | syn: trévise, chicorée rouge | ?
+Frisée | 🥬 | à volonté=v | syn: chicorée frisée, scarole | ?
+Algues nori | 🍙 | 2 feuilles=v | syn: nori, algues
+Cornichons | 🥒 | 3 cornichons=v | syn: cornichon | ?
+Choucroute | 🥬 | 1 c. à s.=v ; 75 g=r:man | syn: chou fermenté | ?
+Tomates séchées | 🍅 | 2 morceaux (8 g)=v ; 20 g=r:fx | ?
+Coulis de tomate (passata) | 🍅 | 60 g=v | syn: passata, purée de tomates, tomates concassées
+Tomate cerise | 🍅 | 5 tomates (75 g)=v | syn: tomates cerises
+Concentré de tomate | 🍅 | 2 c. à s.=v | syn: double concentré | ?
+Edamame | 🫛 | 90 g=v | syn: fèves de soja | ?
+Manioc | 🥔 | à volonté=v | syn: cassave, yuca
+Igname | 🥔 | à volonté=v | ?
+Taro | 🥔 | à volonté=v | ?
+Haricots plats | 🫛 | 75 g=v | syn: haricots coco plats | ??
+Pois gourmands | 🫛 | 75 g=r:fru,fx | syn: sugar snap | ?
+Salsifis | 🥕 | 75 g=r:fru | syn: scorsonère | ??
+Céleri-rave | 🥔 | 75 g=v | syn: céleri boule, rémoulade | ?
+Fèves fraîches | 🫛 | 75 g=r:gos | syn: fèves | ?
+Chou romanesco | 🥦 | 75 g=r:man | syn: romanesco | ??
+Pak choï nain | 🥬 | à volonté=v | ??
+Bettes à carde rouge | 🥬 | 75 g=v | syn: blette rouge | ??
+Chou pointu | 🥬 | 75 g=v | ??
+Poivrons grillés en bocal | 🫑 | 75 g=v | note: Vérifier l'absence d'ail. | ??
+Courge longue (zucchini jaune) | 🥒 | 65 g=v | ??
+Brocoli (tiges) | 🥦 | 45 g=v ; 75 g=r:fx | ?
+Jeunes pousses mélangées | 🥬 | à volonté=v | syn: mesclun | ?
+Chou chinois (pé-tsaï) | 🥬 | à volonté=v | syn: pe-tsai, chou napa
+
+@ fruits
+Kumquat | 🍊 | 4 kumquats=v | ?
+Ramboutan | 🔴 | 2 fruits=v | ??
+Fruit du dragon | 🐉 | 1 fruit (130 g)=v | syn: pitaya
+Carambole | ⭐ | 1 fruit=v | ?
+Noix de coco fraîche | 🥥 | 1/4 tasse (40 g)=v ; 80 g=r:sor | syn: coco | ?
+Noix de coco râpée | 🥥 | 1/4 tasse (18 g)=v ; 1/2 tasse=r:sor | syn: coco râpée
+Melon miel | 🍈 | 90 g=v ; 150 g=r:fru | syn: honeydew | ?
+Kaki | 🟠 | 1 kaki=r:fx | syn: plaquemine | ??
+Goyave | 🟢 | 1 goyave mûre=v | ??
+Coing | 🍐 | 1 coing=r:fx,sor | ??
+Groseilles | 🔴 | 1/2 tasse=v | ??
+Cassis | 🟣 | 75 g=r:fx | ??
+Physalis | 🟠 | 10 fruits=v | ??
+Compote de pommes | 🍎 | 1 pot (100 g)=r:fx,sor | syn: compote | alt: Banane (ferme)
+Pommes séchées | 🍎 | 2 rondelles=r:fx,sor | ?
+Abricots secs | 🍑 | 2 abricots=r:sor | syn: abricot sec
+Figues sèches | 🟣 | 1 figue=r:fru,fx | ?
+Mangue séchée | 🥭 | 2 lamelles=r:fx | ?
+Banane séchée | 🍌 | 10 chips (15 g)=v | syn: chips de banane | ?
+Citron vert | 🍋 | à volonté=v | syn: lime
+Orange sanguine | 🍊 | 1 orange=v | ?
+Pomélo rose | 🍊 | 80 g=v | ??
+Fruits au sirop | 🥫 | 1/2 tasse=r:fx | note: Le sirop concentre le fructose. | ??
+Salade de fruits | 🍓 | variable=o:fx,sor | note: Dépend des fruits : préparer avec banane ferme, kiwi, orange, ananas, fraises. | ??
+
+@ feculents
+Riz arborio | 🍚 | à volonté=v | syn: risotto | note: Risotto maison sans oignon ni bouillon cube.
+Riz sauvage | 🍚 | à volonté=v | ?
+Pâtes complètes | 🍝 | 75 g cuites=v ; 150 g cuites=r:fru | ?
+Pain de mie industriel | 🍞 | 1 tranche=v ; 2 tranches=r:fru | syn: harrys, pain de mie | note: Vérifier l'absence d'inuline et de miel. | ?
+Brioche | 🥐 | 1 tranche=r:fru,lac | syn: pain au lait | ?
+Croissant | 🥐 | 1/2 croissant=v ; 1 croissant=r:fru | syn: viennoiserie | ?
+Pain au chocolat | 🥐 | 1 pain=r:fru | syn: chocolatine | ?
+Biscottes | 🍞 | 2 biscottes=v ; 4 biscottes=r:fru | ?
+Corn flakes | 🥣 | 30 g=v | syn: pétales de maïs | note: Vérifier l'absence de sirop de glucose-fructose. | ?
+Muesli | 🥣 | 1/2 tasse=r:fru,fx | note: Blé, fruits secs, miel : souvent riche en FODMAP. | alt: Flocons d'avoine | ?
+Granola | 🥣 | 1/2 tasse=r:fru,fx | note: Miel et fruits secs fréquents. | ?
+Céréales de riz soufflé | 🥣 | 30 g=v | syn: riz soufflé, rice krispies | ?
+Gnocchis | 🥔 | 75 g=v ; 150 g=r:fru | note: Pomme de terre + farine de blé. | ??
+Farine de blé | 🌾 | 1/3 tasse=r:fru | syn: farine | alt: Farine de riz, Fécule de maïs | ?
+Farine de riz | 🌾 | à volonté=v
+Farine de sarrasin | 🌾 | à volonté=v
+Farine de maïs | 🌾 | à volonté=v | syn: maïzena
+Fécule de maïs | 🌾 | à volonté=v | syn: maïzena, amidon de maïs
+Fécule de pomme de terre | 🌾 | à volonté=v | syn: amidon de pomme de terre
+Farine de pois chiche | 🌾 | 1/4 tasse=r:gos | syn: farine de légumineuses | ?
+Farine de châtaigne | 🌾 | 1/4 tasse=v | ??
+Tapioca | ⚪ | à volonté=v | syn: perles du japon
+Semoule fine (blé) | 🍚 | 40 g cuite=v ; 150 g=r:fru | syn: semoule | ?
+Orge | 🌾 | 75 g=r:fru | syn: orge perlé
+Épeautre (grains) | 🌾 | 75 g=r:fru | note: En grains, l'épeautre reste riche en fructanes ; c'est le levain qui les réduit. | ?
+Amarante | 🌾 | 1/4 tasse soufflée=v | ?
+Teff | 🌾 | à volonté=v | ?
+Nouilles soba (100 % sarrasin) | 🍜 | à volonté=v | syn: soba | note: Beaucoup de soba contiennent du blé : vérifier.
+Nouilles udon | 🍜 | 75 g=v ; 150 g=r:fru | syn: udon | ??
+Nouilles de blé (ramen) | 🍜 | 75 g=v ; 150 g=r:fru | syn: ramen, nouilles instantanées | note: Les sachets d'assaisonnement contiennent souvent ail et oignon. | ?
+Pop-corn | 🍿 | 7 tasses=v | syn: popcorn
+Chips nature | 🥔 | 1 paquet (50 g)=v | syn: chips | note: Les chips aromatisées contiennent souvent oignon/ail.
+Crackers de riz | 🍘 | 15 crackers=v | ?
+Galettes de maïs soufflé | 🍘 | 2 galettes=v | ?
+Pain de maïs | 🍞 | 1 tranche=v | ??
+Pain pita | 🫓 | 1/2 pita=v ; 1 pita=r:fru | ?
+Wrap de blé | 🌯 | 1 wrap=r:fru | syn: tortilla de blé | alt: Tortillas de maïs | ?
+Pâte feuilletée | 🥧 | 1/8 pâte=v ; 1/4 pâte=r:fru | ?
+Pâte brisée | 🥧 | 1/8 pâte=v ; 1/4 pâte=r:fru | ?
+Chapelure | 🍞 | 1 c. à s.=v ; 1/4 tasse=r:fru | ?
+Frites | 🍟 | à volonté=v | note: Attention aux assaisonnements et à l'huile partagée avec des produits panés.
+Purée de pommes de terre | 🥔 | 1/2 tasse=v | note: Faite avec lait sans lactose ou beurre. | ?
+
+@ proteines
+Canard | 🦆 | à volonté=v | syn: magret
+Veau | 🥩 | à volonté=v | syn: escalope
+Lapin | 🐇 | à volonté=v
+Foie gras | 🍖 | 50 g=v | ??
+Bacon | 🥓 | à volonté=v | syn: lardons, poitrine fumée | ?
+Jambon cru | 🍖 | à volonté=v | syn: jambon de Bayonne, jambon de Parme, prosciutto
+Chorizo | 🌭 | 30 g=r:fru | note: Contient souvent ail. | ! ?
+Saucisson sec | 🍖 | 30 g=r:fru | note: Souvent à l'ail. Certains n'en contiennent pas : lire l'étiquette. | ! ??
+Pâté | 🍖 | 2 c. à s.=r:fru | syn: terrine, pâté de campagne | note: Oignon et échalote fréquents. | ! ?
+Rillettes | 🍖 | 2 c. à s.=v | ??
+Boudin noir | 🌭 | 1 boudin=r:fru | note: Oignon. | ! ?
+Steak haché industriel | 🍔 | 1 steak=v | note: 100 % bœuf = ok ; les préparations peuvent contenir oignon. | ?
+Nuggets | 🍗 | 6 nuggets=r:fru | syn: panés, cordon bleu | note: Panure de blé et assaisonnements. | ?
+Surimi | 🦀 | 3 bâtonnets=v | syn: bâtonnets de crabe | note: Certains contiennent du sorbitol. | ??
+Cabillaud | 🐟 | à volonté=v | syn: morue, dos de cabillaud
+Maquereau | 🐟 | à volonté=v
+Sardines | 🐟 | à volonté=v | syn: sardine
+Truite | 🐟 | à volonté=v
+Moules | 🦪 | à volonté=v | syn: moule, moules marinières | note: Attention à l'échalote et à la crème des recettes.
+Huîtres | 🦪 | à volonté=v | syn: huître
+Calamars | 🦑 | à volonté=v | syn: encornets, seiche, poulpe
+Crabe | 🦀 | à volonté=v | syn: tourteau
+Homard | 🦞 | à volonté=v | syn: langouste, langoustines
+Coquilles Saint-Jacques | 🐚 | à volonté=v | syn: saint-jacques, noix de saint-jacques
+Seitan | 🍱 | 75 g=v | note: Gluten de blé quasi pur, pauvre en fructanes. | ??
+Protéines de soja texturées | 🍱 | 1/4 tasse=r:gos | syn: PST, soja texturé | ??
+
+@ laitiers
+Gruyère | 🧀 | 40 g=v
+Raclette | 🧀 | 40 g=v | syn: fromage à raclette | ?
+Reblochon | 🧀 | 40 g=v | ?
+Roquefort | 🧀 | 40 g=v | syn: bleu, fourme d'Ambert | ?
+Gouda | 🧀 | 40 g=v | syn: mimolette, edam
+Pecorino | 🧀 | 40 g=v
+Halloumi | 🧀 | 40 g=v | ?
+Saint-nectaire | 🧀 | 40 g=v | syn: tomme, cantal, morbier | ?
+Mascarpone | 🧀 | 2 c. à s.=v ; 1/4 tasse=r:lac | ?
+Cottage cheese | 🥛 | 2 c. à s.=v ; 1/2 tasse=r:lac | syn: fromage cottage | ?
+Fromage fondu | 🧀 | 1 portion=r:lac | syn: vache qui rit, fromage à tartiner | ?
+Cream cheese | 🧀 | 2 c. à s.=v ; 4 c. à s.=r:lac | syn: philadelphia, fromage frais à tartiner | ?
+Lait concentré sucré | 🥛 | 1 c. à s.=r:lac | ?
+Lait en poudre | 🥛 | 1 c. à s.=r:lac | ?
+Kéfir de lait | 🥛 | 1 tasse=r:lac | syn: kéfir | ??
+Skyr | 🥛 | 1 pot=o:lac | ??
+Yaourt grec | 🥛 | 1 pot (125 g)=r:lac | ?
+Yaourt au soja | 🥛 | 1 pot=v | note: Vérifier qu'il est fait de protéines de soja et non de fèves entières. | ??
+Yaourt coco | 🥥 | 1 pot=v | ?
+Lait de coco (boisson) | 🥥 | 125 ml=v ; 250 ml=r:sor | ?
+Lait de coco (conserve) | 🥥 | 1/4 tasse (60 ml)=v ; 1/2 tasse=r:sor | syn: crème de coco | ?
+Lait de noisette | 🥛 | 250 ml=v | ??
+Lait de chanvre | 🥛 | 250 ml=v | ??
+Crème de soja | 🥛 | 2 c. à s.=r:gos | ??
+Petit-lait | 🥛 | 1 tasse=r:lac | syn: lactosérum | ??
+Babeurre | 🥛 | 1 tasse=r:lac | syn: lait ribot | ?
+Beurre clarifié | 🧈 | à volonté=v | syn: ghee
+
+@ legumineuses
+Noix du Brésil | 🌰 | 10 noix=v
+Pignons de pin | 🌰 | 1 c. à s.=v ; 1/4 tasse=r:fru | syn: pignons | ?
+Graines de sésame | 🌱 | 1 c. à s.=v | syn: sésame
+Tahini | 🥄 | 1 c. à s.=v | syn: purée de sésame, tahin
+Purée d'amande | 🥄 | 1 c. à s.=v ; 2 c. à s.=r:gos | syn: beurre d'amande | ?
+Poudre d'amande | 🌰 | 1/4 tasse (24 g)=v ; 1/2 tasse=r:gos | syn: amande en poudre | ?
+Fèves sèches | 🫘 | 75 g=r:gos
+Pois cassés | 🫘 | 75 g=r:gos
+Haricots noirs | 🫘 | 75 g=r:gos
+Haricots mungo (graines) | 🫘 | 75 g=r:gos | ?
+Lentilles corail cuites | 🫘 | 23 g=v ; 75 g=r:gos | ?
+Falafels | 🧆 | 3 falafels=r:gos,fru | note: Pois chiches, oignon, ail. | !
+Graines de pavot | 🌱 | 1 c. à s.=v | ?
+Graines de chanvre | 🌱 | 2 c. à s.=v | ?
+Noix de coco (chips) | 🥥 | 1/4 tasse=v | ?
+
+@ condiments
+Pesto | 🌿 | 1 c. à s.=r:fru | note: Contient de l'ail. Faire un pesto maison à l'huile infusée. | alt: Huile infusée à l'ail | ! ?
+Harissa | 🌶️ | 1 c. à c.=r:fru | note: Contient de l'ail. | ! ?
+Tapenade | 🫒 | 1 c. à s.=v | note: Vérifier l'absence d'ail. | ??
+Vinaigrette maison | 🥗 | 2 c. à s.=v | note: Huile, vinaigre, moutarde ; sans échalote.
+Vinaigrette du commerce | 🥗 | 2 c. à s.=r:fru | note: Ail, oignon, échalote fréquents. | ! ??
+Sauce béchamel | 🥛 | 1/4 tasse=o:lac | note: Faire avec lait sans lactose et fécule. | ??
+Sauce Worcestershire | 🍶 | 2 c. à s.=v | ?
+Sauce poisson | 🐟 | 1 c. à s.=v | syn: nuoc-mâm, nuoc mam
+Sauce d'huître | 🦪 | 1 c. à s.=v | ??
+Sauce sriracha | 🌶️ | 1 c. à c.=v | note: Contient de l'ail, toléré en petite quantité. | ?
+Sauce barbecue | 🍖 | 2 c. à s.=r:fru,fx | syn: sauce bbq | note: Oignon, ail, sirop de glucose-fructose. | ! ?
+Sauce teriyaki | 🥢 | 1 c. à s.=r:fru | note: Ail fréquent. | ??
+Sauce curry du commerce | 🍛 | 1/4 tasse=r:fru | syn: pâte de curry | note: Oignon et ail presque systématiques. | ! ?
+Miso | 🥣 | 2 c. à c.=v | syn: pâte de miso
+Câpres | 🫒 | 1 c. à s.=v
+Asa-fœtida | 🟡 | 1 pincée=v | syn: asafoetida, hing | note: Épice au goût d'oignon/ail. Souvent coupée avec de la farine de blé : préférer une version sans gluten.
+Wasabi | 🟢 | 1 c. à c.=v | ?
+Raifort | 🥄 | 1 c. à c.=v | ??
+Sauce piquante (tabasco) | 🌶️ | 1 c. à c.=v | syn: tabasco
+Levure maltée | 🟡 | 2 c. à s.=v | syn: levure nutritionnelle, levure de bière | ?
+Bouillon sans oignon ni ail | 🍲 | 1 tasse=v | syn: bouillon low fodmap
+Fond de veau | 🍲 | 1 c. à s.=r:fru | note: Oignon fréquent. | ! ??
+Cornichons au vinaigre | 🥒 | 3 cornichons=v | ??
+Vinaigre de riz | 🍶 | à volonté=v
+Sucre de coco | 🍬 | 1 c. à c.=v ; 1 c. à s.=r:fru | ??
+Rouille / aïoli | 🧄 | 1 c. à s.=r:fru | syn: aïoli, rouille | note: Mayonnaise à l'ail. | !
+Sauce soja sucrée | 🥢 | 1 c. à s.=v | syn: kecap manis | ??
+Pâte de sésame noir | 🥄 | 1 c. à s.=v | ??
+Cacao en poudre | 🍫 | 2 c. à s.=v | syn: cacao non sucré
+Vanille | 🍦 | à volonté=v | syn: extrait de vanille, gousse de vanille
+Levure chimique | 🥄 | à volonté=v | syn: poudre à lever, bicarbonate
+
+@ sucres
+Sorbet | 🍧 | 1 boule=v | syn: sorbet citron, sorbet fraise | note: Choisir un parfum de fruit pauvre en FODMAP (citron, fraise, framboise). | ?
+Chocolat blanc | 🍫 | 25 g=v ; 50 g=r:lac | ?
+Pâte à tartiner chocolat-noisette | 🍫 | 1 c. à s.=v ; 2 c. à s.=r:lac,gos | syn: nutella | ??
+Caramel | 🍮 | 1 c. à s.=v | note: Au beurre salé : ok en petite quantité. | ?
+Guimauve | 🍬 | 5 guimauves=v | syn: chamallow, marshmallow | ?
+Nougat | 🍯 | 1 morceau=r:fx | note: Contient du miel. | ?
+Pain d'épices | 🍞 | 1 tranche=r:fru,fx | note: Miel et seigle. | ?
+Madeleine | 🧁 | 1 madeleine=v ; 2 madeleines=r:fru | ?
+Biscuits secs (blé) | 🍪 | 2 biscuits=v ; 4 biscuits=r:fru | syn: petit-beurre, sablés | ?
+Gâteau au chocolat | 🍰 | 1 part=r:fru,lac | syn: fondant | note: Une version à la farine de riz ou à la poudre d'amande (petite part) passe mieux. | ?
+Macaron | 🍬 | 2 macarons=v ; 4 macarons=r:gos | note: Poudre d'amande. | ??
+Mousse au chocolat | 🍫 | 1 petit pot=v | note: Maison (œufs + chocolat noir). Les versions industrielles contiennent du lait. | ?
+Crème brûlée | 🍮 | 1 ramequin=r:lac | ?
+Crème dessert industrielle | 🍮 | 1 pot=r:lac | syn: danette, flan | ?
+Tarte aux pommes | 🥧 | 1 part=r:fru,fx,sor | alt: Tarte au citron | ?
+Tarte au citron | 🥧 | 1 petite part=v | note: Pâte de blé : petite part. | ??
+Crêpe | 🥞 | 1 crêpe=v ; 3 crêpes=r:fru,lac | note: Au lait sans lactose, ou galette de sarrasin. | ?
+Gaufre | 🧇 | 1 gaufre=r:fru,lac | ??
+Pâte d'amande | 🍬 | 1 c. à s.=r:gos | syn: massepain | ?
+Réglisse | 🍬 | 1 bâton=r:fru | note: Les bonbons à la réglisse contiennent de la farine de blé. | ??
+Sirop de glucose | 🍬 | 1 c. à s.=v | syn: glucose, dextrose
+Sirop de glucose-fructose | 🍬 | 1 c. à s.=r:fx | syn: sirop de maïs, HFCS, isoglucose | note: Fréquent dans sodas, biscuits et sauces industriels. | !
+Stévia | 🌿 | à volonté=v | syn: stevia, aspartame, sucralose, édulcorant
+Sucre glace | 🍬 | 1 c. à s.=v
+Barre de céréales | 🍫 | 1 barre=r:fru,fx | note: Inuline, fruits secs et miel fréquents. | ! ?
+Barre protéinée | 🍫 | 1 barre=r:sor,fru | note: Polyols et inuline très fréquents. | ! ?
+Speculoos | 🍪 | 2 biscuits=v | ??
+Pâte de fruits | 🍬 | 1 morceau=r:fx | ??
+Chocolat chaud | ☕ | 1 tasse=r:lac | note: Au lait sans lactose ou végétal, c'est ok. | alt: Lait sans lactose | ?
+
+@ boissons
+Cidre | 🍺 | 1 verre=r:fx,sor | ?
+Champagne | 🥂 | 1 coupe=v | syn: crémant, mousseux, prosecco
+Vin doux | 🍷 | 1 verre=r:fx | syn: porto, muscat, vin moelleux | ?
+Jus de canneberge | 🧃 | 250 ml=v | syn: jus de cranberry
+Jus de tomate | 🧃 | 200 ml=v | ?
+Jus de carotte | 🧃 | 250 ml=v | ??
+Eau de coco | 🥥 | 100 ml=v ; 250 ml=r:sor | ?
+Kombucha | 🫙 | 180 ml=v | ?
+Thé chaï | 🍵 | 250 ml=r:fru | syn: chai latte | ?
+Rooibos | 🍵 | 250 ml=v | note: Infusion légère. | ??
+Tisane de fenouil | 🌿 | 250 ml=r:fru | ?
+Tisane gingembre | 🫚 | 250 ml=v | ??
+Tisane citronnelle | 🌿 | 250 ml=v | ?
+Chicorée (boisson) | ☕ | 1 tasse=r:fru | syn: ricoré | ! ?
+Café au lait | ☕ | 1 tasse=r:lac | syn: latte, cappuccino, café crème | alt: Lait sans lactose, Lait d'amande
+Café soluble | ☕ | 1 tasse=v | ?
+Sodas light | 🥤 | 1 canette=v | note: Éviter ceux qui contiennent des polyols. | ??
+Boisson énergisante | 🥤 | 1 canette=v | ??
+Smoothie du commerce | 🥤 | 250 ml=r:fx,sor | note: Pomme, poire, mangue fréquentes. | ?
+Lait chocolaté | 🥛 | 250 ml=r:lac | ?
+Limonade maison | 🍋 | 250 ml=v | ??
+Sirop de fruits | 🧃 | 1 dose=v | note: Grenadine, menthe, citron. | ??
+
+@ plats
+Pizza | 🍕 | 1 part=r:fru | note: Pâte de blé + sauce à l'ail/oignon. | alt: Galettes de riz | !
+Quiche lorraine | 🥧 | 1 part=r:fru,lac | ?
+Lasagnes | 🍝 | 1 part=r:fru,lac | ?
+Soupe de légumes du commerce | 🥣 | 1 bol=r:fru | syn: velouté, soupe | note: Oignon et poireau quasi systématiques. | !
+Sushi | 🍣 | 6 pièces=v | syn: maki, sashimi | note: Attention à certaines sauces.
+Hamburger | 🍔 | 1 burger=r:fru | syn: burger | note: Pain de blé, oignon, sauce. | !
+Kebab | 🥙 | 1 kebab=r:fru | note: Pain, oignon, sauce blanche à l'ail. | !
+Steak frites | 🍟 | 1 assiette=v | note: Sans sauce à l'échalote.
+Omelette nature | 🍳 | 1 omelette=v
+Raclette (plat) | 🧀 | 1 assiette=v | note: Pommes de terre, fromage affiné, charcuterie sans ail. | ?
+Ratatouille | 🥘 | 1 portion=r:fru | note: Oignon et ail. Version maison sans : ok (courgette en petite quantité). | ?
+Gaspacho | 🥣 | 1 bol=r:fru | note: Ail, oignon. | ?
+Riz cantonais | 🍚 | 1 portion=r:fru | note: Oignon, petits pois. | ?
+Taboulé | 🥗 | 1 portion=r:fru | note: Boulgour/semoule + oignon. | ?
+Hachis parmentier | 🥧 | 1 portion=r:fru | note: Oignon dans la viande. Version maison sans : ok. | ?
+Pot-au-feu | 🍲 | 1 assiette=r:fru | note: Poireau blanc, oignon. | ??
+Blanquette de veau | 🍲 | 1 assiette=r:fru,lac | ??
+Bœuf bourguignon | 🍲 | 1 assiette=r:fru | note: Oignons, ail, champignons. | ?
+Croque-monsieur | 🥪 | 1 croque=r:fru,lac | note: Pain de mie + béchamel. | ??
+Jambon-beurre | 🥖 | 1 sandwich=r:fru | note: 1/4 de baguette, c'est déjà rouge. | ?
+Salade niçoise | 🥗 | 1 assiette=v | note: Sans oignon ; haricots verts en portion modérée. | ?
+Poke bowl | 🍱 | 1 bol=o:fru | note: Dépend des garnitures (edamame, mangue, oignon…). | ??
+Pad thaï | 🍜 | 1 assiette=r:fru | note: Ail, échalote. | ??
+Curry indien | 🍛 | 1 assiette=r:fru,gos | syn: dal, korma, tikka masala | ! ?
+Chili con carne | 🌶️ | 1 assiette=r:gos,fru | ! ?
+Couscous royal | 🍲 | 1 assiette=r:fru,gos | note: Semoule, pois chiches, oignon. | ?
+Paëlla | 🥘 | 1 assiette=r:fru | note: Oignon, ail. | ?
+Risotto maison | 🍚 | 1 assiette=v | note: Avec bouillon sans oignon et vert de poireau. | ?
+Plats préparés industriels | 🍱 | 1 barquette=r:fru | note: Oignon, ail, épaississants : lire les étiquettes. | !
+Chips aromatisées | 🥔 | 1 paquet=r:fru | syn: chips barbecue, chips oignon | ! ?
+Fish and chips | 🐟 | 1 portion=r:fru | note: Panure à la farine de blé. | ??
+Tartiflette | 🧀 | 1 assiette=r:fru | note: Oignons. Sans oignon : ok. | ?
+Soupe miso | 🥣 | 1 bol=v | ?
+Galette complète | 🥞 | 1 galette=v | note: Sarrasin, œuf, jambon, emmental. | ?
+Nems | 🥢 | 2 nems=r:fru | note: Oignon, ail, champignons. | ??

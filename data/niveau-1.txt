@@ -1,0 +1,136 @@
+# ============================================================
+# Base FODMAP — NIVEAU 1 : ESSENTIEL (aliments du quotidien)
+# ============================================================
+# Format d'une ligne :
+#   Nom | emoji | portions | syn: … | note: … | alt: … | drapeaux
+#
+# - portions : séparées par « ; », chacune « quantité=feu[:sous-groupes] »
+#     feu : v = vert, o = orange, r = rouge
+#     sous-groupes : fru (fructanes), gos (GOS), lac (lactose),
+#                    fx (excès de fructose), sor (sorbitol), man (mannitol)
+#     ex. : 30 g (1/8 avocat)=v ; 80 g (1/2 avocat)=r:sor
+#     « à volonté=v » = pas de FODMAP détecté à portion normale
+# - syn: synonymes (pour la recherche), séparés par des virgules
+# - alt: alternatives pauvres en FODMAP (noms d'autres aliments)
+# - drapeaux : ! = piège (FODMAP caché / surprenant)
+#              ? = confiance moyenne, ?? = confiance basse
+# - « @ categorie » change la catégorie des lignes suivantes
+# ============================================================
+
+@ legumes
+Carotte | 🥕 | à volonté=v | syn: carottes
+Courgette | 🥒 | 65 g (1/3 courgette)=v ; 100 g (1/2 courgette)=r:fru | syn: courgettes, zucchini
+Concombre | 🥒 | à volonté=v | syn: concombres
+Tomate | 🍅 | 1 tomate moyenne (65 g)=v | syn: tomates
+Pomme de terre | 🥔 | à volonté=v | syn: patate, pommes de terre, purée
+Épinards (jeunes pousses) | 🥬 | à volonté=v | syn: épinard, pousses d'épinard
+Laitue | 🥬 | à volonté=v | syn: salade verte, batavia, iceberg, romaine, feuille de chêne
+Poivron rouge | 🫑 | 75 g (1/2 poivron)=v | syn: poivrons, poivron jaune | note: Au-delà, un excès de fructose est possible. | ?
+Haricots verts | 🫛 | 75 g (15 haricots)=v ; 125 g=r:sor | syn: haricot vert
+Aubergine | 🍆 | 75 g=v ; 180 g=o:sor | syn: aubergines
+Brocoli (têtes) | 🥦 | 75 g=v ; 270 g=r:fx | syn: brocolis, broccoli | note: Les tiges sont plus riches en fructose : 45 g maximum.
+Chou-fleur | 🥦 | 10 g=v ; 75 g=r:man | syn: choux-fleurs, chou fleur | alt: Brocoli (têtes), Pomme de terre
+Oignon | 🧅 | 1/4 oignon (12 g)=r:fru | syn: oignons, oignon rouge, oignon blanc | note: Même cuit, l'oignon reste riche en fructanes. Il se cache dans beaucoup de sauces, bouillons et plats préparés. | alt: Ciboule (partie verte), Ciboulette, Poireau (partie verte), Asa-fœtida | !
+Ail | 🧄 | 1 gousse (3 g)=r:fru | syn: ails, gousse d'ail | note: Les fructanes de l'ail passent dans l'eau mais pas dans l'huile : une huile infusée à l'ail (ail retiré) est sans FODMAP. Il se cache dans beaucoup de sauces et plats préparés. | alt: Huile infusée à l'ail, Ciboulette | !
+Poireau (partie verte) | 🥬 | 55 g=v | syn: poireaux, vert de poireau
+Poireau (partie blanche) | 🥬 | 15 g=v ; 50 g=r:fru | syn: blanc de poireau | alt: Poireau (partie verte) | ?
+Champignon de Paris | 🍄 | 75 g (1 tasse)=r:man | syn: champignons, champignon | alt: Pleurote, Champignons en conserve
+Ciboule (partie verte) | 🌿 | à volonté=v | syn: oignon vert, oignon nouveau, cébette, oignon de printemps | note: Seule la partie verte ; le bulbe blanc est riche en fructanes.
+Céleri branche | 🥬 | 10 g (1/4 branche)=v ; 75 g=r:man | syn: céleri
+Patate douce | 🍠 | 75 g=v ; 100 g=o:man | syn: patates douces | ?
+Potimarron | 🎃 | 75 g=v | syn: potiron, citrouille, kabocha, courge | ?
+Courge butternut | 🎃 | 45 g=v ; 75 g=r:man | syn: butternut, courge musquée | ?
+Fenouil (bulbe) | 🌿 | 48 g=v ; 160 g=r:fru | syn: fenouil | ?
+Maïs doux | 🌽 | 38 g (1/2 épi)=v ; 118 g (1 épi)=r:sor | syn: maïs, épi de maïs
+Asperge | 🥬 | 1 asperge (12 g)=v ; 75 g (5 asperges)=r:fx,fru | syn: asperges
+Endive | 🥬 | à volonté=v | syn: endives, chicon
+Petits pois | 🫛 | 15 g=v ; 75 g=r:gos,fru | syn: pois, petit pois | ??
+Radis | 🌱 | à volonté=v | syn: radis rose
+Panais | 🥕 | à volonté=v
+
+@ fruits
+Banane (ferme) | 🍌 | 1 banane (100 g)=v | syn: banane, bananes | note: Plus la banane est mûre, plus elle contient de fructanes.
+Banane (mûre) | 🍌 | 35 g (1/3 banane)=v ; 100 g (1 banane)=r:fru | syn: banane bien mûre
+Fraise | 🍓 | 65 g (5 fraises)=v | syn: fraises
+Orange | 🍊 | 1 orange (130 g)=v | syn: oranges
+Clémentine | 🍊 | 1 grosse (90 g)=v | syn: clémentines, mandarine, mandarines
+Kiwi | 🥝 | 2 kiwis (150 g)=v | syn: kiwis
+Myrtilles | 🫐 | 75 g (1/2 tasse)=v | syn: myrtille, bleuets | ?
+Framboises | 🍓 | 60 g (30 framboises)=v | syn: framboise
+Raisin | 🍇 | 150 g (1 grappe)=v | syn: raisins, grain de raisin | ?
+Ananas | 🍍 | 140 g (1 tasse)=v
+Melon | 🍈 | 120 g (3/4 tasse)=v | syn: melon charentais, cantaloup
+Citron | 🍋 | à volonté=v | syn: citrons, jus de citron, citron vert
+Pomme | 🍎 | 1 pomme (150 g)=r:fx,sor | syn: pommes | note: La Pink Lady est tolérée en très petite quantité (20 g). | alt: Banane (ferme), Kiwi, Orange
+Poire | 🍐 | 1 poire (150 g)=r:fx,sor | syn: poires | alt: Orange, Ananas
+Pêche | 🍑 | 1 pêche (150 g)=r:sor | syn: pêches | alt: Ananas, Kiwi | ?
+Pastèque | 🍉 | 15 g=v ; 150 g=r:fx,man,fru | syn: melon d'eau | alt: Melon
+Mangue | 🥭 | 1/2 mangue (100 g)=r:fx | syn: mangues | alt: Ananas, Papaye | ?
+Cerises | 🍒 | 2 cerises (14 g)=v ; 10 cerises (75 g)=r:sor,fx | syn: cerise | ?
+Abricot | 🍑 | 1 abricot (40 g)=r:sor | syn: abricots | ?
+Avocat | 🥑 | 30 g (1/8 avocat)=v ; 80 g (1/2 avocat)=r:sor | syn: avocats, guacamole
+
+@ feculents
+Riz blanc | 🍚 | à volonté=v | syn: riz, riz basmati, riz thaï, riz jasmin
+Riz complet | 🍚 | à volonté=v | syn: riz brun
+Pâtes de blé | 🍝 | 75 g cuites (1/2 tasse)=v ; 150 g cuites=r:fru | syn: pâtes, spaghetti, penne, coquillettes, macaronis | note: Les pâtes de blé classiques passent en petite portion. | alt: Pâtes sans gluten, Riz blanc
+Pâtes sans gluten | 🍝 | à volonté=v | syn: pâtes de riz, pâtes de maïs | note: Vérifier l'absence de farine de légumineuses (pois chiche, lentille).
+Pain blanc (blé) | 🍞 | 1 tranche (24 g)=v ; 2 tranches=r:fru | syn: pain, pain de mie | alt: Pain au levain (épeautre), Pain sans gluten
+Baguette | 🥖 | 30 g (1/8 baguette)=v ; 60 g (1/4 baguette)=r:fru | syn: pain blanc, baguette tradition | alt: Pain au levain (épeautre) | ?
+Pain au levain (épeautre) | 🍞 | 2 tranches=v | syn: pain d'épeautre, levain | note: La fermentation longue réduit les fructanes ; vérifier qu'il s'agit d'un vrai levain.
+Pain sans gluten | 🍞 | 2 tranches=v | note: Certains contiennent de l'inuline ou des farines de légumineuses : lire l'étiquette. | ?
+Flocons d'avoine | 🥣 | 52 g crus (1/2 tasse)=v | syn: avoine, porridge
+Quinoa | 🍚 | 155 g cuit (1 tasse)=v
+Polenta | 🌽 | à volonté=v | syn: semoule de maïs
+
+@ proteines
+Poulet | 🍗 | à volonté=v | syn: blanc de poulet, volaille | note: Nature. Attention aux marinades et panures (ail, oignon, blé).
+Bœuf | 🥩 | à volonté=v | syn: boeuf, steak, steak haché, viande rouge | note: Nature. Attention aux marinades.
+Porc | 🥓 | à volonté=v | syn: côte de porc, filet mignon
+Poisson blanc | 🐟 | à volonté=v | syn: poisson, cabillaud, colin, merlu, lieu, sole
+Saumon | 🐟 | à volonté=v | syn: saumon fumé, pavé de saumon
+Œuf | 🥚 | à volonté=v | syn: œufs, oeuf, oeufs, omelette
+Tofu ferme | 🍱 | 170 g=v | syn: tofu | note: Le tofu soyeux, lui, est riche en GOS.
+
+@ laitiers
+Lait de vache | 🥛 | 1 c. à s. (15 ml)=v ; 250 ml (1 verre)=r:lac | syn: lait, lait demi-écrémé | alt: Lait sans lactose, Lait d'amande
+Lait sans lactose | 🥛 | à volonté=v
+Yaourt nature | 🥛 | 1 pot (125 g)=r:lac | syn: yaourt, yogourt, yaourts | alt: Yaourt sans lactose
+Yaourt sans lactose | 🥛 | à volonté=v
+Beurre | 🧈 | à volonté=v
+Comté | 🧀 | 40 g=v | note: Fromage affiné : quasiment sans lactose.
+Emmental | 🧀 | 40 g=v | syn: emmenthal, râpé
+Parmesan | 🧀 | 40 g=v | syn: parmigiano
+Camembert | 🧀 | 40 g=v | syn: brie, coulommiers
+Mozzarella | 🧀 | 40 g=v
+Lait d'amande | 🥛 | 250 ml=v | syn: boisson à l'amande
+
+@ legumineuses
+Pois chiches (conserve, rincés) | 🫘 | 42 g (1/4 tasse)=v ; 90 g=r:gos | syn: pois chiche | note: En conserve, une partie des GOS passe dans le jus : bien rincer. | ?
+Lentilles (conserve, rincées) | 🫘 | 46 g=v ; 92 g=r:gos | syn: lentille | ?
+Cacahuètes | 🥜 | 32 cacahuètes (28 g)=v | syn: arachides, cacahuète
+Amandes | 🌰 | 10 amandes (12 g)=v ; 20 amandes (24 g)=r:gos | syn: amande
+Noix | 🌰 | 10 cerneaux (30 g)=v | syn: noix de Grenoble, cerneaux
+Noix de cajou | 🌰 | 10 noix (15 g)=r:gos,fru | syn: cajou | alt: Cacahuètes, Noix de macadamia | !
+
+@ condiments
+Huile d'olive | 🫒 | à volonté=v | syn: huile, huile de colza, huile de tournesol
+Huile infusée à l'ail | 🫒 | à volonté=v | note: Les fructanes ne passent pas dans l'huile : faire dorer l'ail puis le retirer. Le meilleur substitut à l'ail.
+Sel et poivre | 🧂 | à volonté=v | syn: sel, poivre
+Herbes aromatiques | 🌿 | à volonté=v | syn: basilic, persil, coriandre, menthe, thym, romarin, estragon, aneth
+Ciboulette | 🌿 | à volonté=v
+Moutarde | 🥄 | 1 c. à s.=v | syn: moutarde de Dijon
+Mayonnaise | 🥄 | 2 c. à s.=v | note: Vérifier l'absence d'ail.
+Sauce soja | 🥢 | 2 c. à s.=v | syn: soja, tamari
+
+@ sucres
+Sucre | 🍬 | 1 c. à s.=v | syn: sucre blanc, sucre roux, cassonade
+Miel | 🍯 | 1 c. à c. (7 g)=v ; 1 c. à s. (20 g)=r:fx | alt: Sirop d'érable | !
+Sirop d'érable | 🍁 | 2 c. à s.=v
+Chocolat noir | 🍫 | 30 g (5 carrés)=v | syn: chocolat
+
+@ boissons
+Eau | 💧 | à volonté=v | syn: eau gazeuse, eau pétillante
+Café | ☕ | 1 tasse=v | syn: expresso, café noir | note: Pauvre en FODMAP mais peut irriter l'intestin. Attention au lait ajouté.
+Thé léger | 🍵 | 250 ml=v | syn: thé, thé noir
+Vin | 🍷 | 1 verre (150 ml)=v | syn: vin rouge, vin blanc, rosé | note: L'alcool peut irriter l'intestin, indépendamment des FODMAP.
