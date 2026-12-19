@@ -509,3 +509,1583 @@ portions: 4
 1. Mixer le basilic, le parmesan et les pignons.
 2. Ajouter l'huile infusée en filet jusqu'à obtenir une sauce lisse. Saler.
 astuce: Les pignons sont limités à 1 c. à s. par portion : cette recette reste bien en dessous.
+
+# ------------------------------------------------------------
+# Recettes 100 % « à volonté » : visibles aussi en mode strict
+# ------------------------------------------------------------
+
+## Œufs brouillés aux épinards et à la ciboulette
+emoji: 🍳
+type: petit-dejeuner
+temps: 10 min
+portions: 1
+- 2 | Œuf
+- 1 poignée | Épinards (jeunes pousses)
+- 10 g | Beurre
+- 1 c. à s. | Ciboulette | ciselée
+- 1 pincée | Sel et poivre
+1. Faire fondre le beurre à feu doux, ajouter les épinards et les laisser tomber 1 minute.
+2. Verser les œufs battus et remuer sans cesse à la spatule jusqu'à obtenir une texture crémeuse.
+3. Saler, poivrer et parsemer de ciboulette.
+
+## Omelette aux fines herbes
+emoji: 🍳
+type: petit-dejeuner
+temps: 10 min
+portions: 1
+- 3 | Œuf
+- 2 c. à s. | Herbes aromatiques | persil, cerfeuil, estragon
+- 1 c. à s. | Ciboulette
+- 10 g | Beurre
+- 1 pincée | Sel et poivre
+1. Battre les œufs avec les herbes ciselées, le sel et le poivre.
+2. Cuire dans le beurre mousseux à feu moyen en ramenant les bords vers le centre.
+3. Plier l'omelette quand le dessus est encore baveux.
+
+## Pancakes vanille à la farine de riz
+emoji: 🥞
+type: petit-dejeuner
+temps: 20 min
+portions: 2
+- 100 g | Farine de riz
+- 1 c. à c. | Levure chimique
+- 2 | Œuf
+- 150 ml | Lait sans lactose
+- 1/2 c. à c. | Vanille | extrait
+- 1 pincée | Stévia
+- 10 g | Beurre
+1. Mélanger la farine, la levure et la stévia. Ajouter les œufs, le lait et la vanille.
+2. Cuire des petites louches dans une poêle beurrée, 2 minutes par face.
+3. Servir avec un yaourt sans lactose.
+astuce: Le sirop d'érable est OK jusqu'à 2 c. à s., mais il est « dosé » : il fait sortir la recette du mode strict.
+
+## Porridge de millet au lait vanillé
+emoji: 🥣
+type: petit-dejeuner
+temps: 20 min
+portions: 1
+- 50 g | Millet
+- 250 ml | Lait sans lactose
+- 1/2 c. à c. | Vanille
+- 1 pincée | Stévia
+1. Rincer le millet, le cuire 15 minutes dans le lait à feu doux en remuant souvent.
+2. Ajouter la vanille et la stévia, laisser reposer 2 minutes avant de servir.
+
+## Galette de sarrasin à l'œuf
+emoji: 🥞
+type: petit-dejeuner
+temps: 15 min + 1 h de repos
+portions: 2
+- 100 g | Farine de sarrasin
+- 200 ml | Eau
+- 3 | Œuf | 1 pour la pâte, 2 pour garnir
+- 15 g | Beurre
+- 1 pincée | Sel et poivre
+- 1 c. à s. | Ciboulette
+1. Mélanger la farine, l'eau, 1 œuf et le sel. Laisser reposer 1 heure.
+2. Cuire une galette dans une poêle beurrée, la retourner et casser un œuf au centre.
+3. Replier les bords, cuire jusqu'à ce que le blanc soit pris et parsemer de ciboulette.
+
+## Frittata pommes de terre et épinards
+emoji: 🍳
+type: plat
+temps: 30 min
+portions: 2
+- 4 | Œuf
+- 300 g | Pomme de terre | cuites, en rondelles
+- 2 poignées | Épinards (jeunes pousses)
+- 2 c. à s. | Huile d'olive
+- 1 c. à s. | Herbes aromatiques
+- 1 pincée | Sel et poivre
+1. Dorer les pommes de terre dans l'huile, ajouter les épinards.
+2. Verser les œufs battus avec les herbes, le sel et le poivre.
+3. Cuire à couvert 10 minutes à feu doux, puis 3 minutes sous le gril du four.
+
+## Rösti de pommes de terre
+emoji: 🥔
+type: plat
+temps: 25 min
+portions: 2
+- 500 g | Pomme de terre | râpées
+- 1 | Œuf
+- 20 g | Beurre
+- 1 c. à s. | Huile d'olive
+- 1 c. à s. | Ciboulette
+- 1 pincée | Sel et poivre
+1. Presser les pommes de terre râpées dans un torchon pour retirer l'eau.
+2. Mélanger avec l'œuf, la ciboulette, le sel et le poivre.
+3. Cuire en galettes dans le beurre et l'huile, 5 minutes par face, jusqu'à ce qu'elles soient dorées.
+
+## Riz cantonais express
+emoji: 🍚
+type: plat
+temps: 15 min
+portions: 2
+- 300 g cuits | Riz blanc | de la veille, froid
+- 2 | Œuf
+- 2 tranches | Jambon blanc | en dés
+- 1 | Carotte | en petits dés
+- 3 tiges | Ciboule (partie verte)
+- 2 c. à s. | Huile infusée à l'ail
+1. Faire sauter la carotte 3 minutes dans l'huile.
+2. Ajouter les œufs battus, les brouiller rapidement.
+3. Ajouter le riz et le jambon, faire sauter 4 minutes à feu vif, puis la ciboule.
+astuce: Un trait de sauce soja est possible (jusqu'à 2 c. à s.), mais elle est « dosée ».
+
+## Pâtes carbonara sans gluten
+emoji: 🍝
+type: plat
+temps: 20 min
+portions: 2
+- 200 g | Pâtes sans gluten
+- 120 g | Bacon | en lardons
+- 3 | Œuf | jaunes seulement + 1 entier
+- 1 pincée | Sel et poivre | beaucoup de poivre
+1. Cuire les pâtes. Dorer le bacon à sec.
+2. Fouetter les jaunes et l'œuf entier avec beaucoup de poivre.
+3. Hors du feu, mélanger les pâtes, le bacon et les œufs avec un peu d'eau de cuisson, pour une sauce crémeuse.
+astuce: Ajoutez jusqu'à 40 g de parmesan par personne si vous n'êtes pas en mode strict.
+
+## Pot-au-feu
+emoji: 🍲
+type: plat
+temps: 3 h
+portions: 4
+- 1 kg | Bœuf | paleron, gîte
+- 4 | Carotte
+- 2 | Navet
+- 2 | Panais
+- 600 g | Pomme de terre
+- 1 bouquet | Herbes aromatiques | thym, laurier, persil
+- 2,5 l | Eau
+- 1 c. à s. | Sel et poivre
+1. Mettre la viande dans l'eau froide salée avec les herbes, porter à frémissement et écumer.
+2. Laisser cuire 2 heures à petits frémissements.
+3. Ajouter carottes, navets et panais, cuire 40 minutes, puis les pommes de terre pour 25 minutes.
+astuce: Sans oignon ni poireau blanc, le bouillon reste parfumé grâce aux panais et au bouquet garni.
+
+## Navarin d'agneau aux légumes racines
+emoji: 🍖
+type: plat
+temps: 1 h 45
+portions: 4
+- 800 g | Agneau | épaule en morceaux
+- 4 | Carotte
+- 2 | Navet
+- 500 g | Pomme de terre
+- 1 c. à s. | Fécule de maïs
+- 1 bouquet | Herbes aromatiques | thym, romarin
+- 2 c. à s. | Huile infusée à l'ail
+- 800 ml | Eau
+- 1 pincée | Sel et poivre
+1. Dorer l'agneau dans l'huile, saupoudrer de fécule et mélanger.
+2. Mouiller avec l'eau, ajouter les herbes, couvrir et cuire 1 heure.
+3. Ajouter les légumes et cuire encore 35 minutes.
+
+## Poulet au citron et aux herbes
+emoji: 🍋
+type: plat
+temps: 45 min
+portions: 2
+- 2 | Poulet | cuisses ou blancs
+- 1 | Citron
+- 2 c. à s. | Herbes aromatiques | thym, origan
+- 2 c. à s. | Huile infusée à l'ail
+- 400 g | Pomme de terre | en quartiers
+- 1 pincée | Sel et poivre
+1. Mariner le poulet avec le jus et le zeste du citron, l'huile et les herbes.
+2. Disposer avec les pommes de terre dans un plat, saler, poivrer.
+3. Cuire 35 minutes à 200 °C.
+
+## Brochettes de poulet au citron vert, riz
+emoji: 🍢
+type: plat
+temps: 30 min
+portions: 2
+- 300 g | Poulet | en cubes
+- 1 | Citron vert
+- 1 c. à c. | Gingembre | râpé
+- 2 c. à s. | Huile infusée à l'ail
+- 150 g crus | Riz blanc
+- 1 poignée | Herbes aromatiques | coriandre
+1. Mariner le poulet 15 minutes avec le citron vert, le gingembre et l'huile.
+2. Enfiler sur des piques et griller 10 minutes en retournant.
+3. Servir avec le riz et la coriandre.
+
+## Escalopes de dinde panées et frites au four
+emoji: 🦃
+type: plat
+temps: 35 min
+portions: 2
+- 2 | Dinde | escalopes
+- 1 | Œuf
+- 50 g | Farine de maïs
+- 2 c. à s. | Huile d'olive
+- 400 g | Frites | surgelées, au four
+- 1/2 | Citron
+1. Cuire les frites au four selon le paquet.
+2. Passer les escalopes dans l'œuf battu puis dans la farine de maïs.
+3. Les dorer 4 minutes par face dans l'huile. Servir avec le citron.
+
+## Dinde sautée aux pousses de soja
+emoji: 🥢
+type: plat
+temps: 20 min
+portions: 2
+- 250 g | Dinde | en lanières
+- 150 g | Nouilles de riz
+- 150 g | Pousses de soja
+- 1 | Carotte | en julienne
+- 1 c. à c. | Gingembre
+- 2 c. à s. | Vinaigre de riz
+- 2 c. à s. | Huile infusée à l'ail
+- 3 tiges | Ciboule (partie verte)
+1. Réhydrater les nouilles. Saisir la dinde dans l'huile 4 minutes.
+2. Ajouter la carotte, le gingembre et les pousses de soja, sauter 2 minutes.
+3. Ajouter les nouilles et le vinaigre de riz, mélanger, finir avec la ciboule.
+
+## Bœuf sauté au gingembre et pak choï
+emoji: 🥩
+type: plat
+temps: 20 min
+portions: 2
+- 250 g | Bœuf | rumsteck en lanières
+- 3 | Pak choï nain
+- 1 c. à s. | Gingembre | râpé
+- 2 c. à s. | Huile infusée à l'ail
+- 3 tiges | Ciboule (partie verte)
+- 150 g crus | Riz blanc
+1. Cuire le riz. Saisir le bœuf à feu très vif 2 minutes dans l'huile, réserver.
+2. Sauter le pak choï et le gingembre 3 minutes.
+3. Remettre le bœuf, ajouter la ciboule et servir sur le riz.
+
+## Porc sauté au gingembre et nouilles de riz
+emoji: 🐖
+type: plat
+temps: 20 min
+portions: 2
+- 250 g | Porc | filet mignon en lamelles
+- 150 g | Nouilles de riz
+- 2 | Pak choï
+- 1 c. à s. | Gingembre
+- 2 c. à s. | Huile infusée à l'ail
+- 1 | Citron vert
+- 3 tiges | Ciboule (partie verte)
+1. Réhydrater les nouilles. Saisir le porc dans l'huile 4 minutes.
+2. Ajouter le pak choï et le gingembre, cuire 3 minutes.
+3. Mélanger aux nouilles, arroser de citron vert et parsemer de ciboule.
+
+## Steak, frites et salade verte
+emoji: 🥩
+type: plat
+temps: 30 min
+portions: 2
+- 2 | Bœuf | steaks
+- 400 g | Frites
+- 1/2 | Laitue
+- 2 c. à s. | Huile d'olive
+- 1 c. à s. | Vinaigre
+- 10 g | Beurre
+- 1 pincée | Sel et poivre
+1. Cuire les frites au four ou à la friteuse.
+2. Saisir les steaks dans le beurre, saler et poivrer.
+3. Servir avec la laitue assaisonnée d'huile et de vinaigre.
+
+## Veau mijoté aux carottes
+emoji: 🥕
+type: plat
+temps: 1 h 30
+portions: 4
+- 800 g | Veau | sauté de veau
+- 6 | Carotte | en rondelles
+- 2 c. à s. | Huile d'olive
+- 1 bouquet | Herbes aromatiques | thym, laurier
+- 500 ml | Eau
+- 1 c. à s. | Fécule de maïs
+- 1 pincée | Sel et poivre
+1. Dorer le veau dans l'huile, saupoudrer de fécule.
+2. Ajouter les carottes, les herbes et l'eau. Couvrir et mijoter 1 h 15.
+3. Servir avec du riz ou des pommes de terre vapeur.
+
+## Lapin aux herbes et pommes de terre
+emoji: 🐇
+type: plat
+temps: 1 h 15
+portions: 4
+- 1 | Lapin | découpé
+- 800 g | Pomme de terre
+- 3 c. à s. | Huile infusée à l'ail
+- 2 c. à s. | Herbes aromatiques | romarin, thym, sauge
+- 1 | Citron
+- 1 pincée | Sel et poivre
+1. Mariner le lapin avec l'huile, les herbes et le jus de citron.
+2. Disposer dans un plat avec les pommes de terre, saler et poivrer.
+3. Cuire 1 heure à 180 °C en arrosant régulièrement.
+
+## Magret de canard, purée de panais
+emoji: 🦆
+type: plat
+temps: 40 min
+portions: 2
+- 1 | Canard | magret
+- 400 g | Panais
+- 200 g | Pomme de terre
+- 20 g | Beurre
+- 80 ml | Lait sans lactose
+- 1 pincée | Sel et poivre
+1. Cuire panais et pommes de terre 20 minutes à l'eau salée, écraser avec le beurre et le lait.
+2. Quadriller la peau du magret, le cuire côté peau 8 minutes à feu moyen, puis 4 minutes côté chair.
+3. Laisser reposer 5 minutes, trancher et servir sur la purée.
+
+## Saumon au four, riz et pak choï
+emoji: 🐟
+type: plat
+temps: 25 min
+portions: 2
+- 2 pavés | Saumon
+- 150 g crus | Riz blanc
+- 2 | Pak choï
+- 1 c. à c. | Gingembre
+- 1 | Citron
+- 1 c. à s. | Huile infusée à l'ail
+- 2 tiges | Ciboule (partie verte)
+1. Cuire le riz. Enfourner le saumon arrosé de citron 12 minutes à 200 °C.
+2. Sauter le pak choï avec le gingembre dans l'huile.
+3. Servir avec la ciboule ciselée.
+
+## Tartare de saumon au citron vert
+emoji: 🐟
+type: entree
+temps: 15 min
+portions: 2
+- 250 g | Saumon | très frais, sans peau
+- 1 | Citron vert
+- 1/2 | Concombre | en petits dés
+- 2 c. à s. | Ciboulette
+- 1 c. à s. | Huile d'olive
+- 1 pincée | Sel et poivre
+1. Couper le saumon en petits dés au couteau.
+2. Mélanger avec le concombre, la ciboulette, l'huile et le jus de citron vert.
+3. Saler, poivrer et servir aussitôt, bien frais.
+
+## Poisson blanc en papillote au gingembre
+emoji: 🐟
+type: plat
+temps: 25 min
+portions: 2
+- 2 filets | Poisson blanc
+- 1 c. à c. | Gingembre | en julienne
+- 2 tiges | Ciboule (partie verte)
+- 1 | Citron
+- 1 c. à s. | Huile d'olive
+- 150 g crus | Riz blanc
+1. Cuire le riz. Déposer chaque filet sur du papier cuisson avec le gingembre, la ciboule et le citron.
+2. Arroser d'huile, fermer les papillotes.
+3. Cuire 15 minutes à 200 °C.
+
+## Cabillaud au beurre citronné, pommes vapeur
+emoji: 🐟
+type: plat
+temps: 25 min
+portions: 2
+- 2 dos | Cabillaud
+- 400 g | Pomme de terre
+- 30 g | Beurre
+- 1 | Citron
+- 1 c. à s. | Herbes aromatiques | persil
+- 1 pincée | Sel et poivre
+1. Cuire les pommes de terre à la vapeur 20 minutes.
+2. Poêler le cabillaud dans un peu de beurre, 3 minutes par face.
+3. Faire mousser le reste du beurre avec le jus de citron et le persil, napper le poisson.
+
+## Truite meunière
+emoji: 🐟
+type: plat
+temps: 20 min
+portions: 2
+- 2 | Truite | vidées
+- 2 c. à s. | Farine de riz
+- 30 g | Beurre
+- 1 | Citron
+- 1 c. à s. | Herbes aromatiques | persil
+- 400 g | Pomme de terre | vapeur
+1. Fariner les truites, les cuire dans le beurre 5 minutes par face.
+2. Arroser de jus de citron et parsemer de persil.
+3. Servir avec les pommes de terre.
+
+## Fish and chips maison
+emoji: 🐟
+type: plat
+temps: 35 min
+portions: 2
+- 2 dos | Cabillaud
+- 80 g | Farine de riz
+- 2 c. à s. | Fécule de maïs
+- 1 c. à c. | Levure chimique
+- 120 ml | Eau | pétillante, très froide
+- 400 g | Frites
+- 1 | Citron
+- 1 pincée | Sel et poivre
+1. Cuire les frites. Mélanger farine, fécule, levure, sel et eau en une pâte lisse.
+2. Tremper le poisson dans la pâte et le frire 5 minutes dans une huile à 180 °C.
+3. Servir avec les frites et le citron.
+
+## Sardines grillées et roquette
+emoji: 🐟
+type: plat
+temps: 15 min
+portions: 2
+- 8 | Sardines | fraîches, vidées
+- 2 c. à s. | Huile d'olive
+- 1 | Citron
+- 2 poignées | Roquette
+- 1 pincée | Sel et poivre
+1. Badigeonner les sardines d'huile, saler.
+2. Griller 3 minutes par face.
+3. Servir sur la roquette avec le citron.
+
+## Maquereaux rôtis aux carottes
+emoji: 🐟
+type: plat
+temps: 35 min
+portions: 2
+- 2 | Maquereau | vidés
+- 4 | Carotte | en bâtonnets
+- 2 c. à s. | Huile d'olive
+- 1 | Citron
+- 1 c. à s. | Herbes aromatiques | thym
+1. Disposer les carottes huilées dans un plat, enfourner 15 minutes à 200 °C.
+2. Ajouter les maquereaux, le citron en rondelles et le thym.
+3. Cuire encore 15 minutes.
+
+## Moules-frites
+emoji: 🦪
+type: plat
+temps: 30 min
+portions: 2
+- 1,5 kg | Moules | grattées
+- 2 c. à s. | Huile infusée à l'ail
+- 4 tiges | Ciboule (partie verte)
+- 2 c. à s. | Herbes aromatiques | persil
+- 1 | Citron
+- 400 g | Frites
+1. Cuire les frites. Chauffer l'huile dans une grande cocotte, ajouter les moules.
+2. Couvrir et cuire 6 minutes à feu vif en secouant, jusqu'à ce qu'elles s'ouvrent.
+3. Ajouter ciboule, persil et citron, servir avec les frites.
+astuce: La version marinière au vin blanc est possible : un verre de vin (150 ml) reste vert, mais il est « dosé ».
+
+## Saint-Jacques poêlées et purée de panais
+emoji: 🦪
+type: plat
+temps: 30 min
+portions: 2
+- 10 | Coquilles Saint-Jacques | noix
+- 400 g | Panais
+- 30 g | Beurre
+- 60 ml | Lait sans lactose
+- 1/2 | Citron
+- 1 pincée | Sel et poivre
+1. Cuire les panais à l'eau 20 minutes, mixer avec 20 g de beurre et le lait.
+2. Saisir les noix de Saint-Jacques 1 minute par face dans le reste du beurre.
+3. Servir sur la purée avec un filet de citron.
+
+## Calamars à la plancha
+emoji: 🦑
+type: plat
+temps: 15 min
+portions: 2
+- 400 g | Calamars | en anneaux
+- 2 c. à s. | Huile infusée à l'ail
+- 1 | Citron
+- 1 c. à s. | Herbes aromatiques | persil
+- 150 g crus | Riz blanc
+1. Cuire le riz.
+2. Saisir les calamars 2 minutes à feu très vif dans l'huile.
+3. Arroser de citron, parsemer de persil et servir avec le riz.
+
+## Crevettes sautées et riz au citron vert
+emoji: 🍤
+type: plat
+temps: 20 min
+portions: 2
+- 300 g | Crevettes | décortiquées
+- 2 c. à s. | Huile infusée à l'ail
+- 1 c. à c. | Gingembre
+- 1 | Citron vert
+- 150 g crus | Riz blanc
+- 1 poignée | Herbes aromatiques | coriandre
+1. Cuire le riz avec le zeste du citron vert.
+2. Sauter les crevettes avec le gingembre dans l'huile, 3 minutes.
+3. Arroser de jus de citron vert et parsemer de coriandre.
+
+## Riz complet sauté aux légumes
+emoji: 🍚
+type: plat
+temps: 25 min
+portions: 2
+- 300 g cuits | Riz complet
+- 2 | Carotte | en julienne
+- 2 | Pak choï
+- 150 g | Pousses de soja
+- 1 c. à c. | Gingembre
+- 2 c. à s. | Huile infusée à l'ail
+- 1 | Citron vert
+- 3 tiges | Ciboule (partie verte)
+1. Sauter les carottes et le gingembre 3 minutes dans l'huile.
+2. Ajouter pak choï et pousses de soja, puis le riz, et sauter 4 minutes.
+3. Finir avec le citron vert et la ciboule.
+
+## Nouilles soba froides au concombre
+emoji: 🍜
+type: plat
+temps: 15 min
+portions: 2
+- 180 g | Nouilles soba (100 % sarrasin)
+- 1 | Concombre | en julienne
+- 1 | Carotte | en julienne
+- 3 c. à s. | Vinaigre de riz
+- 1 c. à c. | Gingembre | râpé
+- 2 c. à s. | Huile d'olive
+- 3 tiges | Ciboule (partie verte)
+1. Cuire les soba, les rincer à l'eau froide.
+2. Mélanger vinaigre, gingembre et huile.
+3. Mélanger nouilles, légumes et sauce, parsemer de ciboule.
+
+## Polenta crémeuse aux herbes
+emoji: 🌽
+type: plat
+temps: 15 min
+portions: 2
+- 120 g | Polenta
+- 600 ml | Eau
+- 20 g | Beurre
+- 1 c. à s. | Herbes aromatiques
+- 1 pincée | Sel et poivre
+1. Porter l'eau salée à ébullition, verser la polenta en pluie en fouettant.
+2. Cuire 5 à 8 minutes en remuant.
+3. Ajouter le beurre et les herbes.
+
+## Polenta grillée au romarin
+emoji: 🌽
+type: en-cas
+temps: 20 min + 1 h de repos
+portions: 4
+- 200 g | Polenta
+- 800 ml | Eau
+- 3 c. à s. | Huile d'olive
+- 1 c. à s. | Herbes aromatiques | romarin
+- 1 pincée | Sel et poivre
+1. Cuire la polenta dans l'eau salée, l'étaler sur 2 cm dans un plat huilé et laisser prendre 1 heure.
+2. Couper en bâtonnets, badigeonner d'huile et de romarin.
+3. Griller ou dorer à la poêle 3 minutes par face.
+
+## Purée de panais et carottes
+emoji: 🥕
+type: plat
+temps: 30 min
+portions: 4
+- 500 g | Panais
+- 500 g | Carotte
+- 30 g | Beurre
+- 100 ml | Lait sans lactose
+- 1 pincée | Sel et poivre
+1. Cuire les légumes en morceaux 25 minutes à l'eau salée.
+2. Écraser avec le beurre et le lait chaud.
+
+## Gratin de pommes de terre sans lactose
+emoji: 🥔
+type: plat
+temps: 1 h 15
+portions: 4
+- 1 kg | Pomme de terre | en fines rondelles
+- 500 ml | Lait sans lactose
+- 1 c. à s. | Fécule de maïs
+- 30 g | Beurre
+- 1 c. à s. | Herbes aromatiques | thym
+- 1 pincée | Sel et poivre
+1. Délayer la fécule dans le lait, saler, poivrer, ajouter le thym.
+2. Disposer les pommes de terre dans un plat beurré, couvrir du lait.
+3. Parsemer de beurre et cuire 1 heure à 180 °C.
+astuce: Hors mode strict, ajoutez 40 g de comté râpé par personne sur le dessus.
+
+## Poêlée de légumes racines rôtis
+emoji: 🥕
+type: plat
+temps: 45 min
+portions: 4
+- 4 | Carotte
+- 2 | Panais
+- 2 | Navet
+- 400 g | Pomme de terre
+- 3 c. à s. | Huile d'olive
+- 1 c. à s. | Herbes aromatiques | thym, romarin
+- 1 pincée | Sel et poivre
+1. Couper les légumes en gros bâtonnets, les mélanger avec l'huile, les herbes, le sel et le poivre.
+2. Rôtir 40 minutes à 200 °C en retournant à mi-cuisson.
+
+## Frites de panais au four
+emoji: 🍟
+type: en-cas
+temps: 35 min
+portions: 2
+- 400 g | Panais
+- 2 c. à s. | Huile d'olive
+- 1 c. à c. | Herbes aromatiques | thym
+- 1 pincée | Sel et poivre
+1. Couper les panais en bâtonnets, les mélanger avec l'huile et le thym.
+2. Cuire 30 minutes à 210 °C en les retournant à mi-cuisson. Saler.
+
+## Chips de chou kale
+emoji: 🥬
+type: en-cas
+temps: 20 min
+portions: 2
+- 150 g | Chou kale | sans les côtes
+- 1 c. à s. | Huile d'olive
+- 1 pincée | Sel et poivre
+1. Déchirer le kale, bien le sécher, le masser avec l'huile et le sel.
+2. Étaler sur une plaque et cuire 12 à 15 minutes à 150 °C, jusqu'à ce qu'il soit croustillant.
+
+## Velouté de navets et pommes de terre
+emoji: 🥣
+type: entree
+temps: 30 min
+portions: 4
+- 600 g | Navet
+- 300 g | Pomme de terre
+- 1 l | Eau
+- 20 g | Beurre
+- 2 c. à s. | Ciboulette
+- 1 pincée | Sel et poivre
+1. Cuire navets et pommes de terre 25 minutes dans l'eau salée.
+2. Mixer avec le beurre, rectifier l'assaisonnement.
+3. Servir parsemé de ciboulette.
+
+## Soupe carottes et panais au gingembre
+emoji: 🥕
+type: entree
+temps: 35 min
+portions: 4
+- 600 g | Carotte
+- 300 g | Panais
+- 20 g | Gingembre | frais
+- 1 l | Eau
+- 2 c. à s. | Huile d'olive
+- 1 pincée | Sel et poivre
+- 1 c. à s. | Ciboulette
+1. Faire revenir les légumes et le gingembre dans l'huile 5 minutes.
+2. Couvrir d'eau salée et cuire 25 minutes.
+3. Mixer, servir avec la ciboulette.
+
+## Salade de pommes de terre à la ciboulette
+emoji: 🥗
+type: entree
+temps: 25 min
+portions: 4
+- 800 g | Pomme de terre | grenaille
+- 2 | Œuf | durs
+- 3 c. à s. | Ciboulette
+- 4 c. à s. | Huile d'olive
+- 2 c. à s. | Vinaigre
+- 1 pincée | Sel et poivre
+1. Cuire les pommes de terre 20 minutes, les couper tièdes.
+2. Arroser d'huile et de vinaigre, saler, poivrer.
+3. Ajouter les œufs écrasés et la ciboulette.
+
+## Salade de mâche, endive et œuf
+emoji: 🥗
+type: entree
+temps: 15 min
+portions: 2
+- 2 poignées | Mâche
+- 1 | Endive | émincée
+- 2 | Œuf | durs
+- 2 c. à s. | Huile d'olive
+- 1 c. à s. | Vinaigre
+- 1 pincée | Sel et poivre
+1. Cuire les œufs 10 minutes, les écaler et les couper en quartiers.
+2. Mélanger mâche et endive avec la vinaigrette.
+3. Ajouter les œufs.
+
+## Salade de concombre au yaourt et à la menthe
+emoji: 🥒
+type: entree
+temps: 10 min
+portions: 2
+- 1 | Concombre | en fines rondelles
+- 1 pot | Yaourt sans lactose
+- 1 c. à s. | Herbes aromatiques | menthe fraîche
+- 1/2 | Citron
+- 1 pincée | Sel et poivre
+1. Saler le concombre et le laisser dégorger 10 minutes, l'égoutter.
+2. Mélanger avec le yaourt, la menthe et le citron.
+
+## Taboulé de millet aux herbes
+emoji: 🥗
+type: entree
+temps: 25 min
+portions: 4
+- 200 g | Millet
+- 1 | Concombre | en petits dés
+- 1 bouquet | Herbes aromatiques | persil et menthe
+- 4 tiges | Ciboule (partie verte)
+- 2 | Citron
+- 4 c. à s. | Huile d'olive
+- 1 pincée | Sel et poivre
+1. Cuire le millet 15 minutes, l'égrainer et le laisser refroidir.
+2. Ajouter le concombre, les herbes ciselées et la ciboule.
+3. Assaisonner de citron, d'huile, de sel et de poivre.
+
+## Salade de riz au thon et au concombre
+emoji: 🍚
+type: entree
+temps: 20 min
+portions: 2
+- 150 g crus | Riz blanc
+- 1 boîte | Thon en conserve
+- 1/2 | Concombre
+- 2 | Œuf | durs
+- 2 c. à s. | Ciboulette
+- 2 c. à s. | Huile d'olive
+- 1 c. à s. | Vinaigre
+1. Cuire le riz et le refroidir. Cuire les œufs 10 minutes.
+2. Mélanger le riz, le thon émietté, le concombre en dés et les œufs.
+3. Assaisonner d'huile, de vinaigre et de ciboulette.
+
+## Salade de crabe au concombre
+emoji: 🦀
+type: entree
+temps: 10 min
+portions: 2
+- 200 g | Crabe | chair égouttée
+- 1 | Concombre
+- 1 | Citron vert
+- 2 poignées | Jeunes pousses mélangées
+- 1 c. à s. | Huile d'olive
+- 1 c. à s. | Ciboulette
+1. Mélanger le crabe avec le jus de citron vert, l'huile et la ciboulette.
+2. Servir sur les jeunes pousses avec le concombre en rubans.
+
+## Tzatziki et bâtonnets de légumes
+emoji: 🥒
+type: en-cas
+temps: 10 min
+portions: 2
+- 1 pot | Yaourt sans lactose
+- 1/2 | Concombre | râpé et pressé
+- 1 c. à s. | Huile infusée à l'ail
+- 1 c. à s. | Herbes aromatiques | aneth ou menthe
+- 1/2 | Citron
+- 2 | Carotte | en bâtonnets
+- 4 | Radis
+1. Mélanger le yaourt, le concombre, l'huile infusée, les herbes et le citron.
+2. Servir avec les carottes et les radis.
+
+## Riz au lait vanillé sans lactose
+emoji: 🍚
+type: dessert
+temps: 40 min
+portions: 4
+- 100 g | Riz arborio
+- 800 ml | Lait sans lactose
+- 1 | Vanille | gousse fendue
+- 2 pincées | Stévia
+1. Porter le lait à frémissement avec la vanille.
+2. Ajouter le riz et cuire 35 minutes à feu très doux en remuant souvent.
+3. Sucrer à la stévia et servir tiède ou froid.
+
+## Crème vanille sans lactose
+emoji: 🍮
+type: dessert
+temps: 15 min + 2 h au frais
+portions: 4
+- 500 ml | Lait sans lactose
+- 2 | Œuf | jaunes
+- 30 g | Fécule de maïs
+- 1 | Vanille | gousse
+- 2 pincées | Stévia
+1. Chauffer le lait avec la vanille.
+2. Fouetter les jaunes, la fécule et la stévia, verser le lait chaud dessus.
+3. Remettre sur feu doux en fouettant jusqu'à épaississement. Réfrigérer 2 heures.
+
+## Perles de tapioca au lait vanillé
+emoji: 🥛
+type: dessert
+temps: 25 min
+portions: 4
+- 60 g | Tapioca | perles
+- 600 ml | Lait sans lactose
+- 1 | Vanille
+- 2 pincées | Stévia
+1. Cuire le tapioca dans le lait vanillé 20 minutes à feu doux, en remuant.
+2. Sucrer à la stévia, servir tiède ou froid.
+
+## Compote de rhubarbe à la vanille
+emoji: 🌿
+type: dessert
+temps: 20 min
+portions: 4
+- 500 g | Rhubarbe | en tronçons
+- 1 | Vanille | gousse
+- 100 ml | Eau
+- 3 pincées | Stévia
+1. Cuire la rhubarbe avec l'eau et la vanille 15 minutes à couvert.
+2. Sucrer à la stévia. Servir avec un yaourt sans lactose.
+
+## Gâteau au yaourt à la farine de riz
+emoji: 🍰
+type: dessert
+temps: 45 min
+portions: 8
+- 1 pot | Yaourt sans lactose | le pot sert de mesure
+- 3 pots | Farine de riz
+- 3 | Œuf
+- 1/2 pot | Huile d'olive | ou une huile neutre
+- 1 sachet | Levure chimique
+- 1 | Citron | zeste
+- 1 c. à c. | Stévia | en poudre
+1. Préchauffer le four à 180 °C. Mélanger le yaourt, les œufs, la stévia et le zeste.
+2. Ajouter la farine, la levure puis l'huile.
+3. Cuire 35 minutes dans un moule beurré.
+
+## Citronnade à la menthe
+emoji: 🍋
+type: en-cas
+temps: 5 min
+portions: 4
+- 3 | Citron
+- 1 l | Eau | plate ou gazeuse
+- 1 poignée | Herbes aromatiques | menthe
+- 3 pincées | Stévia
+1. Presser les citrons, mélanger avec l'eau et la stévia.
+2. Ajouter la menthe froissée et servir très frais.
+
+## Bouillon de légumes maison
+emoji: 🫕
+type: base
+temps: 1 h
+portions: 6
+- 3 | Carotte
+- 2 | Panais
+- 1 | Navet
+- 1 tige | Ciboule (partie verte)
+- 20 g | Gingembre | facultatif
+- 1 bouquet | Herbes aromatiques | thym, laurier, persil
+- 2 l | Eau
+- 1 c. à c. | Sel et poivre
+1. Mettre tous les ingrédients dans l'eau froide, porter à ébullition.
+2. Laisser frémir 50 minutes, puis filtrer.
+3. Se conserve 4 jours au réfrigérateur ou se congèle en portions.
+astuce: Remplace les bouillons cubes du commerce, qui contiennent presque toujours oignon et ail.
+
+## Bouillon de poulet maison
+emoji: 🍗
+type: base
+temps: 2 h 30
+portions: 8
+- 1 | Poulet | carcasse et ailes
+- 2 | Carotte
+- 1 | Panais
+- 1 bouquet | Herbes aromatiques
+- 2,5 l | Eau
+- 1 c. à c. | Sel et poivre
+1. Couvrir le poulet d'eau froide, porter à frémissement et écumer.
+2. Ajouter les légumes et les herbes, cuire 2 heures à petit feu.
+3. Filtrer, laisser refroidir et dégraisser.
+
+## Beurre citronné aux herbes
+emoji: 🧈
+type: base
+temps: 5 min
+portions: 6
+- 100 g | Beurre | mou
+- 1 | Citron | zeste et 1 c. à s. de jus
+- 2 c. à s. | Herbes aromatiques | persil, estragon
+- 1 c. à s. | Ciboulette
+- 1 pincée | Sel et poivre
+1. Écraser le beurre avec tous les ingrédients.
+2. Rouler en boudin dans du film et réfrigérer. Une rondelle sur une viande ou un poisson grillé.
+
+## Sauce yaourt, citron et herbes
+emoji: 🥣
+type: base
+temps: 5 min
+portions: 4
+- 1 pot | Yaourt sans lactose
+- 1/2 | Citron
+- 1 c. à s. | Huile infusée à l'ail
+- 2 c. à s. | Herbes aromatiques | ciboulette, aneth
+- 1 pincée | Sel et poivre
+1. Mélanger tous les ingrédients. Idéale avec les crudités, le poisson ou les pommes de terre.
+
+# ------------------------------------------------------------
+# Recettes avec des ingrédients dosés (masquées en mode strict)
+# ------------------------------------------------------------
+
+## Shakshuka
+emoji: 🍳
+type: plat
+temps: 30 min
+portions: 2
+- 120 g | Coulis de tomate (passata)
+- 150 g | Poivron rouge | en lanières
+- 4 | Œuf
+- 1 c. à c. | Épices sèches | cumin et paprika
+- 2 c. à s. | Huile infusée à l'ail
+- 1 poignée | Herbes aromatiques | coriandre
+1. Faire fondre le poivron 10 minutes dans l'huile avec les épices.
+2. Ajouter le coulis et laisser mijoter 5 minutes.
+3. Creuser 4 puits, y casser les œufs, couvrir et cuire 6 à 8 minutes. Parsemer de coriandre.
+
+## Tofu brouillé au curcuma
+emoji: 🟨
+type: petit-dejeuner
+temps: 10 min
+portions: 2
+- 300 g | Tofu ferme | émietté
+- 2 poignées | Épinards (jeunes pousses)
+- 1 c. à c. | Épices sèches | curcuma et paprika
+- 1 c. à s. | Huile d'olive
+- 2 tiges | Ciboule (partie verte)
+- 1 pincée | Sel et poivre
+1. Faire revenir le tofu émietté dans l'huile avec les épices, 5 minutes.
+2. Ajouter les épinards et laisser tomber 1 minute.
+3. Saler, poivrer, parsemer de ciboule.
+
+## Pain perdu sans gluten
+emoji: 🍞
+type: petit-dejeuner
+temps: 15 min
+portions: 2
+- 4 tranches | Pain sans gluten
+- 2 | Œuf
+- 150 ml | Lait sans lactose
+- 1/2 c. à c. | Vanille
+- 15 g | Beurre
+- 2 c. à s. | Sirop d'érable
+1. Battre les œufs, le lait et la vanille.
+2. Tremper les tranches de pain, les dorer dans le beurre 2 minutes par face.
+3. Servir avec un filet de sirop d'érable.
+
+## Granola maison sans miel
+emoji: 🥣
+type: petit-dejeuner
+temps: 35 min
+portions: 8
+- 300 g | Flocons d'avoine
+- 60 g | Graines de courge
+- 60 g | Noix de coco râpée
+- 80 ml | Sirop d'érable
+- 3 c. à s. | Huile d'olive | ou de coco
+- 1 c. à c. | Épices sèches | cannelle
+1. Mélanger tous les ingrédients sur une plaque.
+2. Cuire 25 minutes à 160 °C en remuant toutes les 10 minutes.
+3. Laisser refroidir et conserver en bocal. Une portion = 40 g environ.
+astuce: Les granolas du commerce contiennent souvent miel, inuline ou fruits secs.
+
+## Smoothie kiwi, banane et épinards
+emoji: 🥝
+type: petit-dejeuner
+temps: 5 min
+portions: 1
+- 1 | Kiwi
+- 1/2 | Banane (ferme)
+- 1 poignée | Épinards (jeunes pousses)
+- 200 ml | Lait d'amande
+1. Mixer tous les ingrédients jusqu'à obtenir une texture lisse.
+
+## Muffins aux myrtilles
+emoji: 🧁
+type: petit-dejeuner
+temps: 35 min
+portions: 8
+- 200 g | Farine de riz
+- 2 c. à c. | Levure chimique
+- 80 g | Sucre
+- 2 | Œuf
+- 150 ml | Lait sans lactose
+- 70 g | Beurre | fondu
+- 150 g | Myrtilles
+1. Préchauffer le four à 180 °C. Mélanger farine, levure et sucre.
+2. Ajouter les œufs, le lait et le beurre, puis les myrtilles.
+3. Répartir dans 8 moules et cuire 22 minutes.
+
+## Bowl de saumon façon poké
+emoji: 🥗
+type: plat
+temps: 25 min
+portions: 2
+- 250 g | Saumon | très frais, en dés
+- 150 g crus | Riz blanc
+- 1/2 | Concombre
+- 1 | Carotte | râpée
+- 90 g | Edamame | décortiqués
+- 60 g | Avocat | soit 1/8 d'avocat par personne
+- 2 c. à s. | Sauce soja
+- 1 c. à s. | Graines de sésame
+- 2 tiges | Ciboule (partie verte)
+1. Cuire le riz et le laisser tiédir.
+2. Mariner le saumon 10 minutes dans la sauce soja.
+3. Garnir les bols de riz, saumon, légumes et edamame. Parsemer de sésame et de ciboule.
+
+## Saumon laqué au sirop d'érable et brocoli
+emoji: 🐟
+type: plat
+temps: 25 min
+portions: 2
+- 2 pavés | Saumon
+- 2 c. à s. | Sauce soja
+- 1 c. à s. | Sirop d'érable
+- 1 c. à c. | Gingembre
+- 150 g | Brocoli (têtes)
+- 150 g crus | Riz blanc
+1. Mélanger sauce soja, sirop d'érable et gingembre, en badigeonner le saumon.
+2. Cuire 12 minutes à 200 °C en badigeonnant à mi-cuisson.
+3. Servir avec le riz et le brocoli vapeur.
+
+## Bœuf aux brocolis
+emoji: 🥦
+type: plat
+temps: 20 min
+portions: 2
+- 250 g | Bœuf | en lanières
+- 150 g | Brocoli (têtes)
+- 2 c. à s. | Sauce soja
+- 1 c. à c. | Gingembre
+- 1 c. à c. | Fécule de maïs
+- 2 c. à s. | Huile infusée à l'ail
+- 150 g crus | Riz blanc
+1. Cuire le riz. Blanchir le brocoli 2 minutes.
+2. Saisir le bœuf dans l'huile, ajouter le brocoli et le gingembre.
+3. Délayer la fécule dans la sauce soja et 3 c. à s. d'eau, verser et laisser épaissir.
+
+## Spaghetti bolognaise sans gluten
+emoji: 🍝
+type: plat
+temps: 45 min
+portions: 4
+- 400 g | Pâtes sans gluten
+- 400 g | Bœuf | haché
+- 2 | Carotte | en petits dés
+- 240 g | Coulis de tomate (passata)
+- 2 c. à s. | Concentré de tomate
+- 2 c. à s. | Huile infusée à l'ail
+- 1 c. à s. | Herbes aromatiques | origan, basilic
+- 80 g | Parmesan
+1. Faire revenir la carotte dans l'huile, ajouter la viande et la dorer.
+2. Ajouter le coulis, le concentré et les herbes, mijoter 25 minutes.
+3. Servir sur les pâtes avec le parmesan.
+
+## Hachis parmentier
+emoji: 🥔
+type: plat
+temps: 1 h
+portions: 4
+- 500 g | Bœuf | haché
+- 1 kg | Pomme de terre
+- 2 | Carotte | râpées
+- 2 c. à s. | Concentré de tomate
+- 150 ml | Lait sans lactose
+- 40 g | Beurre
+- 1 c. à s. | Herbes aromatiques | thym
+- 80 g | Emmental | râpé
+1. Cuire les pommes de terre et les écraser avec le lait et 30 g de beurre.
+2. Dorer la viande et les carottes, ajouter le concentré et le thym.
+3. Monter le plat : viande, purée, emmental et beurre. Gratiner 20 minutes à 200 °C.
+
+## Burger maison sans gluten
+emoji: 🍔
+type: plat
+temps: 25 min
+portions: 2
+- 2 | Bœuf | steaks hachés
+- 2 tranches | Pain sans gluten | par burger, toastées
+- 40 g | Cheddar
+- 2 feuilles | Laitue
+- 1 | Tomate | en rondelles
+- 2 c. à s. | Ketchup | 1 par personne
+- 200 g | Frites
+1. Cuire les steaks, poser le cheddar dessus en fin de cuisson.
+2. Toaster le pain, monter les burgers avec la laitue, la tomate et le ketchup.
+3. Servir avec les frites.
+
+## Croque-monsieur sans gluten
+emoji: 🥪
+type: plat
+temps: 15 min
+portions: 2
+- 4 tranches | Pain sans gluten
+- 2 tranches | Jambon blanc
+- 80 g | Emmental | râpé
+- 15 g | Beurre
+1. Beurrer le pain, garnir de jambon et d'emmental.
+2. Fermer et dorer à la poêle ou au four 10 minutes.
+3. Servir avec une salade verte.
+
+## Fajitas de poulet aux poivrons
+emoji: 🌯
+type: plat
+temps: 25 min
+portions: 2
+- 4 | Tortillas de maïs
+- 250 g | Poulet | en lanières
+- 75 g | Poivron rouge
+- 75 g | Poivron vert
+- 1 c. à c. | Épices sèches | paprika, cumin
+- 1 | Citron vert
+- 1 c. à s. | Huile infusée à l'ail
+- 40 g | Cheddar | râpé
+1. Saisir le poulet et les poivrons dans l'huile avec les épices, 8 minutes.
+2. Arroser de citron vert.
+3. Garnir les tortillas chaudes et parsemer de cheddar.
+
+## Poulet basquaise
+emoji: 🍗
+type: plat
+temps: 50 min
+portions: 4
+- 4 | Poulet | cuisses
+- 150 g | Poivron rouge
+- 150 g | Poivron vert
+- 240 g | Coulis de tomate (passata)
+- 2 c. à s. | Huile infusée à l'ail
+- 1 c. à c. | Épices sèches | piment d'Espelette
+- 1 c. à s. | Herbes aromatiques | thym
+- 300 g crus | Riz blanc
+1. Dorer le poulet dans l'huile, réserver. Faire revenir les poivrons 10 minutes.
+2. Ajouter le coulis, les épices, le thym et le poulet. Couvrir et mijoter 30 minutes.
+3. Servir avec le riz.
+
+## Blanquette de veau légère
+emoji: 🍲
+type: plat
+temps: 1 h 30
+portions: 4
+- 800 g | Veau | épaule
+- 3 | Carotte
+- 300 g | Champignons en conserve | égouttés
+- 1 l | Bouillon sans oignon ni ail
+- 200 ml | Crème liquide
+- 2 c. à s. | Fécule de maïs
+- 1 | Citron
+- 300 g crus | Riz blanc
+1. Cuire le veau et les carottes dans le bouillon 1 heure à frémissement.
+2. Ajouter les champignons. Délayer la fécule dans la crème, verser et laisser épaissir 5 minutes.
+3. Ajouter un trait de citron et servir avec le riz.
+
+## Pad thaï aux crevettes
+emoji: 🍜
+type: plat
+temps: 25 min
+portions: 2
+- 150 g | Nouilles de riz
+- 200 g | Crevettes
+- 2 | Œuf
+- 150 g | Pousses de soja
+- 3 tiges | Ciboule (partie verte)
+- 40 g | Cacahuètes | concassées
+- 1 | Citron vert
+- 2 c. à s. | Sauce soja
+- 1 c. à s. | Sauce poisson
+- 1 c. à s. | Sucre
+- 2 c. à s. | Huile infusée à l'ail
+1. Réhydrater les nouilles. Mélanger sauce soja, sauce poisson, sucre et jus de citron vert.
+2. Sauter les crevettes dans l'huile, pousser sur le côté et brouiller les œufs.
+3. Ajouter nouilles, sauce et pousses de soja, sauter 2 minutes. Servir avec ciboule et cacahuètes.
+
+## Soupe thaïe coco et crevettes
+emoji: 🍲
+type: plat
+temps: 25 min
+portions: 2
+- 200 g | Crevettes
+- 120 ml | Lait de coco (conserve)
+- 500 ml | Bouillon sans oignon ni ail
+- 1 c. à s. | Gingembre
+- 1 c. à s. | Sauce poisson
+- 1 | Citron vert
+- 2 | Pak choï
+- 100 g | Nouilles de riz
+- 1 poignée | Herbes aromatiques | coriandre
+1. Porter le bouillon à frémissement avec le gingembre, ajouter le lait de coco et la sauce poisson.
+2. Ajouter le pak choï et les nouilles, puis les crevettes pour 3 minutes.
+3. Finir avec le citron vert et la coriandre.
+
+## Curry de légumes au tofu
+emoji: 🍛
+type: plat
+temps: 35 min
+portions: 4
+- 400 g | Tofu ferme | en cubes
+- 240 ml | Lait de coco (conserve)
+- 3 | Carotte
+- 400 g | Pomme de terre
+- 2 poignées | Épinards (jeunes pousses)
+- 2 c. à c. | Épices sèches | curry, curcuma
+- 1 c. à s. | Gingembre
+- 2 c. à s. | Huile infusée à l'ail
+- 300 g crus | Riz blanc
+1. Dorer le tofu dans l'huile, réserver. Faire revenir carottes, pommes de terre, épices et gingembre.
+2. Ajouter le lait de coco et 200 ml d'eau, mijoter 20 minutes.
+3. Ajouter le tofu et les épinards. Servir avec le riz.
+
+## Tempeh laqué, riz et pak choï
+emoji: 🥢
+type: plat
+temps: 25 min
+portions: 2
+- 200 g | Tempeh | en tranches
+- 2 c. à s. | Sauce soja
+- 1 c. à s. | Sirop d'érable
+- 1 c. à c. | Gingembre
+- 2 | Pak choï
+- 150 g crus | Riz blanc
+- 1 c. à s. | Huile d'olive
+1. Dorer le tempeh dans l'huile 3 minutes par face.
+2. Ajouter la sauce soja, le sirop d'érable et le gingembre, laisser laquer 2 minutes.
+3. Servir avec le riz et le pak choï sauté.
+
+## Bowl de quinoa, edamame et graines
+emoji: 🥗
+type: plat
+temps: 20 min
+portions: 2
+- 100 g crus | Quinoa
+- 150 g | Edamame
+- 1 | Carotte | râpée
+- 1/2 | Concombre
+- 2 c. à s. | Graines de courge
+- 2 c. à s. | Sauce soja
+- 1/2 | Citron
+- 1 c. à s. | Huile d'olive
+1. Cuire le quinoa 12 minutes, cuire les edamame 4 minutes.
+2. Mélanger sauce soja, citron et huile.
+3. Répartir quinoa, légumes et edamame dans les bols, arroser de sauce, parsemer de graines.
+
+## Bowl de patate douce et pois chiches
+emoji: 🍠
+type: plat
+temps: 35 min
+portions: 2
+- 150 g | Patate douce | en cubes
+- 100 g crus | Quinoa
+- 80 g | Pois chiches (conserve, rincés)
+- 2 poignées | Épinards (jeunes pousses)
+- 1 c. à s. | Tahini
+- 1/2 | Citron
+- 2 c. à s. | Graines de courge
+- 1 c. à s. | Huile d'olive
+1. Rôtir la patate douce et les pois chiches huilés 25 minutes à 200 °C. Cuire le quinoa.
+2. Délayer le tahini avec le citron et 2 c. à s. d'eau.
+3. Garnir les bols, napper de sauce et parsemer de graines.
+
+## Ratatouille
+emoji: 🍆
+type: plat
+temps: 1 h
+portions: 4
+- 300 g | Aubergine
+- 260 g | Courgette
+- 300 g | Poivron rouge
+- 4 | Tomate
+- 3 c. à s. | Huile infusée à l'ail
+- 1 c. à s. | Herbes aromatiques | thym, basilic
+- 1 pincée | Sel et poivre
+1. Faire revenir chaque légume séparément dans l'huile.
+2. Réunir dans une cocotte avec les tomates et le thym.
+3. Mijoter 35 minutes à couvert. Basilic au moment de servir.
+
+## Tartiflette légère
+emoji: 🧀
+type: plat
+temps: 1 h
+portions: 4
+- 1 kg | Pomme de terre
+- 150 g | Bacon | en lardons
+- 160 g | Reblochon
+- 4 c. à s. | Crème fraîche
+- 50 g | Poireau (partie verte)
+- 1 pincée | Sel et poivre
+1. Cuire les pommes de terre, les couper en rondelles.
+2. Dorer les lardons et le vert de poireau.
+3. Monter le gratin, napper de crème, couvrir de reblochon. Cuire 25 minutes à 200 °C.
+
+## Quiche lorraine sans pâte
+emoji: 🥧
+type: plat
+temps: 45 min
+portions: 4
+- 4 | Œuf
+- 200 g | Bacon | en lardons
+- 300 ml | Lait sans lactose
+- 120 ml | Crème liquide
+- 2 c. à s. | Fécule de maïs
+- 100 g | Emmental
+- 1 pincée | Sel et poivre
+1. Dorer les lardons. Fouetter œufs, lait, crème, fécule, sel et poivre.
+2. Verser dans un moule beurré avec les lardons et l'emmental.
+3. Cuire 35 minutes à 180 °C.
+
+## Risotto aux champignons
+emoji: 🍄
+type: plat
+temps: 35 min
+portions: 2
+- 160 g | Riz arborio
+- 150 g | Champignons en conserve
+- 700 ml | Bouillon sans oignon ni ail
+- 40 g | Parmesan
+- 20 g | Beurre
+- 1 c. à s. | Huile infusée à l'ail
+- 1 c. à s. | Herbes aromatiques | persil
+1. Nacrer le riz dans l'huile, ajouter le bouillon louche par louche pendant 18 minutes.
+2. Ajouter les champignons à mi-cuisson.
+3. Hors du feu, incorporer le beurre, le parmesan et le persil.
+
+## Gratin dauphinois au comté
+emoji: 🥔
+type: plat
+temps: 1 h 15
+portions: 4
+- 1 kg | Pomme de terre
+- 400 ml | Lait sans lactose
+- 4 c. à s. | Crème fraîche
+- 160 g | Comté | râpé
+- 1 c. à s. | Huile infusée à l'ail
+- 1 pincée | Sel et poivre
+1. Badigeonner le plat d'huile infusée, y disposer les pommes de terre en rondelles.
+2. Mélanger lait, crème, sel et poivre, verser.
+3. Couvrir de comté et cuire 1 heure à 180 °C.
+
+## Minestrone
+emoji: 🍲
+type: entree
+temps: 45 min
+portions: 4
+- 2 | Carotte
+- 260 g | Courgette
+- 300 g | Haricots verts
+- 300 g | Pomme de terre
+- 240 g | Coulis de tomate (passata)
+- 1 l | Bouillon sans oignon ni ail
+- 100 g | Pâtes sans gluten | petites
+- 2 c. à s. | Huile infusée à l'ail
+- 1 c. à s. | Herbes aromatiques | basilic
+1. Faire revenir les légumes en dés dans l'huile 5 minutes.
+2. Ajouter le bouillon et le coulis, cuire 20 minutes.
+3. Ajouter les pâtes pour 10 minutes, puis le basilic.
+
+## Velouté de potimarron
+emoji: 🎃
+type: entree
+temps: 35 min
+portions: 4
+- 300 g | Potimarron
+- 300 g | Carotte
+- 300 g | Pomme de terre
+- 1 l | Bouillon sans oignon ni ail
+- 4 c. à s. | Crème fraîche
+- 1 pincée | Épices sèches | muscade
+1. Cuire les légumes en morceaux dans le bouillon 25 minutes.
+2. Mixer avec la crème et la muscade.
+
+## Gaspacho
+emoji: 🍅
+type: entree
+temps: 15 min + 2 h au frais
+portions: 4
+- 4 | Tomate
+- 1 | Concombre
+- 300 g | Poivron rouge
+- 3 c. à s. | Huile infusée à l'ail
+- 1 c. à s. | Vinaigre
+- 1 pincée | Sel et poivre
+1. Mixer tous les légumes avec l'huile et le vinaigre.
+2. Saler, poivrer et réfrigérer 2 heures. Servir très frais.
+
+## Salade caprese
+emoji: 🍅
+type: entree
+temps: 10 min
+portions: 2
+- 2 | Tomate
+- 80 g | Mozzarella
+- 1 poignée | Herbes aromatiques | basilic
+- 2 c. à s. | Huile d'olive
+- 1 pincée | Sel et poivre
+1. Alterner rondelles de tomate et de mozzarella.
+2. Arroser d'huile, saler, poivrer et parsemer de basilic.
+
+## Salade grecque
+emoji: 🥗
+type: entree
+temps: 15 min
+portions: 2
+- 1 | Concombre
+- 2 | Tomate
+- 150 g | Poivron vert
+- 80 g | Feta
+- 16 | Olives
+- 2 c. à s. | Huile d'olive
+- 1 c. à c. | Herbes aromatiques | origan
+1. Couper les légumes en gros morceaux.
+2. Ajouter les olives et la feta en bloc ou émiettée.
+3. Arroser d'huile et parsemer d'origan.
+
+## Salade de lentilles à la feta
+emoji: 🥗
+type: entree
+temps: 15 min
+portions: 2
+- 90 g | Lentilles (conserve, rincées)
+- 1 | Carotte | râpée
+- 3 tiges | Ciboule (partie verte)
+- 60 g | Feta
+- 2 c. à s. | Huile d'olive
+- 1 c. à s. | Vinaigre
+- 1 c. à c. | Moutarde
+1. Bien rincer et égoutter les lentilles.
+2. Mélanger avec la carotte et la ciboule.
+3. Assaisonner de vinaigrette moutarde et émietter la feta.
+astuce: Les lentilles en conserve, bien rincées, perdent une partie de leurs GOS dans l'eau.
+
+## Salade de pâtes, mozzarella et tomates cerises
+emoji: 🍝
+type: entree
+temps: 20 min
+portions: 2
+- 150 g | Pâtes sans gluten
+- 10 | Tomate cerise
+- 80 g | Mozzarella | billes
+- 10 | Olives
+- 1 poignée | Herbes aromatiques | basilic
+- 2 c. à s. | Huile d'olive
+1. Cuire les pâtes, les rincer à l'eau froide.
+2. Mélanger avec les tomates coupées, la mozzarella, les olives et le basilic.
+3. Assaisonner d'huile.
+
+## Coleslaw
+emoji: 🥬
+type: entree
+temps: 15 min
+portions: 4
+- 300 g | Chou blanc | finement émincé
+- 2 | Carotte | râpées
+- 4 c. à s. | Mayonnaise
+- 1 c. à s. | Vinaigre
+- 1 pincée | Sel et poivre
+1. Mélanger le chou et les carottes.
+2. Ajouter la mayonnaise et le vinaigre, saler, poivrer.
+3. Laisser reposer 30 minutes au frais.
+
+## Cookies au beurre de cacahuète
+emoji: 🍪
+type: dessert
+temps: 20 min
+portions: 12
+- 200 g | Beurre de cacahuète
+- 100 g | Sucre
+- 1 | Œuf
+- 60 g | Chocolat noir | en pépites
+1. Mélanger le beurre de cacahuète, le sucre et l'œuf.
+2. Ajouter les pépites, former 12 boules et les aplatir sur une plaque.
+3. Cuire 10 minutes à 180 °C. Ils durcissent en refroidissant.
+
+## Banana bread à la farine de riz
+emoji: 🍌
+type: dessert
+temps: 1 h
+portions: 10
+- 2 | Banane (ferme)
+- 2 | Œuf
+- 200 g | Farine de riz
+- 2 c. à c. | Levure chimique
+- 80 g | Sucre
+- 80 g | Beurre | fondu
+- 1 c. à c. | Épices sèches | cannelle
+1. Écraser les bananes, ajouter les œufs, le sucre et le beurre.
+2. Incorporer la farine, la levure et la cannelle.
+3. Cuire 45 minutes à 175 °C dans un moule à cake.
+
+## Ananas rôti à la vanille
+emoji: 🍍
+type: dessert
+temps: 20 min
+portions: 4
+- 560 g | Ananas | en tranches, soit 140 g par personne
+- 20 g | Beurre
+- 2 c. à s. | Sirop d'érable
+- 1 | Vanille | gousse
+1. Dorer les tranches d'ananas dans le beurre avec la vanille.
+2. Ajouter le sirop d'érable et laisser caraméliser 2 minutes.
+
+## Brochettes de fruits frais
+emoji: 🍢
+type: dessert
+temps: 10 min
+portions: 4
+- 260 g | Fraise
+- 280 g | Ananas
+- 4 | Kiwi
+- 300 g | Melon
+1. Couper les fruits en morceaux et les enfiler sur des piques en alternant.
+
+## Compote de fraises et rhubarbe
+emoji: 🍓
+type: dessert
+temps: 20 min
+portions: 4
+- 400 g | Rhubarbe
+- 260 g | Fraise
+- 4 c. à s. | Sucre
+1. Cuire la rhubarbe et le sucre 10 minutes.
+2. Ajouter les fraises coupées et cuire 5 minutes. Servir froid.
+
+## Energy balls avoine et chocolat
+emoji: 🍫
+type: en-cas
+temps: 15 min
+portions: 12
+- 120 g | Flocons d'avoine
+- 100 g | Beurre de cacahuète
+- 4 c. à s. | Sirop d'érable
+- 60 g | Chocolat noir | en pépites
+1. Mélanger tous les ingrédients.
+2. Former 12 boules et réfrigérer 30 minutes.
+
+## Pop-corn maison
+emoji: 🍿
+type: en-cas
+temps: 10 min
+portions: 2
+- 60 g | Pop-corn | grains de maïs à éclater
+- 1 c. à s. | Huile d'olive
+- 1 pincée | Sel et poivre
+1. Chauffer l'huile dans une casserole, ajouter les grains et couvrir.
+2. Secouer jusqu'à ce que les éclatements cessent. Saler.
+
+## Yaourt, fruits rouges et graines
+emoji: 🍓
+type: en-cas
+temps: 5 min
+portions: 1
+- 1 pot | Yaourt sans lactose
+- 60 g | Framboises
+- 1 c. à s. | Graines de chia
+- 1 c. à c. | Sirop d'érable
+1. Verser le yaourt, ajouter les framboises, les graines et le sirop.
+
+## Sauce tomate maison
+emoji: 🍅
+type: base
+temps: 25 min
+portions: 4
+- 240 g | Coulis de tomate (passata)
+- 2 c. à s. | Concentré de tomate
+- 2 c. à s. | Huile infusée à l'ail
+- 1 c. à s. | Herbes aromatiques | basilic, origan
+- 1 pincée | Sucre
+- 1 pincée | Sel et poivre
+1. Chauffer l'huile, ajouter tous les ingrédients et mijoter 20 minutes.
+2. Une portion = 60 g de coulis par personne : de quoi napper des pâtes ou une pizza.
+astuce: Les sauces tomate du commerce contiennent presque toujours de l'oignon et de l'ail.

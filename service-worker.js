@@ -1,18 +1,18 @@
 /* Service worker : met l'appli en cache pour un usage hors ligne.
    Stratégie « réseau d'abord » avec délai court : la dernière version est servie
    quand le réseau répond vite (< 2,5 s), sinon la copie en cache (hors ligne, réseau faible). */
-const VERSION = 'fodmap-v6';
+const VERSION = 'fodmap-v8';
 const ASSETS = [
   './',
   'index.html',
   // Même numéro que dans index.html (?v=) : la page, son code et ses données restent assortis.
-  'styles.css?v=6',
-  'app.js?v=6',
+  'styles.css?v=8',
+  'app.js?v=8',
   'manifest.webmanifest',
-  'data/niveau-1.txt?v=6',
-  'data/niveau-2.txt?v=6',
-  'data/niveau-3.txt?v=6',
-  'data/recettes.txt?v=6',
+  'data/niveau-1.txt?v=8',
+  'data/niveau-2.txt?v=8',
+  'data/niveau-3.txt?v=8',
+  'data/recettes.txt?v=8',
   'icons/icon.svg',
   'icons/icon-192.png',
   'icons/icon-512.png',

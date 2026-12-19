@@ -9,7 +9,7 @@ Application web gratuite et libre, installable sur iPhone et Android, qui foncti
 
 [**➜ Ouvrir l'application**](https://arthurfernandez666.github.io/fodmap/) · [Documentation](docs/DOCUMENTATION.md) · [English](README.en.md)
 
-![Licence MIT](https://img.shields.io/badge/licence-MIT-green) ![PWA](https://img.shields.io/badge/PWA-hors%20ligne-blue) ![490 aliments](https://img.shields.io/badge/aliments-490-orange) ![31 recettes](https://img.shields.io/badge/recettes-31-yellow) ![Sans dépendance](https://img.shields.io/badge/d%C3%A9pendances-0-lightgrey)
+![Licence MIT](https://img.shields.io/badge/licence-MIT-green) ![PWA](https://img.shields.io/badge/PWA-hors%20ligne-blue) ![490 aliments](https://img.shields.io/badge/aliments-490-orange) ![136 recettes](https://img.shields.io/badge/recettes-136-yellow) ![Sans dépendance](https://img.shields.io/badge/d%C3%A9pendances-0-lightgrey)
 
 </div>
 
@@ -30,10 +30,10 @@ Cette appli répond vite à une question simple, au supermarché comme au restau
 
 - 🔎 **Recherche instantanée**, tolérante aux fautes, aux accents et aux synonymes (« pome », « oeuf », « brocolis »).
 - 🚦 **Feu tricolore par aliment** : ✅ OK, ⚠️ limité (portion maximale indiquée), ⛔ à éviter.
-- 🟡 **Mode strict** : seuls les aliments « à volonté » restent verts ; ceux qui ne sont OK que jusqu'à une certaine quantité passent en jaune.
-- 🌱 **Régime Végétarien / Végétalien / Tout** (Végétarien par défaut) : masque les aliments et les recettes qui ne conviennent pas.
+- 🟡 **Mode strict** : seuls les aliments « à volonté » restent verts ; ceux qui ne sont OK que jusqu'à une certaine quantité passent en jaune, et les recettes qui en contiennent sont masquées.
+- 🌱 **Régime Tout / Piscivore / Végétarien / Végétalien** (Végétarien par défaut) : masque les aliments et les recettes qui ne conviennent pas.
 - 🔀 **Filtres cumulables** : OK, OK dosé, Limité, À éviter, Favoris et Pièges se combinent ; « Tout » les remet à zéro.
-- 🍲 **31 recettes compatibles** (petit-déjeuner, plats, entrées, desserts, en-cas, sauces), filtrables par type ou par aliment. Les quantités restent dans les portions vertes par personne.
+- 🍲 **136 recettes compatibles** (petit-déjeuner, plats, entrées, desserts, en-cas, sauces), filtrables par type ou par aliment. Les quantités restent dans les portions vertes par personne.
 - 📋 **Fiche détaillée** : portions avec leur couleur, sous-groupes FODMAP en cause, conseils et alternatives.
 - 🧩 **Filtres** par catégorie, par couleur et par sous-groupe (fructanes, GOS, lactose, excès de fructose, sorbitol, mannitol), plus ★ favoris et ⚠️ pièges (FODMAP cachés).
 - 📚 **Trois tailles de base** : Essentiel (100 aliments), Courant (204, par défaut), Complet (490, avec les plats et produits transformés).

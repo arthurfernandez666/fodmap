@@ -56,8 +56,8 @@ Nouilles de riz | 🍜 | à volonté=v | syn: vermicelles de riz, nouilles chino
 @ proteines
 Agneau | 🍖 | à volonté=v | syn: gigot, côtelette | régime: omnivore
 Dinde | 🍗 | à volonté=v | régime: omnivore
-Thon en conserve | 🐟 | à volonté=v | syn: thon | note: Au naturel ou à l'huile ; éviter les sauces. | régime: omnivore
-Crevettes | 🦐 | à volonté=v | syn: crevette, gambas | régime: omnivore
+Thon en conserve | 🐟 | à volonté=v | syn: thon | note: Au naturel ou à l'huile ; éviter les sauces. | régime: piscivore
+Crevettes | 🦐 | à volonté=v | syn: crevette, gambas | régime: piscivore
 Tofu soyeux | 🍱 | 1/2 tasse (100 g)=r:gos | alt: Tofu ferme
 Tempeh | 🍱 | 100 g=v
 Jambon blanc | 🍖 | à volonté=v | syn: jambon | note: Vérifier l'étiquette (dextrose ok ; éviter oignon, ail, lactose ajoutés). | régime: omnivore

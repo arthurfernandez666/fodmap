@@ -270,11 +270,12 @@ body[data-tab="recettes"] .for-aliments { display: none !important; }
 /* ---------- Sélecteurs base / mode / régime ---------- */
 .segmented[data-pref="mode"] button[data-value="strict"][aria-checked="true"] { background: var(--y-bg); color: var(--y); }
 @media (max-width: 600px) {
-  /* Base sur toute la largeur ; mode et régime côte à côte en dessous */
-  .row.controls { display: grid; grid-template-columns: auto 1fr; gap: 6px; }
-  .row.controls .segmented[data-pref="base"] { grid-column: 1 / -1; }
-  .row.controls .segmented[data-pref="mode"] button,
-  .row.controls .segmented[data-pref="diet"] button { padding: 6px 6px; font-size: .8rem; }
+  /* Base et mode côte à côte ; régime (4 choix) sur toute la largeur en dessous.
+     Dans l'onglet Recettes (base masquée), le mode occupe seul la première ligne. */
+  .row.controls { display: grid; grid-template-columns: 1fr auto; gap: 6px; }
+  body[data-tab="recettes"] .row.controls .segmented[data-pref="mode"] { grid-column: 1 / -1; }
+  .row.controls .segmented[data-pref="diet"] { grid-column: 1 / -1; }
+  .row.controls .segmented button { padding: 6px 6px; font-size: .8rem; }
 }
 
 /* ---------- Bouton « Tout » des filtres rapides ---------- */

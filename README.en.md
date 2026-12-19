@@ -9,7 +9,7 @@ A free, open-source web app that installs on iPhone and Android and works offlin
 
 [**➜ Open the app**](https://arthurfernandez666.github.io/fodmap/) · [Documentation (FR)](docs/DOCUMENTATION.md) · [Français](README.md)
 
-![MIT License](https://img.shields.io/badge/license-MIT-green) ![PWA](https://img.shields.io/badge/PWA-offline-blue) ![490 foods](https://img.shields.io/badge/foods-490-orange) ![31 recipes](https://img.shields.io/badge/recipes-31-yellow) ![No dependencies](https://img.shields.io/badge/dependencies-0-lightgrey)
+![MIT License](https://img.shields.io/badge/license-MIT-green) ![PWA](https://img.shields.io/badge/PWA-offline-blue) ![490 foods](https://img.shields.io/badge/foods-490-orange) ![31 recipes](https://img.shields.io/badge/recipes-136-yellow) ![No dependencies](https://img.shields.io/badge/dependencies-0-lightgrey)
 
 </div>
 
@@ -32,10 +32,10 @@ This app answers one simple question, at the supermarket or the restaurant: *can
 
 - 🔎 **Instant search**, tolerant of typos, accents and synonyms.
 - 🚦 **Traffic light for each food**: ✅ OK, ⚠️ limited (maximum serving shown), ⛔ avoid.
-- 🟡 **Strict mode**: only "eat freely" foods stay green; foods that are OK only up to a given amount turn yellow.
-- 🌱 **Vegetarian / Vegan / All diet selector** (Vegetarian by default): hides foods and recipes that don't fit.
+- 🟡 **Strict mode**: only "eat freely" foods stay green; foods that are OK only up to a given amount turn yellow, and recipes containing them are hidden.
+- 🌱 **All / Pescatarian / Vegetarian / Vegan diet selector** (Vegetarian by default): hides foods and recipes that don't fit.
 - 🔀 **Combinable filters**: OK, OK in moderation, Limited, Avoid, Favourites and Traps can be combined; "All" resets them.
-- 🍲 **31 low FODMAP recipes** (breakfast, mains, starters, desserts, snacks, sauces), filterable by type or by food. Quantities stay within green servings per person.
+- 🍲 **136 low FODMAP recipes** (breakfast, mains, starters, desserts, snacks, sauces), filterable by type or by food. Quantities stay within green servings per person.
 - 📋 **Food details**: each serving with its rating, the FODMAP subgroups involved, tips and low FODMAP alternatives.
 - 🧩 **Filters** by category, by rating and by subgroup (fructans, GOS, lactose, excess fructose, sorbitol, mannitol), plus ★ favourites and ⚠️ hidden-FODMAP "traps".
 - 📚 **Three database sizes**: Essential (100 foods), Common (204, default), Complete (490, including dishes and processed foods).

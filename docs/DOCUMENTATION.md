@@ -431,12 +431,12 @@ En préparant les captures, le classement de la recherche a encore été amélio
 
 ### La demande
 
-> Rendre les filtres OK, OK dosé, Limité, À éviter, Favoris et Pièges cumulables, avec un bouton « Tout » qui les désélectionne. Remplacer l'interrupteur strict par un sélecteur Normal / Strict, et ajouter un sélecteur Végétarien / Végétalien / Tout (Végétarien par défaut), présents dans les deux onglets et mémorisés dans le navigateur.
+> Rendre les filtres OK, OK dosé, Limité, À éviter, Favoris et Pièges cumulables, avec un bouton « Tout » qui les désélectionne. Remplacer l'interrupteur strict par un sélecteur Normal / Strict, et ajouter un sélecteur Tout / Piscivore / Végétarien / Végétalien (Végétarien par défaut), présents dans les deux onglets et mémorisés dans le navigateur.
 
 ### Ce qui a été fait
 
 - **Filtres cumulables** : on peut sélectionner plusieurs filtres à la fois. La liste montre les aliments qui correspondent à au moins un d'entre eux. Le bouton **Tout**, d'un style distinct et séparé des autres, désélectionne tout ; il se resélectionne seul quand plus aucun filtre n'est actif.
-- **Ligne des réglages** : Essentiel / Courant / Complet, Normal / Strict et Végétarien / Végétalien / Tout. Sur mobile, la base occupe une ligne, le mode et le régime partagent la suivante. Dans l'onglet Recettes, seule la taille de la base est masquée. Les réglages sont communs aux deux onglets et enregistrés dans le navigateur.
+- **Ligne des réglages** : Essentiel / Courant / Complet, Normal / Strict et Tout / Piscivore / Végétarien / Végétalien. Sur mobile, la base occupe une ligne, le mode et le régime partagent la suivante. Dans l'onglet Recettes, seule la taille de la base est masquée. Les réglages sont communs aux deux onglets et enregistrés dans le navigateur.
 - **Classement des aliments** : chaque aliment porte un champ `régime:` dans les fichiers de données. `omnivore` signale la viande, le poisson et les fruits de mer (70 aliments), `végétarien` un autre produit animal comme le lait, l'œuf ou le miel (80 aliments) ; sans champ, l'aliment est 100 % végétal. En cas de doute sur un produit dont la recette varie (bouillon cube, tapenade, plats préparés), il est classé dans le régime le plus large. La gélatine des bonbons gélifiés et de la guimauve les classe en omnivore.
 - **Recettes** : une recette convient à un régime si tous ses ingrédients y conviennent. En Végétarien, 21 recettes sur 31 sont affichées ; en Végétalien, 9.
 - **Rien n'est caché sans le dire** : si une recherche ou une liste a des résultats masqués par le régime, un message l'indique avec un bouton « Afficher ».
@@ -445,3 +445,25 @@ En préparant les captures, le classement de la recherche a encore été amélio
 ### Mises à jour fiables
 
 Un bug est apparu en ligne : un appareil pouvait combiner la nouvelle page avec l'ancien code gardé en cache. Le code, la feuille de style et les fichiers de données sont désormais chargés avec un numéro de version commun (`?v=N`), identique dans `index.html` et `service-worker.js`. `tools/check_data.py` vérifie que ces numéros concordent.
+
+---
+
+## 13. Piscivore, mode strict des recettes et nouvelles recettes
+
+### Les demandes
+
+> Corriger la catégorie « Viandes » qui restait affichée en mode Végétarien ; ajouter le régime Piscivore (Tout / Piscivore / Végétarien / Végétalien) ; appliquer le mode strict aux recettes ; écrire beaucoup plus de recettes.
+
+### Ce qui a été fait
+
+- **Catégorie Protéines** : le compteur était juste (il restait œufs, tofu et tempeh), mais le nom « Viandes » trompait. La catégorie s'appelle désormais **Protéines**, et son titre comme son icône suivent le régime : 🍗 en Tout, 🐟 en Piscivore, 🥚 en Végétarien, 🌱 « Protéines végétales » en Végétalien.
+- **Piscivore** : les données distinguent maintenant `régime: omnivore` (viande, ou gélatine animale) et `régime: piscivore` (poisson ou fruits de mer, sans viande), soit 24 aliments piscivores. Le régime Piscivore affiche le poisson, les fruits de mer et tout ce qui est végétarien.
+- **Mode strict des recettes** : une recette n'apparaît que si **tous** ses ingrédients sont verts « à volonté » (choix de l'utilisateur, parmi : signaler les ingrédients dosés, masquer, masquer avec message). Les tolérances personnelles sont prises en compte.
+- **136 recettes** au lieu de 31. Pour que le mode strict reste utile, environ la moitié des nouvelles recettes n'utilise que des aliments « à volonté » (œufs, riz, pommes de terre, carottes, panais, poissons, viandes nature, herbes, citron, gingembre, huile infusée à l'ail…). Elles sont regroupées en tête des nouvelles recettes dans `data/recettes.txt`.
+
+| Recettes affichées | Tout | Piscivore | Végétarien | Végétalien |
+|---|---|---|---|---|
+| Mode normal | 136 | 105 | 83 | 35 |
+| Mode strict | 62 | 46 | 32 | 11 |
+
+- **Mise en page mobile** : avec quatre choix, le régime occupe sa propre ligne ; Normal / Strict passe à côté de la taille de la base (ou seul sur sa ligne dans l'onglet Recettes).

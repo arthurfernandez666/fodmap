@@ -12,7 +12,8 @@
 #     « à volonté=v » = pas de FODMAP détecté à portion normale
 # - syn: synonymes (pour la recherche), séparés par des virgules
 # - alt: alternatives pauvres en FODMAP (noms d'autres aliments)
-# - régime: omnivore = contient viande, poisson ou fruits de mer
+# - régime: omnivore = contient de la viande (ou de la gélatine animale)
+#           piscivore = contient poisson ou fruits de mer, sans viande
 #           végétarien = produit animal sans chair (lait, œuf, miel…)
 #           (absent) = végétalien, 100 % végétal. En cas de doute
 #           (recette variable), on classe dans le régime le plus large.
@@ -91,8 +92,8 @@ Polenta | 🌽 | à volonté=v | syn: semoule de maïs
 Poulet | 🍗 | à volonté=v | syn: blanc de poulet, volaille | note: Nature. Attention aux marinades et panures (ail, oignon, blé). | régime: omnivore
 Bœuf | 🥩 | à volonté=v | syn: boeuf, steak, steak haché, viande rouge | note: Nature. Attention aux marinades. | régime: omnivore
 Porc | 🥓 | à volonté=v | syn: côte de porc, filet mignon | régime: omnivore
-Poisson blanc | 🐟 | à volonté=v | syn: poisson, cabillaud, colin, merlu, lieu, sole | régime: omnivore
-Saumon | 🐟 | à volonté=v | syn: saumon fumé, pavé de saumon | régime: omnivore
+Poisson blanc | 🐟 | à volonté=v | syn: poisson, cabillaud, colin, merlu, lieu, sole | régime: piscivore
+Saumon | 🐟 | à volonté=v | syn: saumon fumé, pavé de saumon | régime: piscivore
 Œuf | 🥚 | à volonté=v | syn: œufs, oeuf, oeufs, omelette | régime: végétarien
 Tofu ferme | 🍱 | 170 g=v | syn: tofu | note: Le tofu soyeux, lui, est riche en GOS.
 

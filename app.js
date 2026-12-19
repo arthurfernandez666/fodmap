@@ -14,7 +14,7 @@ const CATS = [
   { id: 'legumes', label: 'Légumes', emo: '🥦' },
   { id: 'fruits', label: 'Fruits', emo: '🍓' },
   { id: 'feculents', label: 'Céréales & féculents', emo: '🍞' },
-  { id: 'proteines', label: 'Viandes, poissons & œufs', emo: '🍗' },
+  { id: 'proteines', label: 'Protéines', emo: '🍗' },
   { id: 'laitiers', label: 'Produits laitiers & alternatives', emo: '🧀' },
   { id: 'legumineuses', label: 'Légumineuses, noix & graines', emo: '🫘' },
   { id: 'condiments', label: 'Condiments, sauces & épices', emo: '🧂' },
@@ -23,6 +23,16 @@ const CATS = [
   { id: 'plats', label: 'Plats & produits transformés', emo: '🍕' },
 ];
 const CAT_BY_ID = Object.fromEntries(CATS.map(c => [c.id, c]));
+// Le titre et l'icône des protéines suivent le régime choisi (il ne reste pas de viande en végétarien).
+const PROT_BY_DIET = {
+  tout: { label: 'Protéines : viandes, poissons, œufs & tofu', emo: '🍗' },
+  pesc: { label: 'Protéines : poissons, fruits de mer, œufs & tofu', emo: '🐟' },
+  vege: { label: 'Protéines : œufs, tofu & tempeh', emo: '🥚' },
+  vegan: { label: 'Protéines végétales : tofu, tempeh & seitan', emo: '🌱' },
+};
+const catLabel = c => (c.id === 'proteines' ? PROT_BY_DIET[prefs.diet] || PROT_BY_DIET.tout : c).label;
+const catEmo = c => (c.id === 'proteines' ? PROT_BY_DIET[prefs.diet] || PROT_BY_DIET.tout : c).emo;
+const catShort = c => catLabel(c).split(/ :|,| &/)[0];
 const BASES = { 1: 'Essentiel', 2: 'Courant', 3: 'Complet' };
 const LIGHT_LABEL = { v: 'OK', y: 'OK dosé', o: 'Limité', r: 'À éviter' };
 const CONF_LABEL = { haute: 'Confiance haute', moyenne: 'Confiance moyenne', basse: 'Estimation (à vérifier)' };
@@ -107,7 +117,7 @@ function parseData(text, level) {
     for (const x of f.slice(3)) {
       if (x.startsWith('syn:')) food.syn = x.slice(4).split(',').map(s => s.trim()).filter(Boolean);
       else if (x.startsWith('note:')) food.note = x.slice(5).trim();
-      else if (x.startsWith('régime:')) food.diet = /omni/.test(x) ? 'omni' : 'vege';
+      else if (x.startsWith('régime:')) food.diet = /omni/.test(x) ? 'omni' : /pisci/.test(x) ? 'pesc' : 'vege';
       else if (x.startsWith('alt:')) food.alts = x.slice(4).split(/,(?![^()]*\))/).map(s => s.trim()).filter(Boolean);
       else {
         if (x.includes('!')) food.trap = true;
@@ -205,11 +215,15 @@ let BY_ID = new Map();
 let BY_NAME = new Map();
 
 /* ---------- Régime ---------- */
-const DIET_LABEL = { vege: 'Végétarien', vegan: 'Végétalien', tout: 'Tout' };
+const DIET_LABEL = { pesc: 'Piscivore', vege: 'Végétarien', vegan: 'Végétalien', tout: 'Tout' };
 // Un aliment convient si son régime est au moins aussi restrictif que celui choisi.
-const DIET_RANK = { vegan: 0, vege: 1, omni: 2 };
+const DIET_RANK = { vegan: 0, vege: 1, pesc: 2, omni: 3 };
 const dietOK = f => prefs.diet === 'tout' || DIET_RANK[f.diet] <= DIET_RANK[prefs.diet];
 const recipeDietOK = r => r.ings.every(i => !i.foodId || dietOK(BY_ID.get(i.foodId)));
+// Mode strict : une recette n'apparaît que si tous ses ingrédients sont verts « à volonté »
+// (summary() renvoie 'y' pour un ingrédient seulement OK jusqu'à une quantité).
+const recipeStrictOK = r => !prefs.strict || r.ings.every(i => !i.foodId || summary(BY_ID.get(i.foodId)).light === 'v');
+const recipeOK = r => recipeDietOK(r) && recipeStrictOK(r);
 
 function passFilters(f, { ignoreCat = false, ignoreDiet = false } = {}) {
   if (f.level > prefs.base) return false;
@@ -260,7 +274,7 @@ function render() {
     for (const c of CATS) {
       const items = list.filter(f => f.cat === c.id);
       if (!items.length) continue;
-      html += `<h2 class="section-title"><span aria-hidden="true">${c.emo}</span>${esc(c.label)} <span>· ${items.length}</span></h2>`;
+      html += `<h2 class="section-title"><span aria-hidden="true">${catEmo(c)}</span>${esc(catLabel(c))} <span>· ${items.length}</span></h2>`;
       html += `<div class="grid">${items.map(cardHTML).join('')}</div>`;
     }
   }
@@ -293,7 +307,7 @@ function renderCatChips() {
   const chips = [`<button type="button" class="chip" data-cat="" aria-pressed="${!state.cat}">Tout <span class="count">${pool.length}</span></button>`];
   for (const c of CATS) {
     if (!counts[c.id] && state.cat !== c.id) continue;
-    chips.push(`<button type="button" class="chip" data-cat="${c.id}" aria-pressed="${state.cat === c.id}"><span aria-hidden="true">${c.emo}</span>${esc(c.label.split(/,| &/)[0])} <span class="count">${counts[c.id] || 0}</span></button>`);
+    chips.push(`<button type="button" class="chip" data-cat="${c.id}" aria-pressed="${state.cat === c.id}"><span aria-hidden="true">${catEmo(c)}</span>${esc(catShort(c))} <span class="count">${counts[c.id] || 0}</span></button>`);
   }
   $('#cat-chips').innerHTML = chips.join('');
 }
@@ -344,7 +358,7 @@ function renderSheet(f) {
       <span class="big-emo" aria-hidden="true">${f.emoji}</span>
       <div style="flex:1;min-width:0">
         <h2 id="sheet-title">${esc(f.name)}</h2>
-        <div class="muted" style="font-size:.85rem">${cat ? esc(cat.label) : ''}</div>
+        <div class="muted" style="font-size:.85rem">${cat ? esc(catLabel(cat)) : ''}</div>
       </div>
       <button type="button" class="star" data-fav="${f.id}" aria-pressed="${favs.has(f.id)}" aria-label="Favori">${favs.has(f.id) ? '★' : '☆'}</button>
       <button type="button" class="close" data-close aria-label="Fermer">✕</button>
@@ -355,11 +369,11 @@ function renderSheet(f) {
     ${f.note ? `<div class="box"><h4>À savoir</h4>${esc(f.note)}</div>` : ''}
     ${alts ? `<div class="box"><h4>Alternatives</h4><div class="alts">${alts}</div></div>` : ''}
     ${(() => {
-      const n = RECIPES.filter(r => recipeDietOK(r) && r.ings.some(i => i.foodId === f.id)).length;
+      const n = RECIPES.filter(r => recipeOK(r) && r.ings.some(i => i.foodId === f.id)).length;
       return n ? `<button type="button" class="btn-recipes" data-show-recipes="${f.id}">🍲 Voir ${n > 1 ? `les ${n} recettes` : 'la recette'} avec cet aliment</button>` : '';
     })()}
     <div class="meta">
-      <span>${{ vegan: '🌱 Végétalien', vege: '🥚 Végétarien', omni: '🍖 Contient viande ou poisson' }[f.diet]}</span>
+      <span>${{ vegan: '🌱 Végétalien', vege: '🥚 Végétarien', pesc: '🐟 Piscivore (poisson ou fruits de mer)', omni: '🍖 Contient de la viande' }[f.diet]}</span>
       <span>${CONF_LABEL[f.conf]}</span>
       <span>Base : ${BASES[f.level]}</span>
       ${f.syn.length ? `<span>Aussi : ${esc(f.syn.join(', '))}</span>` : ''}
@@ -580,6 +594,7 @@ function recipeScore(r, qn) {
 
 function recipePass(r, { ignoreType = false, ignoreDiet = false } = {}) {
   if (!ignoreDiet && !recipeDietOK(r)) return false;
+  if (!recipeStrictOK(r)) return false;
   if (!ignoreType && rstate.type && r.type !== rstate.type) return false;
   if (rstate.ing && !r.ings.some(i => i.foodId === rstate.ing)) return false;
   return true;
@@ -656,7 +671,7 @@ function buildIngredientSelect() {
   // Aliments des recettes compatibles avec le régime choisi (+ l'aliment déjà sélectionné)
   const counts = new Map();
   if (rstate.ing) counts.set(rstate.ing, 0);
-  for (const r of RECIPES.filter(recipeDietOK)) for (const id of new Set(r.ings.map(i => i.foodId).filter(Boolean))) counts.set(id, (counts.get(id) || 0) + 1);
+  for (const r of RECIPES.filter(recipeOK)) for (const id of new Set(r.ings.map(i => i.foodId).filter(Boolean))) counts.set(id, (counts.get(id) || 0) + 1);
   const foods = [...counts.keys()].map(id => BY_ID.get(id)).sort((a, b) => a.name.localeCompare(b.name, 'fr'));
   $('#ing-filter').innerHTML = '<option value="">🥕 Avec un aliment ▾</option>' +
     foods.map(f => `<option value="${f.id}">${f.emoji} ${esc(f.name)} (${counts.get(f.id)})</option>`).join('');

@@ -44,7 +44,7 @@ def main():
                 for x in f[3:]:
                     if x.startswith("alt:"):
                         alts = [a.strip() for a in re.split(r",(?![^()]*\))", x[4:]) if a.strip()]
-                    if x.startswith("régime:") and x[7:].strip() not in ("omnivore", "végétarien"):
+                    if x.startswith("régime:") and x[7:].strip() not in ("omnivore", "piscivore", "végétarien"):
                         errors.append("%s régime inconnu « %s »" % (where, x[7:].strip()))
                 for p in f[2].split(";"):
                     p = p.strip()
