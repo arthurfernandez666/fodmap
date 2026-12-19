@@ -1,12 +1,13 @@
 /* Service worker : met l'appli en cache pour un usage hors ligne.
    Stratégie « réseau d'abord » avec délai court : la dernière version est servie
    quand le réseau répond vite (< 2,5 s), sinon la copie en cache (hors ligne, réseau faible). */
-const VERSION = 'fodmap-v4';
+const VERSION = 'fodmap-v5';
 const ASSETS = [
   './',
   'index.html',
-  'styles.css',
-  'app.js',
+  // Même numéro que dans index.html (?v=) : la page et son code restent toujours assortis.
+  'styles.css?v=5',
+  'app.js?v=5',
   'manifest.webmanifest',
   'data/niveau-1.txt',
   'data/niveau-2.txt',
@@ -40,7 +41,8 @@ self.addEventListener('fetch', e => {
       if (res.ok) cache.put(req, res.clone());
       return res;
     });
-    const cached = await cache.match(req, { ignoreSearch: true });
+    // Correspondance exacte pour les fichiers versionnés (app.js?v=…), souple pour les pages (?r=…, #…).
+    const cached = await cache.match(req, { ignoreSearch: req.mode === 'navigate' });
     if (!cached) return network;
     const timeout = new Promise(resolve => setTimeout(() => resolve(cached), 2500));
     return Promise.race([network.catch(() => cached), timeout]);

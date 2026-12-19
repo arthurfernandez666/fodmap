@@ -73,6 +73,7 @@ def main():
                 errors.append("%s alternative introuvable « %s »" % (where, a))
 
     n_recipes = check_recipes(names, errors)
+    check_versions(errors)
 
     counts = [sum(1 for f in foods if f[1] <= lv) for lv in (1, 2, 3)]
     print("Essentiel : %d · Courant : %d · Complet : %d · Recettes : %d" % (tuple(counts) + (n_recipes,)))
@@ -80,6 +81,18 @@ def main():
         print("  ✗", e)
     print("OK" if not errors else "%d problème(s)" % len(errors))
     return 1 if errors else 0
+
+
+def check_versions(errors):
+    """index.html (?v=N) et service-worker.js (fodmap-vN) doivent porter le même numéro."""
+    root = os.path.dirname(DATA)
+    html = open(os.path.join(root, "index.html"), encoding="utf-8").read()
+    sw = open(os.path.join(root, "service-worker.js"), encoding="utf-8").read()
+    m = re.search(r"VERSION = 'fodmap-v(\d+)'", sw)
+    found = set(re.findall(r"(?:app\.js|styles\.css)\?v=(\d+)", html + sw))
+    if not m or found != {m.group(1)}:
+        errors.append("versions désassorties : service worker %s, fichiers ?v=%s"
+                      % (m.group(1) if m else "?", ", ".join(sorted(found)) or "?"))
 
 
 RECIPE_TYPES = {"petit-dejeuner", "plat", "entree", "dessert", "en-cas", "base"}
