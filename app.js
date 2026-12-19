@@ -41,7 +41,8 @@ function savePrefs() {
 }
 
 /* ---------- État des filtres ---------- */
-const state = { q: '', cat: '', light: '', group: '', fav: false, trap: false };
+// quick : filtres rapides cumulatifs (v, y, o, r, fav, trap) ; vide = « Tout »
+const state = { q: '', cat: '', quick: new Set(), group: '' };
 
 /* ---------- Utilitaires ---------- */
 const $ = (s, el = document) => el.querySelector(s);
@@ -202,9 +203,12 @@ function passFilters(f, { ignoreCat = false } = {}) {
   if (f.level > prefs.base) return false;
   if (!ignoreCat && state.cat && f.cat !== state.cat) return false;
   if (state.group && !f.allGroups.includes(state.group)) return false;
-  if (state.fav && !favs.has(f.id)) return false;
-  if (state.trap && !f.trap) return false;
-  if (state.light && summary(f).light !== state.light) return false;
+  if (state.quick.size) {
+    // Cumulatif : l'aliment s'affiche s'il correspond à au moins un filtre sélectionné
+    const q = state.quick;
+    const hit = (q.has('fav') && favs.has(f.id)) || (q.has('trap') && f.trap) || q.has(summary(f).light);
+    if (!hit) return false;
+  }
   return true;
 }
 
@@ -276,13 +280,13 @@ function renderCatChips() {
 
 function syncControls() {
   document.querySelectorAll('.segmented button').forEach(b => b.setAttribute('aria-checked', String(+b.dataset.base === prefs.base)));
-  if (!prefs.strict && state.light === 'y') state.light = '';
+  if (!prefs.strict) state.quick.delete('y');
   $('#strict-toggle').setAttribute('aria-checked', String(!!prefs.strict));
   $('[data-light="y"]').hidden = !prefs.strict;
   document.querySelectorAll('#light-chips .chip[data-light], #light-chips .chip[data-flag]').forEach(b => {
-    const on = b.dataset.light ? state.light === b.dataset.light : state[b.dataset.flag];
-    b.setAttribute('aria-pressed', String(!!on));
+    b.setAttribute('aria-pressed', String(state.quick.has(b.dataset.light || b.dataset.flag)));
   });
+  $('[data-quick-all]').setAttribute('aria-pressed', String(state.quick.size === 0));
   $('#group-filter').value = state.group;
   $('#group-filter').classList.toggle('active', !!state.group);
   $('#tol-dot').hidden = tols.size === 0;
@@ -445,10 +449,13 @@ document.querySelector('.segmented').addEventListener('click', e => {
   prefs.base = +b.dataset.base; savePrefs(); syncControls(); render();
 });
 $('#light-chips').addEventListener('click', e => {
+  if (e.target.closest('[data-quick-all]')) {
+    state.quick.clear(); syncControls(); render(); return;
+  }
   const b = e.target.closest('.chip[data-light], .chip[data-flag]');
   if (!b) return;
-  if (b.dataset.light) state.light = state.light === b.dataset.light ? '' : b.dataset.light;
-  else state[b.dataset.flag] = !state[b.dataset.flag];
+  const k = b.dataset.light || b.dataset.flag;
+  state.quick.has(k) ? state.quick.delete(k) : state.quick.add(k);
   syncControls(); render();
 });
 $('#cat-chips').addEventListener('click', e => {

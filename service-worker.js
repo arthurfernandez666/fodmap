@@ -1,7 +1,7 @@
 /* Service worker : met l'appli en cache pour un usage hors ligne.
    Stratégie « réseau d'abord » avec délai court : la dernière version est servie
    quand le réseau répond vite (< 2,5 s), sinon la copie en cache (hors ligne, réseau faible). */
-const VERSION = 'fodmap-v3';
+const VERSION = 'fodmap-v4';
 const ASSETS = [
   './',
   'index.html',
