@@ -54,23 +54,23 @@ Tortillas de maïs | 🌮 | 2 tortillas=v | syn: tortilla de maïs, tacos
 Nouilles de riz | 🍜 | à volonté=v | syn: vermicelles de riz, nouilles chinoises de riz
 
 @ proteines
-Agneau | 🍖 | à volonté=v | syn: gigot, côtelette
-Dinde | 🍗 | à volonté=v
-Thon en conserve | 🐟 | à volonté=v | syn: thon | note: Au naturel ou à l'huile ; éviter les sauces.
-Crevettes | 🦐 | à volonté=v | syn: crevette, gambas
+Agneau | 🍖 | à volonté=v | syn: gigot, côtelette | régime: omnivore
+Dinde | 🍗 | à volonté=v | régime: omnivore
+Thon en conserve | 🐟 | à volonté=v | syn: thon | note: Au naturel ou à l'huile ; éviter les sauces. | régime: omnivore
+Crevettes | 🦐 | à volonté=v | syn: crevette, gambas | régime: omnivore
 Tofu soyeux | 🍱 | 1/2 tasse (100 g)=r:gos | alt: Tofu ferme
 Tempeh | 🍱 | 100 g=v
-Jambon blanc | 🍖 | à volonté=v | syn: jambon | note: Vérifier l'étiquette (dextrose ok ; éviter oignon, ail, lactose ajoutés).
-Saucisse | 🌭 | 1 saucisse=r:fru | syn: saucisses, chipolata, merguez, saucisse de Toulouse | note: Contient très souvent ail, oignon ou chapelure. Cherchez une liste d'ingrédients simple. | ! ?
+Jambon blanc | 🍖 | à volonté=v | syn: jambon | note: Vérifier l'étiquette (dextrose ok ; éviter oignon, ail, lactose ajoutés). | régime: omnivore
+Saucisse | 🌭 | 1 saucisse=r:fru | syn: saucisses, chipolata, merguez, saucisse de Toulouse | note: Contient très souvent ail, oignon ou chapelure. Cherchez une liste d'ingrédients simple. | régime: omnivore | ! ?
 
 @ laitiers
-Cheddar | 🧀 | 40 g=v
-Feta | 🧀 | 40 g=v | syn: féta
-Fromage de chèvre | 🧀 | 40 g=v | syn: chèvre, bûche de chèvre | ?
-Ricotta | 🧀 | 40 g (2 c. à s.)=v ; 80 g=r:lac | ?
-Fromage blanc | 🥛 | 100 g=r:lac | syn: faisselle, petit-suisse | alt: Yaourt sans lactose
-Crème fraîche | 🥛 | 1 c. à s.=v ; 4 c. à s.=r:lac | syn: crème épaisse | ?
-Crème liquide | 🥛 | 60 ml=v | syn: crème fleurette, crème entière | ?
+Cheddar | 🧀 | 40 g=v | régime: végétarien
+Feta | 🧀 | 40 g=v | syn: féta | régime: végétarien
+Fromage de chèvre | 🧀 | 40 g=v | syn: chèvre, bûche de chèvre | régime: végétarien | ?
+Ricotta | 🧀 | 40 g (2 c. à s.)=v ; 80 g=r:lac | régime: végétarien | ?
+Fromage blanc | 🥛 | 100 g=r:lac | syn: faisselle, petit-suisse | alt: Yaourt sans lactose | régime: végétarien
+Crème fraîche | 🥛 | 1 c. à s.=v ; 4 c. à s.=r:lac | syn: crème épaisse | régime: végétarien | ?
+Crème liquide | 🥛 | 60 ml=v | syn: crème fleurette, crème entière | régime: végétarien | ?
 Lait de soja (protéines de soja) | 🥛 | 250 ml=v | note: Fabriqué à partir de protéines isolées : vérifier l'étiquette.
 Lait de soja (fèves entières) | 🥛 | 250 ml=r:gos | syn: lait de soja | note: La plupart des laits de soja du commerce sont faits de fèves entières. | alt: Lait de soja (protéines de soja), Lait d'amande | !
 Lait d'avoine | 🥛 | 125 ml=v ; 250 ml=r:fru,gos | syn: boisson à l'avoine | ?
@@ -96,7 +96,7 @@ Graines de tournesol | 🌻 | 2 c. à c. (6 g)=v ; 25 g=r:fru | ?
 Ketchup | 🍅 | 1 c. à s. (13 g)=v | note: Certains contiennent oignon ou sirop de glucose-fructose. | ?
 Vinaigre balsamique | 🍶 | 1 c. à s.=v ; 2 c. à s.=r:fx | syn: balsamique | ?
 Vinaigre | 🍶 | à volonté=v | syn: vinaigre de vin, vinaigre de cidre, vinaigre blanc
-Bouillon cube | 🍲 | 1 cube=r:fru | syn: bouillon, cube, fond de volaille | note: Contient presque toujours oignon et ail. Cherchez un bouillon « sans oignon ni ail ». | !
+Bouillon cube | 🍲 | 1 cube=r:fru | syn: bouillon, cube, fond de volaille | note: Contient presque toujours oignon et ail. Cherchez un bouillon « sans oignon ni ail ». | régime: omnivore | !
 Sauce tomate du commerce | 🍅 | 4 c. à s.=r:fru | syn: sauce tomate, sauce bolognaise | note: Contient généralement oignon et ail. Préférer une passata nature. | alt: Coulis de tomate (passata) | ! ?
 Épices sèches | 🌶️ | 1 c. à c.=v | syn: cumin, paprika, curcuma, cannelle, curry, muscade, piment d'Espelette
 Ail en poudre | 🧄 | 1 c. à c.=r:fru | syn: ail semoule | alt: Huile infusée à l'ail | !
@@ -106,12 +106,12 @@ Olives | 🫒 | 15 olives=v | syn: olive, olives noires, olives vertes
 
 @ sucres
 Sirop d'agave | 🍯 | 1 c. à s.=r:fx | syn: agave | alt: Sirop d'érable | !
-Chocolat au lait | 🍫 | 20 g=v ; 40 g=r:lac | ?
+Chocolat au lait | 🍫 | 20 g=v ; 40 g=r:lac | régime: végétarien | ?
 Confiture | 🍓 | 2 c. à s.=v | syn: confiture de fraise | note: Fraise, framboise, orange. Éviter abricot, prune, figue.
-Glace | 🍨 | 1 boule (60 g)=r:lac | syn: crème glacée | alt: Sorbet | ?
+Glace | 🍨 | 1 boule (60 g)=r:lac | syn: crème glacée | alt: Sorbet | régime: végétarien | ?
 Édulcorants polyols | 🍬 | 1 chewing-gum=r:sor,man | syn: chewing-gum sans sucre, bonbons sans sucre, sorbitol, mannitol, xylitol, maltitol, isomalt, E420, E421, E965, E967 | note: Présents dans les produits « sans sucre » et « light ». | alt: Sucre | !
 Inuline | 🌿 | 1 c. à c.=r:fru | syn: chicorée, racine de chicorée, FOS, fructo-oligosaccharides | note: Ajoutée dans de nombreux produits « riches en fibres », yaourts, barres et pains. | !
-Bonbons gélifiés | 🍬 | 5 bonbons=v | syn: bonbons, oursons | note: À base de sucre et glucose. Éviter ceux « sans sucre ». | ?
+Bonbons gélifiés | 🍬 | 5 bonbons=v | syn: bonbons, oursons | note: À base de sucre et glucose. Éviter ceux « sans sucre ». | régime: omnivore | ?
 
 @ boissons
 Thé vert | 🍵 | 250 ml=v

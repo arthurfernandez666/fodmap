@@ -12,6 +12,10 @@
 #     « à volonté=v » = pas de FODMAP détecté à portion normale
 # - syn: synonymes (pour la recherche), séparés par des virgules
 # - alt: alternatives pauvres en FODMAP (noms d'autres aliments)
+# - régime: omnivore = contient viande, poisson ou fruits de mer
+#           végétarien = produit animal sans chair (lait, œuf, miel…)
+#           (absent) = végétalien, 100 % végétal. En cas de doute
+#           (recette variable), on classe dans le régime le plus large.
 # - drapeaux : ! = piège (FODMAP caché / surprenant)
 #              ? = confiance moyenne, ?? = confiance basse
 # - « @ categorie » change la catégorie des lignes suivantes
@@ -84,25 +88,25 @@ Quinoa | 🍚 | 155 g cuit (1 tasse)=v
 Polenta | 🌽 | à volonté=v | syn: semoule de maïs
 
 @ proteines
-Poulet | 🍗 | à volonté=v | syn: blanc de poulet, volaille | note: Nature. Attention aux marinades et panures (ail, oignon, blé).
-Bœuf | 🥩 | à volonté=v | syn: boeuf, steak, steak haché, viande rouge | note: Nature. Attention aux marinades.
-Porc | 🥓 | à volonté=v | syn: côte de porc, filet mignon
-Poisson blanc | 🐟 | à volonté=v | syn: poisson, cabillaud, colin, merlu, lieu, sole
-Saumon | 🐟 | à volonté=v | syn: saumon fumé, pavé de saumon
-Œuf | 🥚 | à volonté=v | syn: œufs, oeuf, oeufs, omelette
+Poulet | 🍗 | à volonté=v | syn: blanc de poulet, volaille | note: Nature. Attention aux marinades et panures (ail, oignon, blé). | régime: omnivore
+Bœuf | 🥩 | à volonté=v | syn: boeuf, steak, steak haché, viande rouge | note: Nature. Attention aux marinades. | régime: omnivore
+Porc | 🥓 | à volonté=v | syn: côte de porc, filet mignon | régime: omnivore
+Poisson blanc | 🐟 | à volonté=v | syn: poisson, cabillaud, colin, merlu, lieu, sole | régime: omnivore
+Saumon | 🐟 | à volonté=v | syn: saumon fumé, pavé de saumon | régime: omnivore
+Œuf | 🥚 | à volonté=v | syn: œufs, oeuf, oeufs, omelette | régime: végétarien
 Tofu ferme | 🍱 | 170 g=v | syn: tofu | note: Le tofu soyeux, lui, est riche en GOS.
 
 @ laitiers
-Lait de vache | 🥛 | 1 c. à s. (15 ml)=v ; 250 ml (1 verre)=r:lac | syn: lait, lait demi-écrémé | alt: Lait sans lactose, Lait d'amande
-Lait sans lactose | 🥛 | à volonté=v
-Yaourt nature | 🥛 | 1 pot (125 g)=r:lac | syn: yaourt, yogourt, yaourts | alt: Yaourt sans lactose
-Yaourt sans lactose | 🥛 | à volonté=v
-Beurre | 🧈 | à volonté=v
-Comté | 🧀 | 40 g=v | note: Fromage affiné : quasiment sans lactose.
-Emmental | 🧀 | 40 g=v | syn: emmenthal, râpé
-Parmesan | 🧀 | 40 g=v | syn: parmigiano
-Camembert | 🧀 | 40 g=v | syn: brie, coulommiers
-Mozzarella | 🧀 | 40 g=v
+Lait de vache | 🥛 | 1 c. à s. (15 ml)=v ; 250 ml (1 verre)=r:lac | syn: lait, lait demi-écrémé | alt: Lait sans lactose, Lait d'amande | régime: végétarien
+Lait sans lactose | 🥛 | à volonté=v | régime: végétarien
+Yaourt nature | 🥛 | 1 pot (125 g)=r:lac | syn: yaourt, yogourt, yaourts | alt: Yaourt sans lactose | régime: végétarien
+Yaourt sans lactose | 🥛 | à volonté=v | régime: végétarien
+Beurre | 🧈 | à volonté=v | régime: végétarien
+Comté | 🧀 | 40 g=v | note: Fromage affiné : quasiment sans lactose. | régime: végétarien
+Emmental | 🧀 | 40 g=v | syn: emmenthal, râpé | régime: végétarien
+Parmesan | 🧀 | 40 g=v | syn: parmigiano | régime: végétarien
+Camembert | 🧀 | 40 g=v | syn: brie, coulommiers | régime: végétarien
+Mozzarella | 🧀 | 40 g=v | régime: végétarien
 Lait d'amande | 🥛 | 250 ml=v | syn: boisson à l'amande
 
 @ legumineuses
@@ -120,12 +124,12 @@ Sel et poivre | 🧂 | à volonté=v | syn: sel, poivre
 Herbes aromatiques | 🌿 | à volonté=v | syn: basilic, persil, coriandre, menthe, thym, romarin, estragon, aneth
 Ciboulette | 🌿 | à volonté=v
 Moutarde | 🥄 | 1 c. à s.=v | syn: moutarde de Dijon
-Mayonnaise | 🥄 | 2 c. à s.=v | note: Vérifier l'absence d'ail.
+Mayonnaise | 🥄 | 2 c. à s.=v | note: Vérifier l'absence d'ail. | régime: végétarien
 Sauce soja | 🥢 | 2 c. à s.=v | syn: soja, tamari
 
 @ sucres
 Sucre | 🍬 | 1 c. à s.=v | syn: sucre blanc, sucre roux, cassonade
-Miel | 🍯 | 1 c. à c. (7 g)=v ; 1 c. à s. (20 g)=r:fx | alt: Sirop d'érable | !
+Miel | 🍯 | 1 c. à c. (7 g)=v ; 1 c. à s. (20 g)=r:fx | alt: Sirop d'érable | régime: végétarien | !
 Sirop d'érable | 🍁 | 2 c. à s.=v
 Chocolat noir | 🍫 | 30 g (5 carrés)=v | syn: chocolat
 

@@ -401,7 +401,7 @@ En préparant les captures, le classement de la recherche a encore été amélio
 
 ### Le mode strict
 
-- Un interrupteur **Strict** est placé en tête des filtres rapides. Le réglage est mémorisé sur l'appareil.
+- Le sélecteur **Normal / Strict** se trouve sur la ligne des réglages, à côté de la taille de la base. Il est présent dans les deux onglets et mémorisé sur l'appareil.
 - Mode strict activé, seuls les aliments **« à volonté »** restent verts. Un aliment vert, mais testé seulement jusqu'à une quantité donnée, devient **🟡 jaune « OK jusqu'à 75 g »**. Dans les fiches, ses portions vertes passent aussi en jaune (« OK dosé »).
 - Les aliments orange et rouges ne changent pas.
 - Un filtre **OK dosé** apparaît quand le mode strict est actif.
@@ -424,3 +424,24 @@ En préparant les captures, le classement de la recherche a encore été amélio
 - **L'aliment choisi est surligné** dans les cartes et dans la fiche recette. Un bandeau « Recettes avec … » permet de revenir à toutes les recettes.
 - **La fiche recette** indique la durée, le nombre de personnes, les ingrédients avec leur couleur et leur résumé (par exemple « Max 1/4 tasse »), les étapes et une astuce. Toucher un ingrédient ouvre sa fiche aliment.
 - **Chaque recette a sa propre adresse** (`#recette-…`), qu'on peut partager.
+
+---
+
+## 12. Filtres cumulables et régime alimentaire
+
+### La demande
+
+> Rendre les filtres OK, OK dosé, Limité, À éviter, Favoris et Pièges cumulables, avec un bouton « Tout » qui les désélectionne. Remplacer l'interrupteur strict par un sélecteur Normal / Strict, et ajouter un sélecteur Végétarien / Végétalien / Tout (Végétarien par défaut), présents dans les deux onglets et mémorisés dans le navigateur.
+
+### Ce qui a été fait
+
+- **Filtres cumulables** : on peut sélectionner plusieurs filtres à la fois. La liste montre les aliments qui correspondent à au moins un d'entre eux. Le bouton **Tout**, d'un style distinct et séparé des autres, désélectionne tout ; il se resélectionne seul quand plus aucun filtre n'est actif.
+- **Ligne des réglages** : Essentiel / Courant / Complet, Normal / Strict et Végétarien / Végétalien / Tout. Sur mobile, la base occupe une ligne, le mode et le régime partagent la suivante. Dans l'onglet Recettes, seule la taille de la base est masquée. Les réglages sont communs aux deux onglets et enregistrés dans le navigateur.
+- **Classement des aliments** : chaque aliment porte un champ `régime:` dans les fichiers de données. `omnivore` signale la viande, le poisson et les fruits de mer (70 aliments), `végétarien` un autre produit animal comme le lait, l'œuf ou le miel (80 aliments) ; sans champ, l'aliment est 100 % végétal. En cas de doute sur un produit dont la recette varie (bouillon cube, tapenade, plats préparés), il est classé dans le régime le plus large. La gélatine des bonbons gélifiés et de la guimauve les classe en omnivore.
+- **Recettes** : une recette convient à un régime si tous ses ingrédients y conviennent. En Végétarien, 21 recettes sur 31 sont affichées ; en Végétalien, 9.
+- **Rien n'est caché sans le dire** : si une recherche ou une liste a des résultats masqués par le régime, un message l'indique avec un bouton « Afficher ».
+- **Fiche aliment** : elle indique le régime de l'aliment (🌱 Végétalien, 🥚 Végétarien ou 🍖 Contient viande ou poisson).
+
+### Mises à jour fiables
+
+Un bug est apparu en ligne : un appareil pouvait combiner la nouvelle page avec l'ancien code gardé en cache. Le code, la feuille de style et les fichiers de données sont désormais chargés avec un numéro de version commun (`?v=N`), identique dans `index.html` et `service-worker.js`. `tools/check_data.py` vérifie que ces numéros concordent.

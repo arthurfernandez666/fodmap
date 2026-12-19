@@ -27,10 +27,14 @@ const BASES = { 1: 'Essentiel', 2: 'Courant', 3: 'Complet' };
 const LIGHT_LABEL = { v: 'OK', y: 'OK dosé', o: 'Limité', r: 'À éviter' };
 const CONF_LABEL = { haute: 'Confiance haute', moyenne: 'Confiance moyenne', basse: 'Estimation (à vérifier)' };
 
+// Numéro de version lu sur l'adresse de ce script (app.js?v=N) : les données sont
+// chargées avec le même numéro, pour ne jamais mélanger code récent et données anciennes.
+const ASSET_V = new URL(document.currentScript.src).searchParams.get('v') || '0';
+
 /* ---------- Préférences (stockées sur l'appareil) ---------- */
 const PREFS_KEY = 'fodmap.prefs.v1';
 const prefs = (() => {
-  const d = { base: 2, fav: [], tol: [], strict: false, tab: 'aliments' };
+  const d = { base: 2, fav: [], tol: [], strict: false, diet: 'vege', tab: 'aliments' };
   try { return Object.assign(d, JSON.parse(localStorage.getItem(PREFS_KEY)) || {}); } catch { return d; }
 })();
 const favs = new Set(prefs.fav);
@@ -98,11 +102,12 @@ function parseData(text, level) {
     const food = {
       id: slug(f[0]), name: f[0], emoji: f[1] || '🍽️', cat, level,
       portions: f[2].split(';').map(parsePortion).filter(Boolean),
-      syn: [], note: '', alts: [], trap: false, conf: 'haute',
+      syn: [], note: '', alts: [], trap: false, conf: 'haute', diet: 'vegan',
     };
     for (const x of f.slice(3)) {
       if (x.startsWith('syn:')) food.syn = x.slice(4).split(',').map(s => s.trim()).filter(Boolean);
       else if (x.startsWith('note:')) food.note = x.slice(5).trim();
+      else if (x.startsWith('régime:')) food.diet = /omni/.test(x) ? 'omni' : 'vege';
       else if (x.startsWith('alt:')) food.alts = x.slice(4).split(/,(?![^()]*\))/).map(s => s.trim()).filter(Boolean);
       else {
         if (x.includes('!')) food.trap = true;
@@ -199,8 +204,16 @@ let ALL = [];
 let BY_ID = new Map();
 let BY_NAME = new Map();
 
-function passFilters(f, { ignoreCat = false } = {}) {
+/* ---------- Régime ---------- */
+const DIET_LABEL = { vege: 'Végétarien', vegan: 'Végétalien', tout: 'Tout' };
+// Un aliment convient si son régime est au moins aussi restrictif que celui choisi.
+const DIET_RANK = { vegan: 0, vege: 1, omni: 2 };
+const dietOK = f => prefs.diet === 'tout' || DIET_RANK[f.diet] <= DIET_RANK[prefs.diet];
+const recipeDietOK = r => r.ings.every(i => !i.foodId || dietOK(BY_ID.get(i.foodId)));
+
+function passFilters(f, { ignoreCat = false, ignoreDiet = false } = {}) {
   if (f.level > prefs.base) return false;
+  if (!ignoreDiet && !dietOK(f)) return false;
   if (!ignoreCat && state.cat && f.cat !== state.cat) return false;
   if (state.group && !f.allGroups.includes(state.group)) return false;
   if (state.quick.size) {
@@ -252,6 +265,13 @@ function render() {
     }
   }
 
+  // Résultats masqués par le régime ?
+  if (qn && prefs.diet !== 'tout') {
+    const hid = ALL.filter(f => !dietOK(f) && passFilters(f, { ignoreDiet: true }) && score(f, qn) > 0).length;
+    if (hid) {
+      html += `<div class="hint"><span>${hid} résultat${hid > 1 ? 's' : ''} masqué${hid > 1 ? 's' : ''} par le régime ${DIET_LABEL[prefs.diet]}.</span><button type="button" data-set-diet="tout">Afficher</button></div>`;
+    }
+  }
   // Résultats présents dans une base plus large ?
   if (qn && prefs.base < 3) {
     const more = ALL.filter(f => f.level > prefs.base && score(f, qn) > 0).length;
@@ -259,7 +279,7 @@ function render() {
       html += `<div class="hint"><span>${more} autre${more > 1 ? 's' : ''} résultat${more > 1 ? 's' : ''} dans la base Complète.</span><button type="button" data-set-base="3">Afficher</button></div>`;
     }
   }
-  html += `<p class="stats">${list.length} aliment${list.length > 1 ? 's' : ''} affiché${list.length > 1 ? 's' : ''} · base ${BASES[prefs.base]} (${ALL.filter(f => f.level <= prefs.base).length})</p>`;
+  html += `<p class="stats">${list.length} aliment${list.length > 1 ? 's' : ''} affiché${list.length > 1 ? 's' : ''} · base ${BASES[prefs.base]} (${ALL.filter(f => f.level <= prefs.base).length})${prefs.diet !== 'tout' ? ' · ' + DIET_LABEL[prefs.diet].toLowerCase() : ''}</p>`;
   results.innerHTML = html;
   renderCatChips();
 }
@@ -279,9 +299,10 @@ function renderCatChips() {
 }
 
 function syncControls() {
-  document.querySelectorAll('.segmented button').forEach(b => b.setAttribute('aria-checked', String(+b.dataset.base === prefs.base)));
+  const cur = { base: String(prefs.base), mode: prefs.strict ? 'strict' : 'normal', diet: prefs.diet };
+  document.querySelectorAll('.segmented[data-pref]').forEach(g => g.querySelectorAll('button').forEach(b =>
+    b.setAttribute('aria-checked', String(b.dataset.value === cur[g.dataset.pref]))));
   if (!prefs.strict) state.quick.delete('y');
-  $('#strict-toggle').setAttribute('aria-checked', String(!!prefs.strict));
   $('[data-light="y"]').hidden = !prefs.strict;
   document.querySelectorAll('#light-chips .chip[data-light], #light-chips .chip[data-flag]').forEach(b => {
     b.setAttribute('aria-pressed', String(state.quick.has(b.dataset.light || b.dataset.flag)));
@@ -334,10 +355,11 @@ function renderSheet(f) {
     ${f.note ? `<div class="box"><h4>À savoir</h4>${esc(f.note)}</div>` : ''}
     ${alts ? `<div class="box"><h4>Alternatives</h4><div class="alts">${alts}</div></div>` : ''}
     ${(() => {
-      const n = RECIPES.filter(r => r.ings.some(i => i.foodId === f.id)).length;
+      const n = RECIPES.filter(r => recipeDietOK(r) && r.ings.some(i => i.foodId === f.id)).length;
       return n ? `<button type="button" class="btn-recipes" data-show-recipes="${f.id}">🍲 Voir ${n > 1 ? `les ${n} recettes` : 'la recette'} avec cet aliment</button>` : '';
     })()}
     <div class="meta">
+      <span>${{ vegan: '🌱 Végétalien', vege: '🥚 Végétarien', omni: '🍖 Contient viande ou poisson' }[f.diet]}</span>
       <span>${CONF_LABEL[f.conf]}</span>
       <span>Base : ${BASES[f.level]}</span>
       ${f.syn.length ? `<span>Aussi : ${esc(f.syn.join(', '))}</span>` : ''}
@@ -443,10 +465,14 @@ document.addEventListener('keydown', e => {
   if (e.key === '/' && document.activeElement !== search && !document.querySelector('dialog[open]')) { e.preventDefault(); search.focus(); }
 });
 
-document.querySelector('.segmented').addEventListener('click', e => {
-  const b = e.target.closest('[data-base]');
+document.querySelector('.row.controls').addEventListener('click', e => {
+  const b = e.target.closest('.segmented[data-pref] button');
   if (!b) return;
-  prefs.base = +b.dataset.base; savePrefs(); syncControls(); render();
+  const k = b.closest('[data-pref]').dataset.pref, v = b.dataset.value;
+  if (k === 'base') prefs.base = +v;
+  else if (k === 'mode') prefs.strict = v === 'strict';
+  else prefs.diet = v;
+  savePrefs(); syncControls(); renderAll(); refreshSheet();
 });
 $('#light-chips').addEventListener('click', e => {
   if (e.target.closest('[data-quick-all]')) {
@@ -464,9 +490,7 @@ $('#cat-chips').addEventListener('click', e => {
   state.cat = b.dataset.cat; render();
 });
 $('#group-filter').addEventListener('change', e => { state.group = e.target.value; syncControls(); render(); });
-$('#strict-toggle').addEventListener('click', () => {
-  prefs.strict = !prefs.strict; savePrefs(); syncControls(); renderAll(); refreshSheet();
-});
+
 
 /* En-tête fixe, replié au défilement vers le bas (les filtres réapparaissent en remontant).
    La marge haute du contenu suit la hauteur de l'en-tête déplié : pas de saut de mise en page. */
@@ -488,6 +512,8 @@ results.addEventListener('click', e => {
   if (c) return openFood(c.dataset.id);
   const b = e.target.closest('[data-set-base]');
   if (b) { prefs.base = +b.dataset.setBase; savePrefs(); syncControls(); render(); }
+  const d = e.target.closest('[data-set-diet]');
+  if (d) { prefs.diet = d.dataset.setDiet; savePrefs(); syncControls(); render(); }
 });
 
 /* ---------- Recettes ---------- */
@@ -552,7 +578,8 @@ function recipeScore(r, qn) {
   return total;
 }
 
-function recipePass(r, { ignoreType = false } = {}) {
+function recipePass(r, { ignoreType = false, ignoreDiet = false } = {}) {
+  if (!ignoreDiet && !recipeDietOK(r)) return false;
   if (!ignoreType && rstate.type && r.type !== rstate.type) return false;
   if (rstate.ing && !r.ings.some(i => i.foodId === rstate.ing)) return false;
   return true;
@@ -599,7 +626,11 @@ function renderRecipes() {
       html += `<div class="rgrid">${items.map(recipeCardHTML).join('')}</div>`;
     }
   }
-  html += `<p class="stats">${list.length} recette${list.length > 1 ? 's' : ''} sur ${RECIPES.length} · quantités prévues pour rester dans les portions vertes par personne</p>`;
+  if (prefs.diet !== 'tout') {
+    const hid = RECIPES.filter(r => !recipeDietOK(r) && recipePass(r, { ignoreDiet: true }) && (!qn || recipeScore(r, qn) > 0)).length;
+    if (hid) html += `<div class="hint"><span>${hid} recette${hid > 1 ? 's' : ''} masquée${hid > 1 ? 's' : ''} par le régime ${DIET_LABEL[prefs.diet]}.</span><button type="button" data-set-diet="tout">Afficher</button></div>`;
+  }
+  html += `<p class="stats">${list.length} recette${list.length > 1 ? 's' : ''} sur ${RECIPES.length}${prefs.diet !== 'tout' ? ' · ' + DIET_LABEL[prefs.diet].toLowerCase() : ''} · quantités prévues pour rester dans les portions vertes par personne</p>`;
   recipesEl.innerHTML = html;
   renderRecipeControls();
 }
@@ -616,16 +647,19 @@ function renderRecipeControls() {
   }
   $('#rtype-chips').innerHTML = chips.join('');
   const sel = $('#ing-filter');
+  buildIngredientSelect();
   sel.value = rstate.ing;
   sel.classList.toggle('active', !!rstate.ing);
 }
 
 function buildIngredientSelect() {
+  // Aliments des recettes compatibles avec le régime choisi (+ l'aliment déjà sélectionné)
   const counts = new Map();
-  for (const r of RECIPES) for (const id of new Set(r.ings.map(i => i.foodId).filter(Boolean))) counts.set(id, (counts.get(id) || 0) + 1);
+  if (rstate.ing) counts.set(rstate.ing, 0);
+  for (const r of RECIPES.filter(recipeDietOK)) for (const id of new Set(r.ings.map(i => i.foodId).filter(Boolean))) counts.set(id, (counts.get(id) || 0) + 1);
   const foods = [...counts.keys()].map(id => BY_ID.get(id)).sort((a, b) => a.name.localeCompare(b.name, 'fr'));
-  $('#ing-filter').insertAdjacentHTML('beforeend',
-    foods.map(f => `<option value="${f.id}">${f.emoji} ${esc(f.name)} (${counts.get(f.id)})</option>`).join(''));
+  $('#ing-filter').innerHTML = '<option value="">🥕 Avec un aliment ▾</option>' +
+    foods.map(f => `<option value="${f.id}">${f.emoji} ${esc(f.name)} (${counts.get(f.id)})</option>`).join('');
 }
 
 function renderRecipeSheet(r) {
@@ -663,6 +697,8 @@ recipesEl.addEventListener('click', e => {
   const c = e.target.closest('[data-recipe]');
   if (c) return openSheet('recipe', c.dataset.recipe);
   if (e.target.closest('[data-clear-ing]')) { rstate.ing = ''; renderRecipes(); }
+  const d = e.target.closest('[data-set-diet]');
+  if (d) { prefs.diet = d.dataset.setDiet; savePrefs(); syncControls(); renderRecipes(); }
 });
 $('#rtype-chips').addEventListener('click', e => {
   const b = e.target.closest('[data-rtype]');
@@ -706,7 +742,7 @@ async function init() {
   document.body.dataset.tab = prefs.tab;
   syncControls();
   try {
-    const texts = await Promise.all([1, 2, 3].map(n => fetch(`data/niveau-${n}.txt`).then(r => {
+    const texts = await Promise.all([1, 2, 3].map(n => fetch(`data/niveau-${n}.txt?v=${ASSET_V}`).then(r => {
       if (!r.ok) throw new Error(r.status);
       return r.text();
     })));
@@ -721,10 +757,9 @@ async function init() {
   BY_ID = new Map(ALL.map(f => [f.id, f]));
   BY_NAME = new Map(ALL.map(f => [f.nameNorm, f]));
   try {
-    const rt = await fetch('data/recettes.txt').then(r => { if (!r.ok) throw new Error(r.status); return r.text(); });
+    const rt = await fetch(`data/recettes.txt?v=${ASSET_V}`).then(r => { if (!r.ok) throw new Error(r.status); return r.text(); });
     RECIPES = parseRecipes(rt);
     RBY_ID = new Map(RECIPES.map(r => [r.id, r]));
-    buildIngredientSelect();
   } catch { /* les recettes sont facultatives : l'onglet Aliments reste utilisable */ }
   setTab(prefs.tab);
 

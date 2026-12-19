@@ -72,14 +72,14 @@ Salade de fruits | 🍓 | variable=o:fx,sor | note: Dépend des fruits : prépar
 Riz arborio | 🍚 | à volonté=v | syn: risotto | note: Risotto maison sans oignon ni bouillon cube.
 Riz sauvage | 🍚 | à volonté=v | ?
 Pâtes complètes | 🍝 | 75 g cuites=v ; 150 g cuites=r:fru | ?
-Pain de mie industriel | 🍞 | 1 tranche=v ; 2 tranches=r:fru | syn: harrys, pain de mie | note: Vérifier l'absence d'inuline et de miel. | ?
-Brioche | 🥐 | 1 tranche=r:fru,lac | syn: pain au lait | ?
-Croissant | 🥐 | 1/2 croissant=v ; 1 croissant=r:fru | syn: viennoiserie | ?
-Pain au chocolat | 🥐 | 1 pain=r:fru | syn: chocolatine | ?
+Pain de mie industriel | 🍞 | 1 tranche=v ; 2 tranches=r:fru | syn: harrys, pain de mie | note: Vérifier l'absence d'inuline et de miel. | régime: végétarien | ?
+Brioche | 🥐 | 1 tranche=r:fru,lac | syn: pain au lait | régime: végétarien | ?
+Croissant | 🥐 | 1/2 croissant=v ; 1 croissant=r:fru | syn: viennoiserie | régime: végétarien | ?
+Pain au chocolat | 🥐 | 1 pain=r:fru | syn: chocolatine | régime: végétarien | ?
 Biscottes | 🍞 | 2 biscottes=v ; 4 biscottes=r:fru | ?
 Corn flakes | 🥣 | 30 g=v | syn: pétales de maïs | note: Vérifier l'absence de sirop de glucose-fructose. | ?
 Muesli | 🥣 | 1/2 tasse=r:fru,fx | note: Blé, fruits secs, miel : souvent riche en FODMAP. | alt: Flocons d'avoine | ?
-Granola | 🥣 | 1/2 tasse=r:fru,fx | note: Miel et fruits secs fréquents. | ?
+Granola | 🥣 | 1/2 tasse=r:fru,fx | note: Miel et fruits secs fréquents. | régime: végétarien | ?
 Céréales de riz soufflé | 🥣 | 30 g=v | syn: riz soufflé, rice krispies | ?
 Gnocchis | 🥔 | 75 g=v ; 150 g=r:fru | note: Pomme de terre + farine de blé. | ??
 Farine de blé | 🌾 | 1/3 tasse=r:fru | syn: farine | alt: Farine de riz, Fécule de maïs | ?
@@ -103,61 +103,61 @@ Pop-corn | 🍿 | 7 tasses=v | syn: popcorn
 Chips nature | 🥔 | 1 paquet (50 g)=v | syn: chips | note: Les chips aromatisées contiennent souvent oignon/ail.
 Crackers de riz | 🍘 | 15 crackers=v | ?
 Galettes de maïs soufflé | 🍘 | 2 galettes=v | ?
-Pain de maïs | 🍞 | 1 tranche=v | ??
+Pain de maïs | 🍞 | 1 tranche=v | régime: végétarien | ??
 Pain pita | 🫓 | 1/2 pita=v ; 1 pita=r:fru | ?
 Wrap de blé | 🌯 | 1 wrap=r:fru | syn: tortilla de blé | alt: Tortillas de maïs | ?
-Pâte feuilletée | 🥧 | 1/8 pâte=v ; 1/4 pâte=r:fru | ?
-Pâte brisée | 🥧 | 1/8 pâte=v ; 1/4 pâte=r:fru | ?
+Pâte feuilletée | 🥧 | 1/8 pâte=v ; 1/4 pâte=r:fru | régime: végétarien | ?
+Pâte brisée | 🥧 | 1/8 pâte=v ; 1/4 pâte=r:fru | régime: végétarien | ?
 Chapelure | 🍞 | 1 c. à s.=v ; 1/4 tasse=r:fru | ?
 Frites | 🍟 | à volonté=v | note: Attention aux assaisonnements et à l'huile partagée avec des produits panés.
-Purée de pommes de terre | 🥔 | 1/2 tasse=v | note: Faite avec lait sans lactose ou beurre. | ?
+Purée de pommes de terre | 🥔 | 1/2 tasse=v | note: Faite avec lait sans lactose ou beurre. | régime: végétarien | ?
 
 @ proteines
-Canard | 🦆 | à volonté=v | syn: magret
-Veau | 🥩 | à volonté=v | syn: escalope
-Lapin | 🐇 | à volonté=v
-Foie gras | 🍖 | 50 g=v | ??
-Bacon | 🥓 | à volonté=v | syn: lardons, poitrine fumée | ?
-Jambon cru | 🍖 | à volonté=v | syn: jambon de Bayonne, jambon de Parme, prosciutto
-Chorizo | 🌭 | 30 g=r:fru | note: Contient souvent ail. | ! ?
-Saucisson sec | 🍖 | 30 g=r:fru | note: Souvent à l'ail. Certains n'en contiennent pas : lire l'étiquette. | ! ??
-Pâté | 🍖 | 2 c. à s.=r:fru | syn: terrine, pâté de campagne | note: Oignon et échalote fréquents. | ! ?
-Rillettes | 🍖 | 2 c. à s.=v | ??
-Boudin noir | 🌭 | 1 boudin=r:fru | note: Oignon. | ! ?
-Steak haché industriel | 🍔 | 1 steak=v | note: 100 % bœuf = ok ; les préparations peuvent contenir oignon. | ?
-Nuggets | 🍗 | 6 nuggets=r:fru | syn: panés, cordon bleu | note: Panure de blé et assaisonnements. | ?
-Surimi | 🦀 | 3 bâtonnets=v | syn: bâtonnets de crabe | note: Certains contiennent du sorbitol. | ??
-Cabillaud | 🐟 | à volonté=v | syn: morue, dos de cabillaud
-Maquereau | 🐟 | à volonté=v
-Sardines | 🐟 | à volonté=v | syn: sardine
-Truite | 🐟 | à volonté=v
-Moules | 🦪 | à volonté=v | syn: moule, moules marinières | note: Attention à l'échalote et à la crème des recettes.
-Huîtres | 🦪 | à volonté=v | syn: huître
-Calamars | 🦑 | à volonté=v | syn: encornets, seiche, poulpe
-Crabe | 🦀 | à volonté=v | syn: tourteau
-Homard | 🦞 | à volonté=v | syn: langouste, langoustines
-Coquilles Saint-Jacques | 🐚 | à volonté=v | syn: saint-jacques, noix de saint-jacques
+Canard | 🦆 | à volonté=v | syn: magret | régime: omnivore
+Veau | 🥩 | à volonté=v | syn: escalope | régime: omnivore
+Lapin | 🐇 | à volonté=v | régime: omnivore
+Foie gras | 🍖 | 50 g=v | régime: omnivore | ??
+Bacon | 🥓 | à volonté=v | syn: lardons, poitrine fumée | régime: omnivore | ?
+Jambon cru | 🍖 | à volonté=v | syn: jambon de Bayonne, jambon de Parme, prosciutto | régime: omnivore
+Chorizo | 🌭 | 30 g=r:fru | note: Contient souvent ail. | régime: omnivore | ! ?
+Saucisson sec | 🍖 | 30 g=r:fru | note: Souvent à l'ail. Certains n'en contiennent pas : lire l'étiquette. | régime: omnivore | ! ??
+Pâté | 🍖 | 2 c. à s.=r:fru | syn: terrine, pâté de campagne | note: Oignon et échalote fréquents. | régime: omnivore | ! ?
+Rillettes | 🍖 | 2 c. à s.=v | régime: omnivore | ??
+Boudin noir | 🌭 | 1 boudin=r:fru | note: Oignon. | régime: omnivore | ! ?
+Steak haché industriel | 🍔 | 1 steak=v | note: 100 % bœuf = ok ; les préparations peuvent contenir oignon. | régime: omnivore | ?
+Nuggets | 🍗 | 6 nuggets=r:fru | syn: panés, cordon bleu | note: Panure de blé et assaisonnements. | régime: omnivore | ?
+Surimi | 🦀 | 3 bâtonnets=v | syn: bâtonnets de crabe | note: Certains contiennent du sorbitol. | régime: omnivore | ??
+Cabillaud | 🐟 | à volonté=v | syn: morue, dos de cabillaud | régime: omnivore
+Maquereau | 🐟 | à volonté=v | régime: omnivore
+Sardines | 🐟 | à volonté=v | syn: sardine | régime: omnivore
+Truite | 🐟 | à volonté=v | régime: omnivore
+Moules | 🦪 | à volonté=v | syn: moule, moules marinières | note: Attention à l'échalote et à la crème des recettes. | régime: omnivore
+Huîtres | 🦪 | à volonté=v | syn: huître | régime: omnivore
+Calamars | 🦑 | à volonté=v | syn: encornets, seiche, poulpe | régime: omnivore
+Crabe | 🦀 | à volonté=v | syn: tourteau | régime: omnivore
+Homard | 🦞 | à volonté=v | syn: langouste, langoustines | régime: omnivore
+Coquilles Saint-Jacques | 🐚 | à volonté=v | syn: saint-jacques, noix de saint-jacques | régime: omnivore
 Seitan | 🍱 | 75 g=v | note: Gluten de blé quasi pur, pauvre en fructanes. | ??
 Protéines de soja texturées | 🍱 | 1/4 tasse=r:gos | syn: PST, soja texturé | ??
 
 @ laitiers
-Gruyère | 🧀 | 40 g=v
-Raclette | 🧀 | 40 g=v | syn: fromage à raclette | ?
-Reblochon | 🧀 | 40 g=v | ?
-Roquefort | 🧀 | 40 g=v | syn: bleu, fourme d'Ambert | ?
-Gouda | 🧀 | 40 g=v | syn: mimolette, edam
-Pecorino | 🧀 | 40 g=v
-Halloumi | 🧀 | 40 g=v | ?
-Saint-nectaire | 🧀 | 40 g=v | syn: tomme, cantal, morbier | ?
-Mascarpone | 🧀 | 2 c. à s.=v ; 1/4 tasse=r:lac | ?
-Cottage cheese | 🥛 | 2 c. à s.=v ; 1/2 tasse=r:lac | syn: fromage cottage | ?
-Fromage fondu | 🧀 | 1 portion=r:lac | syn: vache qui rit, fromage à tartiner | ?
-Cream cheese | 🧀 | 2 c. à s.=v ; 4 c. à s.=r:lac | syn: philadelphia, fromage frais à tartiner | ?
-Lait concentré sucré | 🥛 | 1 c. à s.=r:lac | ?
-Lait en poudre | 🥛 | 1 c. à s.=r:lac | ?
-Kéfir de lait | 🥛 | 1 tasse=r:lac | syn: kéfir | ??
-Skyr | 🥛 | 1 pot=o:lac | ??
-Yaourt grec | 🥛 | 1 pot (125 g)=r:lac | ?
+Gruyère | 🧀 | 40 g=v | régime: végétarien
+Raclette | 🧀 | 40 g=v | syn: fromage à raclette | régime: végétarien | ?
+Reblochon | 🧀 | 40 g=v | régime: végétarien | ?
+Roquefort | 🧀 | 40 g=v | syn: bleu, fourme d'Ambert | régime: végétarien | ?
+Gouda | 🧀 | 40 g=v | syn: mimolette, edam | régime: végétarien
+Pecorino | 🧀 | 40 g=v | régime: végétarien
+Halloumi | 🧀 | 40 g=v | régime: végétarien | ?
+Saint-nectaire | 🧀 | 40 g=v | syn: tomme, cantal, morbier | régime: végétarien | ?
+Mascarpone | 🧀 | 2 c. à s.=v ; 1/4 tasse=r:lac | régime: végétarien | ?
+Cottage cheese | 🥛 | 2 c. à s.=v ; 1/2 tasse=r:lac | syn: fromage cottage | régime: végétarien | ?
+Fromage fondu | 🧀 | 1 portion=r:lac | syn: vache qui rit, fromage à tartiner | régime: végétarien | ?
+Cream cheese | 🧀 | 2 c. à s.=v ; 4 c. à s.=r:lac | syn: philadelphia, fromage frais à tartiner | régime: végétarien | ?
+Lait concentré sucré | 🥛 | 1 c. à s.=r:lac | régime: végétarien | ?
+Lait en poudre | 🥛 | 1 c. à s.=r:lac | régime: végétarien | ?
+Kéfir de lait | 🥛 | 1 tasse=r:lac | syn: kéfir | régime: végétarien | ??
+Skyr | 🥛 | 1 pot=o:lac | régime: végétarien | ??
+Yaourt grec | 🥛 | 1 pot (125 g)=r:lac | régime: végétarien | ?
 Yaourt au soja | 🥛 | 1 pot=v | note: Vérifier qu'il est fait de protéines de soja et non de fèves entières. | ??
 Yaourt coco | 🥥 | 1 pot=v | ?
 Lait de coco (boisson) | 🥥 | 125 ml=v ; 250 ml=r:sor | ?
@@ -165,9 +165,9 @@ Lait de coco (conserve) | 🥥 | 1/4 tasse (60 ml)=v ; 1/2 tasse=r:sor | syn: cr
 Lait de noisette | 🥛 | 250 ml=v | ??
 Lait de chanvre | 🥛 | 250 ml=v | ??
 Crème de soja | 🥛 | 2 c. à s.=r:gos | ??
-Petit-lait | 🥛 | 1 tasse=r:lac | syn: lactosérum | ??
-Babeurre | 🥛 | 1 tasse=r:lac | syn: lait ribot | ?
-Beurre clarifié | 🧈 | à volonté=v | syn: ghee
+Petit-lait | 🥛 | 1 tasse=r:lac | syn: lactosérum | régime: végétarien | ??
+Babeurre | 🥛 | 1 tasse=r:lac | syn: lait ribot | régime: végétarien | ?
+Beurre clarifié | 🧈 | à volonté=v | syn: ghee | régime: végétarien
 
 @ legumineuses
 Noix du Brésil | 🌰 | 10 noix=v
@@ -187,15 +187,15 @@ Graines de chanvre | 🌱 | 2 c. à s.=v | ?
 Noix de coco (chips) | 🥥 | 1/4 tasse=v | ?
 
 @ condiments
-Pesto | 🌿 | 1 c. à s.=r:fru | note: Contient de l'ail. Faire un pesto maison à l'huile infusée. | alt: Huile infusée à l'ail | ! ?
+Pesto | 🌿 | 1 c. à s.=r:fru | note: Contient de l'ail. Faire un pesto maison à l'huile infusée. | alt: Huile infusée à l'ail | régime: végétarien | ! ?
 Harissa | 🌶️ | 1 c. à c.=r:fru | note: Contient de l'ail. | ! ?
-Tapenade | 🫒 | 1 c. à s.=v | note: Vérifier l'absence d'ail. | ??
+Tapenade | 🫒 | 1 c. à s.=v | note: Vérifier l'absence d'ail. | régime: omnivore | ??
 Vinaigrette maison | 🥗 | 2 c. à s.=v | note: Huile, vinaigre, moutarde ; sans échalote.
 Vinaigrette du commerce | 🥗 | 2 c. à s.=r:fru | note: Ail, oignon, échalote fréquents. | ! ??
-Sauce béchamel | 🥛 | 1/4 tasse=o:lac | note: Faire avec lait sans lactose et fécule. | ??
-Sauce Worcestershire | 🍶 | 2 c. à s.=v | ?
-Sauce poisson | 🐟 | 1 c. à s.=v | syn: nuoc-mâm, nuoc mam
-Sauce d'huître | 🦪 | 1 c. à s.=v | ??
+Sauce béchamel | 🥛 | 1/4 tasse=o:lac | note: Faire avec lait sans lactose et fécule. | régime: végétarien | ??
+Sauce Worcestershire | 🍶 | 2 c. à s.=v | régime: omnivore | ?
+Sauce poisson | 🐟 | 1 c. à s.=v | syn: nuoc-mâm, nuoc mam | régime: omnivore
+Sauce d'huître | 🦪 | 1 c. à s.=v | régime: omnivore | ??
 Sauce sriracha | 🌶️ | 1 c. à c.=v | note: Contient de l'ail, toléré en petite quantité. | ?
 Sauce barbecue | 🍖 | 2 c. à s.=r:fru,fx | syn: sauce bbq | note: Oignon, ail, sirop de glucose-fructose. | ! ?
 Sauce teriyaki | 🥢 | 1 c. à s.=r:fru | note: Ail fréquent. | ??
@@ -208,11 +208,11 @@ Raifort | 🥄 | 1 c. à c.=v | ??
 Sauce piquante (tabasco) | 🌶️ | 1 c. à c.=v | syn: tabasco
 Levure maltée | 🟡 | 2 c. à s.=v | syn: levure nutritionnelle, levure de bière | ?
 Bouillon sans oignon ni ail | 🍲 | 1 tasse=v | syn: bouillon low fodmap
-Fond de veau | 🍲 | 1 c. à s.=r:fru | note: Oignon fréquent. | ! ??
+Fond de veau | 🍲 | 1 c. à s.=r:fru | note: Oignon fréquent. | régime: omnivore | ! ??
 Cornichons au vinaigre | 🥒 | 3 cornichons=v | ??
 Vinaigre de riz | 🍶 | à volonté=v
 Sucre de coco | 🍬 | 1 c. à c.=v ; 1 c. à s.=r:fru | ??
-Rouille / aïoli | 🧄 | 1 c. à s.=r:fru | syn: aïoli, rouille | note: Mayonnaise à l'ail. | !
+Rouille / aïoli | 🧄 | 1 c. à s.=r:fru | syn: aïoli, rouille | note: Mayonnaise à l'ail. | régime: végétarien | !
 Sauce soja sucrée | 🥢 | 1 c. à s.=v | syn: kecap manis | ??
 Pâte de sésame noir | 🥄 | 1 c. à s.=v | ??
 Cacao en poudre | 🍫 | 2 c. à s.=v | syn: cacao non sucré
@@ -221,34 +221,34 @@ Levure chimique | 🥄 | à volonté=v | syn: poudre à lever, bicarbonate
 
 @ sucres
 Sorbet | 🍧 | 1 boule=v | syn: sorbet citron, sorbet fraise | note: Choisir un parfum de fruit pauvre en FODMAP (citron, fraise, framboise). | ?
-Chocolat blanc | 🍫 | 25 g=v ; 50 g=r:lac | ?
-Pâte à tartiner chocolat-noisette | 🍫 | 1 c. à s.=v ; 2 c. à s.=r:lac,gos | syn: nutella | ??
-Caramel | 🍮 | 1 c. à s.=v | note: Au beurre salé : ok en petite quantité. | ?
-Guimauve | 🍬 | 5 guimauves=v | syn: chamallow, marshmallow | ?
-Nougat | 🍯 | 1 morceau=r:fx | note: Contient du miel. | ?
-Pain d'épices | 🍞 | 1 tranche=r:fru,fx | note: Miel et seigle. | ?
-Madeleine | 🧁 | 1 madeleine=v ; 2 madeleines=r:fru | ?
-Biscuits secs (blé) | 🍪 | 2 biscuits=v ; 4 biscuits=r:fru | syn: petit-beurre, sablés | ?
-Gâteau au chocolat | 🍰 | 1 part=r:fru,lac | syn: fondant | note: Une version à la farine de riz ou à la poudre d'amande (petite part) passe mieux. | ?
-Macaron | 🍬 | 2 macarons=v ; 4 macarons=r:gos | note: Poudre d'amande. | ??
-Mousse au chocolat | 🍫 | 1 petit pot=v | note: Maison (œufs + chocolat noir). Les versions industrielles contiennent du lait. | ?
-Crème brûlée | 🍮 | 1 ramequin=r:lac | ?
-Crème dessert industrielle | 🍮 | 1 pot=r:lac | syn: danette, flan | ?
-Tarte aux pommes | 🥧 | 1 part=r:fru,fx,sor | alt: Tarte au citron | ?
-Tarte au citron | 🥧 | 1 petite part=v | note: Pâte de blé : petite part. | ??
-Crêpe | 🥞 | 1 crêpe=v ; 3 crêpes=r:fru,lac | note: Au lait sans lactose, ou galette de sarrasin. | ?
-Gaufre | 🧇 | 1 gaufre=r:fru,lac | ??
+Chocolat blanc | 🍫 | 25 g=v ; 50 g=r:lac | régime: végétarien | ?
+Pâte à tartiner chocolat-noisette | 🍫 | 1 c. à s.=v ; 2 c. à s.=r:lac,gos | syn: nutella | régime: végétarien | ??
+Caramel | 🍮 | 1 c. à s.=v | note: Au beurre salé : ok en petite quantité. | régime: végétarien | ?
+Guimauve | 🍬 | 5 guimauves=v | syn: chamallow, marshmallow | régime: omnivore | ?
+Nougat | 🍯 | 1 morceau=r:fx | note: Contient du miel. | régime: végétarien | ?
+Pain d'épices | 🍞 | 1 tranche=r:fru,fx | note: Miel et seigle. | régime: végétarien | ?
+Madeleine | 🧁 | 1 madeleine=v ; 2 madeleines=r:fru | régime: végétarien | ?
+Biscuits secs (blé) | 🍪 | 2 biscuits=v ; 4 biscuits=r:fru | syn: petit-beurre, sablés | régime: végétarien | ?
+Gâteau au chocolat | 🍰 | 1 part=r:fru,lac | syn: fondant | note: Une version à la farine de riz ou à la poudre d'amande (petite part) passe mieux. | régime: végétarien | ?
+Macaron | 🍬 | 2 macarons=v ; 4 macarons=r:gos | note: Poudre d'amande. | régime: végétarien | ??
+Mousse au chocolat | 🍫 | 1 petit pot=v | note: Maison (œufs + chocolat noir). Les versions industrielles contiennent du lait. | régime: végétarien | ?
+Crème brûlée | 🍮 | 1 ramequin=r:lac | régime: végétarien | ?
+Crème dessert industrielle | 🍮 | 1 pot=r:lac | syn: danette, flan | régime: végétarien | ?
+Tarte aux pommes | 🥧 | 1 part=r:fru,fx,sor | alt: Tarte au citron | régime: végétarien | ?
+Tarte au citron | 🥧 | 1 petite part=v | note: Pâte de blé : petite part. | régime: végétarien | ??
+Crêpe | 🥞 | 1 crêpe=v ; 3 crêpes=r:fru,lac | note: Au lait sans lactose, ou galette de sarrasin. | régime: végétarien | ?
+Gaufre | 🧇 | 1 gaufre=r:fru,lac | régime: végétarien | ??
 Pâte d'amande | 🍬 | 1 c. à s.=r:gos | syn: massepain | ?
 Réglisse | 🍬 | 1 bâton=r:fru | note: Les bonbons à la réglisse contiennent de la farine de blé. | ??
 Sirop de glucose | 🍬 | 1 c. à s.=v | syn: glucose, dextrose
 Sirop de glucose-fructose | 🍬 | 1 c. à s.=r:fx | syn: sirop de maïs, HFCS, isoglucose | note: Fréquent dans sodas, biscuits et sauces industriels. | !
 Stévia | 🌿 | à volonté=v | syn: stevia, aspartame, sucralose, édulcorant
 Sucre glace | 🍬 | 1 c. à s.=v
-Barre de céréales | 🍫 | 1 barre=r:fru,fx | note: Inuline, fruits secs et miel fréquents. | ! ?
-Barre protéinée | 🍫 | 1 barre=r:sor,fru | note: Polyols et inuline très fréquents. | ! ?
+Barre de céréales | 🍫 | 1 barre=r:fru,fx | note: Inuline, fruits secs et miel fréquents. | régime: végétarien | ! ?
+Barre protéinée | 🍫 | 1 barre=r:sor,fru | note: Polyols et inuline très fréquents. | régime: végétarien | ! ?
 Speculoos | 🍪 | 2 biscuits=v | ??
 Pâte de fruits | 🍬 | 1 morceau=r:fx | ??
-Chocolat chaud | ☕ | 1 tasse=r:lac | note: Au lait sans lactose ou végétal, c'est ok. | alt: Lait sans lactose | ?
+Chocolat chaud | ☕ | 1 tasse=r:lac | note: Au lait sans lactose ou végétal, c'est ok. | alt: Lait sans lactose | régime: végétarien | ?
 
 @ boissons
 Cidre | 🍺 | 1 verre=r:fx,sor | ?
@@ -265,48 +265,48 @@ Tisane de fenouil | 🌿 | 250 ml=r:fru | ?
 Tisane gingembre | 🫚 | 250 ml=v | ??
 Tisane citronnelle | 🌿 | 250 ml=v | ?
 Chicorée (boisson) | ☕ | 1 tasse=r:fru | syn: ricoré | ! ?
-Café au lait | ☕ | 1 tasse=r:lac | syn: latte, cappuccino, café crème | alt: Lait sans lactose, Lait d'amande
+Café au lait | ☕ | 1 tasse=r:lac | syn: latte, cappuccino, café crème | alt: Lait sans lactose, Lait d'amande | régime: végétarien
 Café soluble | ☕ | 1 tasse=v | ?
 Sodas light | 🥤 | 1 canette=v | note: Éviter ceux qui contiennent des polyols. | ??
 Boisson énergisante | 🥤 | 1 canette=v | ??
 Smoothie du commerce | 🥤 | 250 ml=r:fx,sor | note: Pomme, poire, mangue fréquentes. | ?
-Lait chocolaté | 🥛 | 250 ml=r:lac | ?
+Lait chocolaté | 🥛 | 250 ml=r:lac | régime: végétarien | ?
 Limonade maison | 🍋 | 250 ml=v | ??
 Sirop de fruits | 🧃 | 1 dose=v | note: Grenadine, menthe, citron. | ??
 
 @ plats
-Pizza | 🍕 | 1 part=r:fru | note: Pâte de blé + sauce à l'ail/oignon. | alt: Galettes de riz | !
-Quiche lorraine | 🥧 | 1 part=r:fru,lac | ?
-Lasagnes | 🍝 | 1 part=r:fru,lac | ?
-Soupe de légumes du commerce | 🥣 | 1 bol=r:fru | syn: velouté, soupe | note: Oignon et poireau quasi systématiques. | !
-Sushi | 🍣 | 6 pièces=v | syn: maki, sashimi | note: Attention à certaines sauces.
-Hamburger | 🍔 | 1 burger=r:fru | syn: burger | note: Pain de blé, oignon, sauce. | !
-Kebab | 🥙 | 1 kebab=r:fru | note: Pain, oignon, sauce blanche à l'ail. | !
-Steak frites | 🍟 | 1 assiette=v | note: Sans sauce à l'échalote.
-Omelette nature | 🍳 | 1 omelette=v
-Raclette (plat) | 🧀 | 1 assiette=v | note: Pommes de terre, fromage affiné, charcuterie sans ail. | ?
+Pizza | 🍕 | 1 part=r:fru | note: Pâte de blé + sauce à l'ail/oignon. | alt: Galettes de riz | régime: végétarien | !
+Quiche lorraine | 🥧 | 1 part=r:fru,lac | régime: omnivore | ?
+Lasagnes | 🍝 | 1 part=r:fru,lac | régime: omnivore | ?
+Soupe de légumes du commerce | 🥣 | 1 bol=r:fru | syn: velouté, soupe | note: Oignon et poireau quasi systématiques. | régime: végétarien | !
+Sushi | 🍣 | 6 pièces=v | syn: maki, sashimi | note: Attention à certaines sauces. | régime: omnivore
+Hamburger | 🍔 | 1 burger=r:fru | syn: burger | note: Pain de blé, oignon, sauce. | régime: omnivore | !
+Kebab | 🥙 | 1 kebab=r:fru | note: Pain, oignon, sauce blanche à l'ail. | régime: omnivore | !
+Steak frites | 🍟 | 1 assiette=v | note: Sans sauce à l'échalote. | régime: omnivore
+Omelette nature | 🍳 | 1 omelette=v | régime: végétarien
+Raclette (plat) | 🧀 | 1 assiette=v | note: Pommes de terre, fromage affiné, charcuterie sans ail. | régime: omnivore | ?
 Ratatouille | 🥘 | 1 portion=r:fru | note: Oignon et ail. Version maison sans : ok (courgette en petite quantité). | ?
 Gaspacho | 🥣 | 1 bol=r:fru | note: Ail, oignon. | ?
-Riz cantonais | 🍚 | 1 portion=r:fru | note: Oignon, petits pois. | ?
+Riz cantonais | 🍚 | 1 portion=r:fru | note: Oignon, petits pois. | régime: omnivore | ?
 Taboulé | 🥗 | 1 portion=r:fru | note: Boulgour/semoule + oignon. | ?
-Hachis parmentier | 🥧 | 1 portion=r:fru | note: Oignon dans la viande. Version maison sans : ok. | ?
-Pot-au-feu | 🍲 | 1 assiette=r:fru | note: Poireau blanc, oignon. | ??
-Blanquette de veau | 🍲 | 1 assiette=r:fru,lac | ??
-Bœuf bourguignon | 🍲 | 1 assiette=r:fru | note: Oignons, ail, champignons. | ?
-Croque-monsieur | 🥪 | 1 croque=r:fru,lac | note: Pain de mie + béchamel. | ??
-Jambon-beurre | 🥖 | 1 sandwich=r:fru | note: 1/4 de baguette, c'est déjà rouge. | ?
-Salade niçoise | 🥗 | 1 assiette=v | note: Sans oignon ; haricots verts en portion modérée. | ?
-Poke bowl | 🍱 | 1 bol=o:fru | note: Dépend des garnitures (edamame, mangue, oignon…). | ??
-Pad thaï | 🍜 | 1 assiette=r:fru | note: Ail, échalote. | ??
-Curry indien | 🍛 | 1 assiette=r:fru,gos | syn: dal, korma, tikka masala | ! ?
-Chili con carne | 🌶️ | 1 assiette=r:gos,fru | ! ?
-Couscous royal | 🍲 | 1 assiette=r:fru,gos | note: Semoule, pois chiches, oignon. | ?
-Paëlla | 🥘 | 1 assiette=r:fru | note: Oignon, ail. | ?
-Risotto maison | 🍚 | 1 assiette=v | note: Avec bouillon sans oignon et vert de poireau. | ?
-Plats préparés industriels | 🍱 | 1 barquette=r:fru | note: Oignon, ail, épaississants : lire les étiquettes. | !
-Chips aromatisées | 🥔 | 1 paquet=r:fru | syn: chips barbecue, chips oignon | ! ?
-Fish and chips | 🐟 | 1 portion=r:fru | note: Panure à la farine de blé. | ??
-Tartiflette | 🧀 | 1 assiette=r:fru | note: Oignons. Sans oignon : ok. | ?
-Soupe miso | 🥣 | 1 bol=v | ?
-Galette complète | 🥞 | 1 galette=v | note: Sarrasin, œuf, jambon, emmental. | ?
-Nems | 🥢 | 2 nems=r:fru | note: Oignon, ail, champignons. | ??
+Hachis parmentier | 🥧 | 1 portion=r:fru | note: Oignon dans la viande. Version maison sans : ok. | régime: omnivore | ?
+Pot-au-feu | 🍲 | 1 assiette=r:fru | note: Poireau blanc, oignon. | régime: omnivore | ??
+Blanquette de veau | 🍲 | 1 assiette=r:fru,lac | régime: omnivore | ??
+Bœuf bourguignon | 🍲 | 1 assiette=r:fru | note: Oignons, ail, champignons. | régime: omnivore | ?
+Croque-monsieur | 🥪 | 1 croque=r:fru,lac | note: Pain de mie + béchamel. | régime: omnivore | ??
+Jambon-beurre | 🥖 | 1 sandwich=r:fru | note: 1/4 de baguette, c'est déjà rouge. | régime: omnivore | ?
+Salade niçoise | 🥗 | 1 assiette=v | note: Sans oignon ; haricots verts en portion modérée. | régime: omnivore | ?
+Poke bowl | 🍱 | 1 bol=o:fru | note: Dépend des garnitures (edamame, mangue, oignon…). | régime: omnivore | ??
+Pad thaï | 🍜 | 1 assiette=r:fru | note: Ail, échalote. | régime: omnivore | ??
+Curry indien | 🍛 | 1 assiette=r:fru,gos | syn: dal, korma, tikka masala | régime: omnivore | ! ?
+Chili con carne | 🌶️ | 1 assiette=r:gos,fru | régime: omnivore | ! ?
+Couscous royal | 🍲 | 1 assiette=r:fru,gos | note: Semoule, pois chiches, oignon. | régime: omnivore | ?
+Paëlla | 🥘 | 1 assiette=r:fru | note: Oignon, ail. | régime: omnivore | ?
+Risotto maison | 🍚 | 1 assiette=v | note: Avec bouillon sans oignon et vert de poireau. | régime: végétarien | ?
+Plats préparés industriels | 🍱 | 1 barquette=r:fru | note: Oignon, ail, épaississants : lire les étiquettes. | régime: omnivore | !
+Chips aromatisées | 🥔 | 1 paquet=r:fru | syn: chips barbecue, chips oignon | régime: végétarien | ! ?
+Fish and chips | 🐟 | 1 portion=r:fru | note: Panure à la farine de blé. | régime: omnivore | ??
+Tartiflette | 🧀 | 1 assiette=r:fru | note: Oignons. Sans oignon : ok. | régime: omnivore | ?
+Soupe miso | 🥣 | 1 bol=v | régime: omnivore | ?
+Galette complète | 🥞 | 1 galette=v | note: Sarrasin, œuf, jambon, emmental. | régime: omnivore | ?
+Nems | 🥢 | 2 nems=r:fru | note: Oignon, ail, champignons. | régime: omnivore | ??

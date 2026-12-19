@@ -44,6 +44,8 @@ def main():
                 for x in f[3:]:
                     if x.startswith("alt:"):
                         alts = [a.strip() for a in re.split(r",(?![^()]*\))", x[4:]) if a.strip()]
+                    if x.startswith("régime:") and x[7:].strip() not in ("omnivore", "végétarien"):
+                        errors.append("%s régime inconnu « %s »" % (where, x[7:].strip()))
                 for p in f[2].split(";"):
                     p = p.strip()
                     if "=" not in p:
@@ -89,7 +91,7 @@ def check_versions(errors):
     html = open(os.path.join(root, "index.html"), encoding="utf-8").read()
     sw = open(os.path.join(root, "service-worker.js"), encoding="utf-8").read()
     m = re.search(r"VERSION = 'fodmap-v(\d+)'", sw)
-    found = set(re.findall(r"(?:app\.js|styles\.css)\?v=(\d+)", html + sw))
+    found = set(re.findall(r"(?:app\.js|styles\.css|\.txt)\?v=(\d+)", html + sw))
     if not m or found != {m.group(1)}:
         errors.append("versions désassorties : service worker %s, fichiers ?v=%s"
                       % (m.group(1) if m else "?", ", ".join(sorted(found)) or "?"))

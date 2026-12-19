@@ -14,7 +14,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
   <header class="top">
@@ -38,17 +38,25 @@
     </div>
 
     <div class="collapsible"><div class="collapsible-inner">
-      <div class="for-aliments">
       <div class="row controls">
-        <div class="segmented" role="radiogroup" aria-label="Taille de la base">
-          <button type="button" role="radio" data-base="1">Essentiel</button>
-          <button type="button" role="radio" data-base="2">Courant</button>
-          <button type="button" role="radio" data-base="3">Complet</button>
+        <div class="segmented for-aliments" role="radiogroup" aria-label="Taille de la base" data-pref="base">
+          <button type="button" role="radio" data-value="1">Essentiel</button>
+          <button type="button" role="radio" data-value="2">Courant</button>
+          <button type="button" role="radio" data-value="3">Complet</button>
+        </div>
+        <div class="segmented" role="radiogroup" aria-label="Mode" data-pref="mode" title="Strict : seuls les aliments « à volonté » restent verts">
+          <button type="button" role="radio" data-value="normal">Normal</button>
+          <button type="button" role="radio" data-value="strict">Strict</button>
+        </div>
+        <div class="segmented" role="radiogroup" aria-label="Régime" data-pref="diet">
+          <button type="button" role="radio" data-value="vege">Végétarien</button>
+          <button type="button" role="radio" data-value="vegan">Végétalien</button>
+          <button type="button" role="radio" data-value="tout">Tout</button>
         </div>
       </div>
+      <div class="for-aliments">
       <div class="chips" id="light-chips" aria-label="Filtres rapides">
-        <button type="button" class="chip switch" id="strict-toggle" role="switch" aria-checked="false" title="Mode strict : seuls les aliments « à volonté » restent verts"><span class="knob" aria-hidden="true"></span>Strict</button>
-        <button type="button" class="chip" data-quick-all>Tout</button>
+        <button type="button" class="chip chip-all" data-quick-all>Tout</button>
         <button type="button" class="chip" data-light="v"><span class="pill v"></span>OK</button>
         <button type="button" class="chip" data-light="y" hidden><span class="pill y"></span>OK dosé</button>
         <button type="button" class="chip" data-light="o"><span class="pill o"></span>Limité</button>
@@ -118,8 +126,10 @@
         <li><span class="pill o"></span><strong>Limité</strong> : ok en petite quantité ; la portion maximale est indiquée.</li>
         <li><span class="pill r"></span><strong>À éviter</strong> : riche en FODMAP, même en petite portion.</li>
       </ul>
+      <h3>Le régime</h3>
+      <p>Le sélecteur <strong>Végétarien / Végétalien / Tout</strong> masque les aliments et les recettes qui ne conviennent pas. Végétarien : sans viande, poisson ni fruits de mer. Végétalien : 100 % végétal (ni lait, ni œuf, ni miel). En cas de doute sur un produit dont la recette varie, il est classé dans le régime le plus large.</p>
       <h3>Le mode strict</h3>
-      <p>Activez l'interrupteur <strong>Strict</strong> pour ne garder en vert que les aliments « à volonté ». Ceux qui ne sont OK que jusqu'à une certaine quantité passent en <strong>jaune</strong> : la quantité maximale est indiquée.</p>
+      <p>Choisissez <strong>Strict</strong> pour ne garder en vert que les aliments « à volonté ». Ceux qui ne sont OK que jusqu'à une certaine quantité passent en <strong>jaune</strong> : la quantité maximale est indiquée.</p>
       <h3>Les recettes</h3>
       <p>L'onglet <strong>Recettes</strong> propose des idées compatibles avec la phase d'élimination : les quantités restent dans les portions vertes par personne. Filtrez par type ou par aliment (« Avec un aliment »), ou ouvrez la fiche d'un aliment et touchez « Voir les recettes ».</p>
       <h3>La portion compte</h3>
@@ -142,6 +152,6 @@
     </div>
   </dialog>
 
-  <script src="app.js?v=5" defer></script>
+  <script src="app.js?v=6" defer></script>
 </body>
 </html>

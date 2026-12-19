@@ -31,6 +31,8 @@ Cette appli répond vite à une question simple, au supermarché comme au restau
 - 🔎 **Recherche instantanée**, tolérante aux fautes, aux accents et aux synonymes (« pome », « oeuf », « brocolis »).
 - 🚦 **Feu tricolore par aliment** : ✅ OK, ⚠️ limité (portion maximale indiquée), ⛔ à éviter.
 - 🟡 **Mode strict** : seuls les aliments « à volonté » restent verts ; ceux qui ne sont OK que jusqu'à une certaine quantité passent en jaune.
+- 🌱 **Régime Végétarien / Végétalien / Tout** (Végétarien par défaut) : masque les aliments et les recettes qui ne conviennent pas.
+- 🔀 **Filtres cumulables** : OK, OK dosé, Limité, À éviter, Favoris et Pièges se combinent ; « Tout » les remet à zéro.
 - 🍲 **31 recettes compatibles** (petit-déjeuner, plats, entrées, desserts, en-cas, sauces), filtrables par type ou par aliment. Les quantités restent dans les portions vertes par personne.
 - 📋 **Fiche détaillée** : portions avec leur couleur, sous-groupes FODMAP en cause, conseils et alternatives.
 - 🧩 **Filtres** par catégorie, par couleur et par sous-groupe (fructanes, GOS, lactose, excès de fructose, sorbitol, mannitol), plus ★ favoris et ⚠️ pièges (FODMAP cachés).
