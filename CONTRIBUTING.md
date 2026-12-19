@@ -40,6 +40,10 @@ Nom | emoji | portions | syn: … | note: … | alt: … | drapeaux
 - **Drapeaux** : `!` piège (FODMAP caché), `?` confiance moyenne, `??` estimation.
 - `@ categorie` change la catégorie des lignes suivantes : `legumes`, `fruits`, `feculents`, `proteines`, `laitiers`, `legumineuses`, `condiments`, `sucres`, `boissons`, `plats`.
 
+### Ajouter une recette
+
+Les recettes se trouvent dans `data/recettes.txt` ; le format est décrit en tête du fichier. Chaque ingrédient doit porter **le nom exact d'un aliment de la base**, ce qui permet de filtrer les recettes par aliment. Calculez les quantités pour que chaque ingrédient reste **dans sa portion verte par personne**.
+
 Ensuite :
 
 ```bash
@@ -87,6 +91,8 @@ Name | emoji | servings | syn: … | note: … | alt: … | flags
 - `@ category` sets the category of the following lines.
 
 Food names and notes are in French for now. Translations of the interface and data are welcome.
+
+Recipes live in `data/recettes.txt` (format described at the top of the file). Each ingredient must use **the exact name of a food in the database**, and quantities must stay **within the green serving per person**.
 
 Then run `python3 tools/check_data.py` (it should print "OK"), check the app locally with `python3 -m http.server 8765`, increment `VERSION` in `service-worker.js` and open a pull request citing your sources.
 

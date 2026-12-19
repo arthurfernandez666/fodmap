@@ -9,7 +9,7 @@ Application web gratuite et libre, installable sur iPhone et Android, qui foncti
 
 [**➜ Ouvrir l'application**](https://arthurfernandez666.github.io/fodmap/) · [Documentation](docs/DOCUMENTATION.md) · [English](README.en.md)
 
-![Licence MIT](https://img.shields.io/badge/licence-MIT-green) ![PWA](https://img.shields.io/badge/PWA-hors%20ligne-blue) ![490 aliments](https://img.shields.io/badge/aliments-490-orange) ![Sans dépendance](https://img.shields.io/badge/d%C3%A9pendances-0-lightgrey)
+![Licence MIT](https://img.shields.io/badge/licence-MIT-green) ![PWA](https://img.shields.io/badge/PWA-hors%20ligne-blue) ![490 aliments](https://img.shields.io/badge/aliments-490-orange) ![31 recettes](https://img.shields.io/badge/recettes-31-yellow) ![Sans dépendance](https://img.shields.io/badge/d%C3%A9pendances-0-lightgrey)
 
 </div>
 
@@ -17,6 +17,7 @@ Application web gratuite et libre, installable sur iPhone et Android, qui foncti
   <img src="docs/img/liste.jpg" width="250" alt="Liste des aliments avec leur feu tricolore">
   <img src="docs/img/recherche.jpg" width="250" alt="Recherche tolérante aux fautes">
   <img src="docs/img/fiche.jpg" width="250" alt="Fiche d'un aliment avec portions et alternatives">
+  <img src="docs/img/recettes.jpg" width="250" alt="Recettes filtrées par aliment">
 </p>
 
 ## Pourquoi ?
@@ -29,6 +30,8 @@ Cette appli répond vite à une question simple, au supermarché comme au restau
 
 - 🔎 **Recherche instantanée**, tolérante aux fautes, aux accents et aux synonymes (« pome », « oeuf », « brocolis »).
 - 🚦 **Feu tricolore par aliment** : ✅ OK, ⚠️ limité (portion maximale indiquée), ⛔ à éviter.
+- 🟡 **Mode strict** : seuls les aliments « à volonté » restent verts ; ceux qui ne sont OK que jusqu'à une certaine quantité passent en jaune.
+- 🍲 **31 recettes compatibles** (petit-déjeuner, plats, entrées, desserts, en-cas, sauces), filtrables par type ou par aliment. Les quantités restent dans les portions vertes par personne.
 - 📋 **Fiche détaillée** : portions avec leur couleur, sous-groupes FODMAP en cause, conseils et alternatives.
 - 🧩 **Filtres** par catégorie, par couleur et par sous-groupe (fructanes, GOS, lactose, excès de fructose, sorbitol, mannitol), plus ★ favoris et ⚠️ pièges (FODMAP cachés).
 - 📚 **Trois tailles de base** : Essentiel (100 aliments), Courant (204, par défaut), Complet (490, avec les plats et produits transformés).
@@ -44,7 +47,7 @@ Cette appli répond vite à une question simple, au supermarché comme au restau
 
 ## Les données
 
-Les 490 aliments sont décrits dans trois fichiers texte faciles à lire et à modifier : [`data/niveau-1.txt`](data/niveau-1.txt), [`niveau-2.txt`](data/niveau-2.txt) et [`niveau-3.txt`](data/niveau-3.txt).
+Les 490 aliments sont décrits dans trois fichiers texte faciles à lire et à modifier : [`data/niveau-1.txt`](data/niveau-1.txt), [`niveau-2.txt`](data/niveau-2.txt) et [`niveau-3.txt`](data/niveau-3.txt). Les recettes sont dans [`data/recettes.txt`](data/recettes.txt).
 
 ```
 Avocat | 🥑 | 30 g (1/8 avocat)=v ; 80 g (1/2 avocat)=r:sor | syn: avocats | note: … | alt: … | ?

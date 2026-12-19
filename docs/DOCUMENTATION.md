@@ -390,3 +390,37 @@ Ce qui a été ajouté :
 - **Les réglages du dépôt** : description, lien vers l'application et sujets (fodmap, ibs, pwa…), pour que le projet ressorte dans les recherches GitHub.
 
 En préparant les captures, le classement de la recherche a encore été amélioré : « pome » affiche maintenant « Pomme » en premier, une inversion de lettres (« avocta ») est reconnue, et à pertinence égale le nom le plus court passe devant. Le service worker contourne aussi le cache du navigateur, pour que les mises à jour arrivent sans délai.
+
+---
+
+## 11. Mode strict et recettes
+
+### La demande
+
+> Ajouter un interrupteur « mode strict » qui fait passer en jaune, au lieu de vert, les aliments qui ne sont OK que jusqu'à une certaine quantité. Imaginer des recettes compatibles FODMAP, sur un autre onglet de l'application, filtrables par aliment.
+
+### Le mode strict
+
+- Un interrupteur **Strict** est placé en tête des filtres rapides. Le réglage est mémorisé sur l'appareil.
+- Mode strict activé, seuls les aliments **« à volonté »** restent verts. Un aliment vert, mais testé seulement jusqu'à une quantité donnée, devient **🟡 jaune « OK jusqu'à 75 g »**. Dans les fiches, ses portions vertes passent aussi en jaune (« OK dosé »).
+- Les aliments orange et rouges ne changent pas.
+- Un filtre **OK dosé** apparaît quand le mode strict est actif.
+- Le mode strict se combine avec « Mes tolérances » : une portion devenue verte grâce aux tolérances passe aussi en jaune si elle n'est pas « à volonté ».
+
+### Les recettes
+
+- **31 recettes** réparties en six types : petit-déjeuner (5), plats (12), entrées et salades (4), desserts (4), en-cas (3), sauces et bases (3).
+- **Des quantités sûres** : chaque ingrédient reste dans sa portion verte *par personne*. Par exemple, la courgette est limitée à 65 g par personne, le lait de coco à 60 ml et le chocolat noir à 30 g.
+- **Des ingrédients reliés à la base** : chaque ingrédient correspond exactement à un aliment. Le vérificateur `tools/check_data.py` le contrôle, ce qui rend le filtrage par aliment fiable.
+
+### L'ergonomie retenue
+
+- **Deux onglets, Aliments et Recettes.** Sur mobile, ils sont en barre en bas de l'écran, à portée de pouce, comme dans les applications natives. Sur ordinateur, ils sont centrés dans la barre du haut.
+- **La recherche s'adapte à l'onglet.** Dans Recettes, elle trouve aussi bien un titre qu'un ingrédient (« chocolat » donne la mousse, le brownie et les barres de céréales).
+- **Trois façons de filtrer par aliment :**
+  1. le menu **« Avec un aliment »**, qui liste les 79 aliments utilisés dans les recettes, avec le nombre de recettes pour chacun ;
+  2. la recherche ;
+  3. depuis la **fiche d'un aliment**, le bouton **« Voir les N recettes avec cet aliment »**, qui ouvre directement l'onglet Recettes filtré.
+- **L'aliment choisi est surligné** dans les cartes et dans la fiche recette. Un bandeau « Recettes avec … » permet de revenir à toutes les recettes.
+- **La fiche recette** indique la durée, le nombre de personnes, les ingrédients avec leur couleur et leur résumé (par exemple « Max 1/4 tasse »), les étapes et une astuce. Toucher un ingrédient ouvre sa fiche aliment.
+- **Chaque recette a sa propre adresse** (`#recette-…`), qu'on peut partager.

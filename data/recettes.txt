@@ -1,0 +1,511 @@
+# ============================================================
+# Recettes compatibles FODMAP (phase d'élimination)
+# ============================================================
+# Les quantités sont calculées pour que chaque ingrédient reste
+# dans sa portion verte PAR PERSONNE (voir data/niveau-*.txt).
+#
+# Format :
+#   ## Titre de la recette
+#   emoji: 🥣
+#   type: petit-dejeuner | plat | entree | dessert | en-cas | base
+#   temps: 15 min
+#   portions: 2
+#   - quantité | Nom exact d'un aliment de la base | précision (facultatif)
+#   1. Étape…
+#   astuce: conseil (facultatif)
+#
+# Le nom d'ingrédient doit correspondre exactement à un aliment de
+# la base : c'est ce qui permet de filtrer les recettes par aliment.
+# Vérification : python3 tools/check_data.py
+# ============================================================
+
+## Porridge banane et beurre de cacahuète
+emoji: 🥣
+type: petit-dejeuner
+temps: 10 min
+portions: 1
+- 50 g | Flocons d'avoine
+- 200 ml | Lait sans lactose
+- 1 | Banane (ferme) | en rondelles
+- 1 c. à s. | Beurre de cacahuète
+- 1 c. à s. | Sirop d'érable
+- 1 pincée | Épices sèches | cannelle
+1. Faire chauffer les flocons et le lait à feu doux 5 minutes, en remuant, jusqu'à ce que le porridge épaississe.
+2. Ajouter la cannelle, verser dans un bol.
+3. Garnir de banane, de beurre de cacahuète et d'un filet de sirop d'érable.
+astuce: Choisissez une banane encore un peu ferme : mûre, elle devient riche en fructanes.
+
+## Overnight oats fraise et chia
+emoji: 🍓
+type: petit-dejeuner
+temps: 5 min + 1 nuit
+portions: 1
+- 45 g | Flocons d'avoine
+- 150 ml | Lait d'amande
+- 1 c. à s. | Graines de chia
+- 65 g | Fraise | soit environ 5 fraises
+- 1 c. à c. | Sirop d'érable
+1. Mélanger les flocons, le lait d'amande, les graines de chia et le sirop d'érable dans un bocal.
+2. Fermer et laisser une nuit au réfrigérateur.
+3. Le matin, ajouter les fraises coupées.
+
+## Omelette aux épinards et à la feta
+emoji: 🍳
+type: petit-dejeuner
+temps: 10 min
+portions: 1
+- 2 | Œuf
+- 1 poignée | Épinards (jeunes pousses)
+- 30 g | Feta | émiettée
+- 1 c. à s. | Ciboulette | ciselée
+- 1 c. à c. | Huile d'olive
+- 1 pincée | Sel et poivre
+1. Faire tomber les épinards 1 minute dans l'huile chaude.
+2. Battre les œufs avec le sel, le poivre et la ciboulette, verser sur les épinards.
+3. Parsemer de feta, laisser prendre à feu doux puis plier l'omelette.
+
+## Pancakes à la farine de riz et aux myrtilles
+emoji: 🥞
+type: petit-dejeuner
+temps: 20 min
+portions: 2
+- 80 g | Farine de riz
+- 1 c. à c. | Levure chimique
+- 2 | Œuf
+- 150 ml | Lait sans lactose
+- 1 | Banane (ferme) | écrasée
+- 100 g | Myrtilles
+- 2 c. à s. | Sirop d'érable
+- 10 g | Beurre | pour la poêle
+1. Mélanger la farine et la levure. Ajouter les œufs, le lait et la banane écrasée, fouetter jusqu'à obtenir une pâte lisse.
+2. Cuire de petites louches de pâte dans une poêle beurrée, 2 minutes de chaque côté.
+3. Servir avec les myrtilles et le sirop d'érable.
+
+## Bol de yaourt, kiwi et noix
+emoji: 🥝
+type: petit-dejeuner
+temps: 5 min
+portions: 1
+- 1 pot | Yaourt sans lactose
+- 1 | Kiwi | en dés
+- 15 g | Noix | soit 5 cerneaux
+- 1 c. à c. | Sirop d'érable
+1. Verser le yaourt dans un bol.
+2. Ajouter le kiwi, les noix concassées et le sirop d'érable.
+
+## Poulet rôti, pommes de terre et carottes
+emoji: 🍗
+type: plat
+temps: 1 h 15
+portions: 4
+- 1 kg | Poulet | 4 cuisses
+- 800 g | Pomme de terre | en quartiers
+- 4 | Carotte | en tronçons
+- 3 c. à s. | Huile infusée à l'ail
+- 1 c. à s. | Herbes aromatiques | thym et romarin
+- 1 | Citron
+- 1 pincée | Sel et poivre
+1. Préchauffer le four à 200 °C.
+2. Mélanger les légumes avec 2 cuillères d'huile infusée, les herbes, le sel et le poivre dans un grand plat.
+3. Poser les cuisses de poulet dessus, badigeonner du reste d'huile et arroser du jus de citron.
+4. Enfourner 1 heure, en arrosant à mi-cuisson.
+astuce: L'huile infusée à l'ail donne le goût de l'ail sans ses fructanes.
+
+## Saumon, riz et haricots verts au gingembre
+emoji: 🐟
+type: plat
+temps: 25 min
+portions: 2
+- 2 pavés | Saumon
+- 150 g crus | Riz blanc
+- 150 g | Haricots verts
+- 2 c. à s. | Sauce soja
+- 1 c. à c. | Gingembre | râpé
+- 1/2 | Citron
+- 2 tiges | Ciboule (partie verte) | ciselées
+1. Cuire le riz. Cuire les haricots verts 8 minutes à la vapeur.
+2. Mélanger la sauce soja, le gingembre et le jus de citron.
+3. Saisir le saumon 3 minutes côté peau, 2 minutes de l'autre côté, puis napper de sauce.
+4. Servir avec le riz, les haricots et la ciboule.
+
+## Nouilles de riz sautées au poulet
+emoji: 🍜
+type: plat
+temps: 20 min
+portions: 2
+- 150 g | Nouilles de riz
+- 250 g | Poulet | en lanières
+- 1 | Carotte | en julienne
+- 130 g | Courgette | en bâtonnets
+- 2 | Pak choï | émincés
+- 3 c. à s. | Sauce soja
+- 1 c. à c. | Gingembre | râpé
+- 1 c. à s. | Huile infusée à l'ail
+- 2 tiges | Ciboule (partie verte)
+- 30 g | Cacahuètes | concassées
+1. Réhydrater les nouilles dans l'eau chaude selon le paquet, égoutter.
+2. Faire sauter le poulet dans l'huile infusée 5 minutes. Ajouter carotte, courgette et pak choï, cuire 3 minutes.
+3. Ajouter les nouilles, la sauce soja et le gingembre, mélanger 2 minutes.
+4. Servir parsemé de ciboule et de cacahuètes.
+astuce: La courgette est limitée à 65 g par personne : ne forcez pas la dose.
+
+## Curry de poulet au lait de coco
+emoji: 🍛
+type: plat
+temps: 35 min
+portions: 4
+- 600 g | Poulet | en morceaux
+- 240 ml | Lait de coco (conserve)
+- 300 g | Poivron rouge | en lanières
+- 2 | Carotte | en rondelles
+- 2 c. à c. | Épices sèches | curry en poudre et curcuma
+- 1 c. à s. | Gingembre | râpé
+- 2 c. à s. | Huile infusée à l'ail
+- 300 g crus | Riz blanc
+- 1 poignée | Herbes aromatiques | coriandre fraîche
+1. Faire revenir le poulet dans l'huile infusée 5 minutes, ajouter les épices et le gingembre.
+2. Ajouter le poivron, les carottes et le lait de coco. Laisser mijoter 20 minutes.
+3. Pendant ce temps, cuire le riz. Servir parsemé de coriandre.
+astuce: Les pâtes de curry du commerce contiennent presque toujours ail et oignon : préférez les épices en poudre.
+
+## Pâtes à la sauce tomate maison
+emoji: 🍝
+type: plat
+temps: 20 min
+portions: 2
+- 200 g | Pâtes sans gluten
+- 120 g | Coulis de tomate (passata)
+- 2 c. à s. | Concentré de tomate
+- 2 c. à s. | Huile infusée à l'ail
+- 1 poignée | Herbes aromatiques | basilic frais
+- 40 g | Parmesan | râpé
+- 1 pincée | Sucre
+- 1 pincée | Sel et poivre
+1. Cuire les pâtes.
+2. Chauffer l'huile, ajouter le coulis, le concentré, le sucre, le sel et le poivre. Mijoter 10 minutes.
+3. Mélanger aux pâtes, servir avec le basilic et le parmesan.
+astuce: Avec des pâtes de blé classiques, limitez-vous à 75 g cuites par personne.
+
+## Risotto au potimarron et parmesan
+emoji: 🎃
+type: plat
+temps: 35 min
+portions: 2
+- 160 g | Riz arborio
+- 150 g | Potimarron | en petits dés
+- 50 g | Poireau (partie verte) | émincé
+- 700 ml | Bouillon sans oignon ni ail | chaud
+- 40 g | Parmesan | râpé
+- 20 g | Beurre
+- 1 c. à s. | Huile d'olive
+1. Faire revenir le vert de poireau dans l'huile, ajouter le riz et le nacrer 2 minutes.
+2. Ajouter le potimarron, puis le bouillon louche par louche en remuant, pendant 18 à 20 minutes.
+3. Hors du feu, incorporer le beurre et le parmesan.
+astuce: Le vert de poireau remplace l'oignon : seule la partie blanche est riche en fructanes.
+
+## Steak haché et purée maison
+emoji: 🥩
+type: plat
+temps: 30 min
+portions: 2
+- 2 | Bœuf | steaks hachés 100 % bœuf
+- 500 g | Pomme de terre
+- 100 ml | Lait sans lactose
+- 20 g | Beurre
+- 1 pincée | Épices sèches | muscade
+- 1/2 | Laitue
+- 2 c. à s. | Huile d'olive
+- 1 c. à s. | Vinaigre
+- 1 c. à c. | Moutarde
+1. Cuire les pommes de terre épluchées 20 minutes à l'eau salée, les écraser avec le lait chaud, le beurre et la muscade.
+2. Cuire les steaks à la poêle selon votre goût.
+3. Servir avec la laitue assaisonnée d'une vinaigrette huile, vinaigre et moutarde.
+
+## Tacos de bœuf au cheddar
+emoji: 🌮
+type: plat
+temps: 20 min
+portions: 2
+- 4 | Tortillas de maïs
+- 250 g | Bœuf | haché
+- 1 c. à c. | Épices sèches | cumin et paprika
+- 1 | Tomate | en dés
+- 1/4 | Laitue | émincée
+- 40 g | Cheddar | râpé
+- 2 tiges | Ciboule (partie verte)
+- 1 | Citron vert
+1. Faire dorer la viande avec les épices, saler.
+2. Réchauffer les tortillas à la poêle.
+3. Garnir de viande, tomate, laitue, cheddar et ciboule. Arroser de citron vert.
+astuce: La plupart des mélanges « spécial tacos » contiennent ail et oignon en poudre.
+
+## Cabillaud en papillote, courgette et citron
+emoji: 🐟
+type: plat
+temps: 30 min
+portions: 2
+- 2 dos | Cabillaud
+- 130 g | Courgette | en fines rondelles
+- 1 | Citron | en rondelles
+- 2 c. à s. | Huile d'olive
+- 1 c. à s. | Herbes aromatiques | aneth ou persil
+- 400 g | Pomme de terre | vapeur
+- 1 pincée | Sel et poivre
+1. Préchauffer le four à 200 °C. Cuire les pommes de terre à la vapeur.
+2. Sur deux feuilles de papier cuisson, disposer la courgette, le poisson, le citron et les herbes. Arroser d'huile, saler, poivrer.
+3. Fermer les papillotes et enfourner 15 minutes.
+
+## Tofu sauté au gingembre et pak choï
+emoji: 🥢
+type: plat
+temps: 25 min
+portions: 2
+- 300 g | Tofu ferme | en cubes
+- 2 | Pak choï
+- 2 c. à s. | Sauce soja
+- 1 c. à s. | Gingembre | râpé
+- 1 c. à s. | Huile infusée à l'ail
+- 150 g crus | Riz blanc
+- 1 c. à s. | Graines de sésame
+1. Cuire le riz.
+2. Dorer le tofu dans l'huile infusée 8 minutes. Ajouter le pak choï, le gingembre et la sauce soja, cuire 3 minutes.
+3. Servir sur le riz, parsemé de sésame.
+astuce: Utilisez du tofu ferme : le tofu soyeux est riche en GOS.
+
+## Quiche sans pâte courgette et chèvre
+emoji: 🥧
+type: plat
+temps: 45 min
+portions: 4
+- 4 | Œuf
+- 200 ml | Lait sans lactose
+- 2 c. à s. | Fécule de maïs
+- 130 g | Courgette | en dés
+- 120 g | Fromage de chèvre
+- 1 c. à s. | Huile d'olive
+- 1 c. à s. | Herbes aromatiques | thym
+- 1 pincée | Sel et poivre
+1. Préchauffer le four à 180 °C. Faire revenir la courgette 5 minutes dans l'huile.
+2. Fouetter les œufs, le lait, la fécule, le thym, le sel et le poivre.
+3. Verser dans un moule huilé avec la courgette et le chèvre en morceaux. Cuire 30 minutes.
+
+## Galettes de sarrasin complètes
+emoji: 🥞
+type: plat
+temps: 30 min + 1 h de repos
+portions: 2
+- 125 g | Farine de sarrasin
+- 250 ml | Eau
+- 3 | Œuf | 1 pour la pâte, 2 pour garnir
+- 2 tranches | Jambon blanc
+- 60 g | Emmental | râpé
+- 20 g | Beurre
+- 1 pincée | Sel et poivre
+1. Mélanger la farine, l'eau, 1 œuf et le sel. Laisser reposer 1 heure.
+2. Cuire une galette dans une poêle beurrée. La retourner, garnir d'emmental, de jambon et casser un œuf au centre.
+3. Replier les bords et cuire jusqu'à ce que le blanc soit pris.
+
+## Salade de quinoa, concombre et feta
+emoji: 🥗
+type: entree
+temps: 20 min
+portions: 2
+- 100 g crus | Quinoa
+- 1/2 | Concombre | en dés
+- 1 | Tomate | en dés
+- 60 g | Feta
+- 10 | Olives
+- 1 poignée | Herbes aromatiques | menthe et persil
+- 2 c. à s. | Huile d'olive
+- 1/2 | Citron
+1. Cuire le quinoa 12 minutes, le laisser refroidir.
+2. Mélanger avec le concombre, la tomate, les olives et les herbes.
+3. Assaisonner d'huile et de citron, émietter la feta par-dessus.
+
+## Salade niçoise
+emoji: 🥗
+type: entree
+temps: 25 min
+portions: 2
+- 150 g | Haricots verts
+- 300 g | Pomme de terre
+- 2 | Œuf | durs
+- 1 boîte | Thon en conserve
+- 1/2 | Laitue
+- 1 | Tomate
+- 10 | Olives
+- 2 c. à s. | Huile d'olive
+- 1 c. à s. | Vinaigre
+- 1 c. à c. | Moutarde
+1. Cuire les pommes de terre et les haricots verts. Cuire les œufs 10 minutes.
+2. Disposer la laitue, les légumes, le thon, les œufs et les olives.
+3. Arroser d'une vinaigrette huile, vinaigre et moutarde.
+astuce: La niçoise traditionnelle contient de l'oignon : on s'en passe ici.
+
+## Salade de riz au thon et au maïs
+emoji: 🍚
+type: entree
+temps: 20 min
+portions: 2
+- 150 g crus | Riz blanc
+- 1 boîte | Thon en conserve
+- 70 g | Maïs doux
+- 100 g | Poivron rouge | en dés
+- 1/2 | Concombre
+- 2 c. à s. | Mayonnaise
+- 1 c. à s. | Ciboulette
+1. Cuire le riz, le refroidir.
+2. Mélanger avec le thon émietté, le maïs, le poivron et le concombre.
+3. Lier à la mayonnaise et parsemer de ciboulette.
+astuce: Le maïs est limité à environ 38 g par personne (sorbitol).
+
+## Soupe de carottes au gingembre
+emoji: 🥕
+type: entree
+temps: 35 min
+portions: 4
+- 800 g | Carotte
+- 1 | Pomme de terre
+- 100 g | Poireau (partie verte)
+- 1 l | Bouillon sans oignon ni ail
+- 20 g | Gingembre | frais
+- 100 ml | Lait de coco (conserve)
+- 1 c. à s. | Huile d'olive
+- 1 c. à s. | Ciboulette
+1. Faire revenir le vert de poireau dans l'huile. Ajouter les carottes, la pomme de terre et le gingembre en morceaux.
+2. Couvrir de bouillon et cuire 25 minutes.
+3. Mixer avec le lait de coco, servir avec la ciboulette.
+astuce: Les bouillons cubes classiques contiennent oignon et ail : faites le vôtre ou choisissez une version sans.
+
+## Crumble fraise et rhubarbe
+emoji: 🍓
+type: dessert
+temps: 45 min
+portions: 4
+- 260 g | Fraise
+- 300 g | Rhubarbe | en tronçons
+- 100 g | Farine de riz
+- 60 g | Flocons d'avoine
+- 80 g | Beurre | froid
+- 60 g | Sucre
+1. Préchauffer le four à 180 °C. Disposer les fraises et la rhubarbe dans un plat.
+2. Sabler la farine, les flocons, le sucre et le beurre du bout des doigts.
+3. Répartir sur les fruits et cuire 30 minutes.
+
+## Mousse au chocolat noir
+emoji: 🍫
+type: dessert
+temps: 20 min + 3 h au frais
+portions: 4
+- 120 g | Chocolat noir
+- 4 | Œuf
+- 1 pincée | Sel et poivre | sel seulement
+1. Faire fondre le chocolat au bain-marie.
+2. Séparer les blancs des jaunes. Mélanger les jaunes au chocolat tiédi.
+3. Monter les blancs en neige ferme avec le sel, les incorporer délicatement.
+4. Réserver 3 heures au réfrigérateur.
+
+## Brownie à la farine de riz
+emoji: 🍫
+type: dessert
+temps: 40 min
+portions: 8
+- 200 g | Chocolat noir
+- 150 g | Beurre
+- 3 | Œuf
+- 120 g | Sucre
+- 60 g | Farine de riz
+- 50 g | Noix | concassées
+1. Préchauffer le four à 180 °C. Faire fondre le chocolat et le beurre.
+2. Fouetter les œufs et le sucre, ajouter le chocolat, puis la farine et les noix.
+3. Verser dans un moule de 20 cm et cuire 20 à 25 minutes.
+astuce: Une part par personne : le chocolat noir est vert jusqu'à 30 g.
+
+## Salade d'agrumes et de kiwis
+emoji: 🍊
+type: dessert
+temps: 10 min
+portions: 2
+- 2 | Orange
+- 2 | Kiwi
+- 1 c. à c. | Sirop d'érable
+- 1 poignée | Herbes aromatiques | menthe fraîche
+1. Peler les oranges à vif et les couper en rondelles. Éplucher et trancher les kiwis.
+2. Arroser de sirop d'érable et parsemer de menthe ciselée.
+
+## Galettes de riz, cacahuète et banane
+emoji: 🍘
+type: en-cas
+temps: 3 min
+portions: 1
+- 2 | Galettes de riz
+- 1 c. à s. | Beurre de cacahuète
+- 1/2 | Banane (ferme)
+1. Tartiner les galettes de beurre de cacahuète.
+2. Couvrir de rondelles de banane.
+
+## Barres de céréales maison
+emoji: 🍫
+type: en-cas
+temps: 15 min + 1 h au frais
+portions: 8
+- 150 g | Flocons d'avoine
+- 60 g | Beurre de cacahuète
+- 60 ml | Sirop d'érable
+- 40 g | Graines de courge
+- 40 g | Chocolat noir | en pépites
+1. Chauffer doucement le beurre de cacahuète et le sirop d'érable.
+2. Mélanger avec les flocons et les graines, tasser dans un moule chemisé.
+3. Parsemer de pépites de chocolat, réfrigérer 1 heure puis couper en 8 barres.
+astuce: Les barres du commerce contiennent souvent inuline, miel ou fruits secs.
+
+## Smoothie banane et fraise
+emoji: 🥤
+type: en-cas
+temps: 5 min
+portions: 1
+- 1 | Banane (ferme)
+- 65 g | Fraise
+- 200 ml | Lait d'amande
+- 1 c. à s. | Graines de chia
+1. Mixer tous les ingrédients jusqu'à obtenir une texture lisse.
+
+## Huile infusée à l'ail maison
+emoji: 🫒
+type: base
+temps: 10 min
+portions: 8
+- 120 ml | Huile d'olive
+- 3 gousses | Ail | retirées après cuisson
+1. Écraser légèrement les gousses d'ail.
+2. Les chauffer 5 minutes à feu doux dans l'huile, sans les colorer.
+3. Retirer et jeter l'ail, laisser refroidir. Conserver au réfrigérateur et utiliser sous 4 jours.
+astuce: Les fructanes de l'ail ne passent pas dans l'huile : il est essentiel de retirer tous les morceaux.
+
+## Vinaigrette moutarde et ciboulette
+emoji: 🥗
+type: base
+temps: 5 min
+portions: 4
+- 3 c. à s. | Huile d'olive
+- 1 c. à s. | Vinaigre
+- 1 c. à c. | Moutarde
+- 1 c. à s. | Ciboulette | ciselée
+- 1 pincée | Sel et poivre
+1. Fouetter la moutarde avec le vinaigre, le sel et le poivre.
+2. Ajouter l'huile en filet, puis la ciboulette.
+astuce: Remplace l'échalote des vinaigrettes classiques.
+
+## Pesto de basilic sans ail
+emoji: 🌿
+type: base
+temps: 10 min
+portions: 4
+- 40 g | Herbes aromatiques | basilic frais
+- 40 g | Parmesan
+- 1 c. à s. | Pignons de pin
+- 80 ml | Huile infusée à l'ail
+- 1 pincée | Sel et poivre
+1. Mixer le basilic, le parmesan et les pignons.
+2. Ajouter l'huile infusée en filet jusqu'à obtenir une sauce lisse. Saler.
+astuce: Les pignons sont limités à 1 c. à s. par portion : cette recette reste bien en dessous.

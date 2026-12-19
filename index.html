@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>FODMAP — que puis-je manger ?</title>
-  <meta name="description" content="Retrouvez en un coup d'œil les aliments pauvres ou riches en FODMAP, avec les portions.">
+  <meta name="description" content="Retrouvez en un coup d'œil les aliments pauvres ou riches en FODMAP, avec les portions, et des recettes compatibles.">
   <meta name="theme-color" content="#f6f7f5" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#151816" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -38,6 +38,7 @@
     </div>
 
     <div class="collapsible"><div class="collapsible-inner">
+      <div class="for-aliments">
       <div class="row controls">
         <div class="segmented" role="radiogroup" aria-label="Taille de la base">
           <button type="button" role="radio" data-base="1">Essentiel</button>
@@ -46,7 +47,9 @@
         </div>
       </div>
       <div class="chips" id="light-chips" aria-label="Filtres rapides">
+        <button type="button" class="chip switch" id="strict-toggle" role="switch" aria-checked="false" title="Mode strict : seuls les aliments « à volonté » restent verts"><span class="knob" aria-hidden="true"></span>Strict</button>
         <button type="button" class="chip" data-light="v"><span class="pill v"></span>OK</button>
+        <button type="button" class="chip" data-light="y" hidden><span class="pill y"></span>OK dosé</button>
         <button type="button" class="chip" data-light="o"><span class="pill o"></span>Limité</button>
         <button type="button" class="chip" data-light="r"><span class="pill r"></span>À éviter</button>
         <button type="button" class="chip" data-flag="fav">★ Favoris</button>
@@ -56,11 +59,27 @@
         </select>
       </div>
       <div class="chips cats" id="cat-chips" aria-label="Catégories"></div>
+      </div>
+      <div class="for-recettes">
+        <div class="chips" id="rtype-chips" aria-label="Types de recettes"></div>
+        <div class="chips" id="ring-row" aria-label="Filtrer par aliment">
+          <select id="ing-filter" class="chip" aria-label="Filtrer les recettes par aliment">
+            <option value="">🥕 Avec un aliment ▾</option>
+          </select>
+        </div>
+      </div>
     </div></div>
 
   </header>
 
-  <main id="results" aria-live="polite"></main>
+  <!-- Onglets : dans la barre du haut sur ordinateur, en bas de l'écran sur mobile -->
+  <nav class="tabs" aria-label="Sections">
+    <button type="button" class="tab" data-tab="aliments" aria-current="page"><span class="tab-ico" aria-hidden="true">🥕</span><span>Aliments</span></button>
+    <button type="button" class="tab" data-tab="recettes"><span class="tab-ico" aria-hidden="true">🍲</span><span>Recettes</span></button>
+  </nav>
+
+  <main id="results" class="for-aliments" aria-live="polite"></main>
+  <main id="recipes" class="for-recettes" aria-live="polite"></main>
 
   <footer class="foot">
     <p>Outil indicatif, basé sur des sources publiques (notamment les travaux de l'université Monash). Il ne remplace ni l'<a href="https://www.monashfodmap.com/" target="_blank" rel="noopener">app Monash FODMAP</a> ni un·e diététicien·ne.</p>
@@ -94,9 +113,14 @@
       <h3>Les couleurs</h3>
       <ul class="legend">
         <li><span class="pill v"></span><strong>OK</strong> : pauvre en FODMAP à une portion normale.</li>
+        <li><span class="pill y"></span><strong>OK dosé</strong> (mode strict) : OK, mais seulement jusqu'à la quantité indiquée.</li>
         <li><span class="pill o"></span><strong>Limité</strong> : ok en petite quantité ; la portion maximale est indiquée.</li>
         <li><span class="pill r"></span><strong>À éviter</strong> : riche en FODMAP, même en petite portion.</li>
       </ul>
+      <h3>Le mode strict</h3>
+      <p>Activez l'interrupteur <strong>Strict</strong> pour ne garder en vert que les aliments « à volonté ». Ceux qui ne sont OK que jusqu'à une certaine quantité passent en <strong>jaune</strong> : la quantité maximale est indiquée.</p>
+      <h3>Les recettes</h3>
+      <p>L'onglet <strong>Recettes</strong> propose des idées compatibles avec la phase d'élimination : les quantités restent dans les portions vertes par personne. Filtrez par type ou par aliment (« Avec un aliment »), ou ouvrez la fiche d'un aliment et touchez « Voir les recettes ».</p>
       <h3>La portion compte</h3>
       <p>Un même aliment peut être vert à 30 g et rouge à 80 g. Touchez un aliment pour voir le détail des portions.</p>
       <h3>L'effet cumulatif</h3>

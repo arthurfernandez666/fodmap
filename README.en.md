@@ -9,7 +9,7 @@ A free, open-source web app that installs on iPhone and Android and works offlin
 
 [**➜ Open the app**](https://arthurfernandez666.github.io/fodmap/) · [Documentation (FR)](docs/DOCUMENTATION.md) · [Français](README.md)
 
-![MIT License](https://img.shields.io/badge/license-MIT-green) ![PWA](https://img.shields.io/badge/PWA-offline-blue) ![490 foods](https://img.shields.io/badge/foods-490-orange) ![No dependencies](https://img.shields.io/badge/dependencies-0-lightgrey)
+![MIT License](https://img.shields.io/badge/license-MIT-green) ![PWA](https://img.shields.io/badge/PWA-offline-blue) ![490 foods](https://img.shields.io/badge/foods-490-orange) ![31 recipes](https://img.shields.io/badge/recipes-31-yellow) ![No dependencies](https://img.shields.io/badge/dependencies-0-lightgrey)
 
 </div>
 
@@ -17,6 +17,7 @@ A free, open-source web app that installs on iPhone and Android and works offlin
   <img src="docs/img/liste.jpg" width="250" alt="Food list with traffic-light ratings">
   <img src="docs/img/recherche.jpg" width="250" alt="Typo-tolerant search">
   <img src="docs/img/fiche.jpg" width="250" alt="Food detail with serving sizes and alternatives">
+  <img src="docs/img/recettes.jpg" width="250" alt="Recipes filtered by food">
 </p>
 
 > 🇫🇷 **The app interface and food names are currently in French**, as are the main documentation and the data files. Translations are welcome (see [Contributing](#contributing)).
@@ -31,6 +32,8 @@ This app answers one simple question, at the supermarket or the restaurant: *can
 
 - 🔎 **Instant search**, tolerant of typos, accents and synonyms.
 - 🚦 **Traffic light for each food**: ✅ OK, ⚠️ limited (maximum serving shown), ⛔ avoid.
+- 🟡 **Strict mode**: only "eat freely" foods stay green; foods that are OK only up to a given amount turn yellow.
+- 🍲 **31 low FODMAP recipes** (breakfast, mains, starters, desserts, snacks, sauces), filterable by type or by food. Quantities stay within green servings per person.
 - 📋 **Food details**: each serving with its rating, the FODMAP subgroups involved, tips and low FODMAP alternatives.
 - 🧩 **Filters** by category, by rating and by subgroup (fructans, GOS, lactose, excess fructose, sorbitol, mannitol), plus ★ favourites and ⚠️ hidden-FODMAP "traps".
 - 📚 **Three database sizes**: Essential (100 foods), Common (204, default), Complete (490, including dishes and processed foods).
@@ -46,7 +49,7 @@ This app answers one simple question, at the supermarket or the restaurant: *can
 
 ## The data
 
-The 490 foods are described in three easy-to-read text files: [`data/niveau-1.txt`](data/niveau-1.txt), [`niveau-2.txt`](data/niveau-2.txt) and [`niveau-3.txt`](data/niveau-3.txt).
+The 490 foods are described in three easy-to-read text files: [`data/niveau-1.txt`](data/niveau-1.txt), [`niveau-2.txt`](data/niveau-2.txt) and [`niveau-3.txt`](data/niveau-3.txt). Recipes live in [`data/recettes.txt`](data/recettes.txt).
 
 ```
 Avocat | 🥑 | 30 g (1/8 avocat)=v ; 80 g (1/2 avocat)=r:sor | syn: avocats | note: … | alt: … | ?

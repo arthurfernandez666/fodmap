@@ -1,7 +1,7 @@
 /* Service worker : met l'appli en cache pour un usage hors ligne.
    Stratégie « réseau d'abord » avec délai court : la dernière version est servie
    quand le réseau répond vite (< 2,5 s), sinon la copie en cache (hors ligne, réseau faible). */
-const VERSION = 'fodmap-v2';
+const VERSION = 'fodmap-v3';
 const ASSETS = [
   './',
   'index.html',
@@ -11,6 +11,7 @@ const ASSETS = [
   'data/niveau-1.txt',
   'data/niveau-2.txt',
   'data/niveau-3.txt',
+  'data/recettes.txt',
   'icons/icon.svg',
   'icons/icon-192.png',
   'icons/icon-512.png',

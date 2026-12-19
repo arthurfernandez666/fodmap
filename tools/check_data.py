@@ -72,12 +72,59 @@ def main():
             if k not in names and not any(n.startswith(k) for n in names):
                 errors.append("%s alternative introuvable « %s »" % (where, a))
 
+    n_recipes = check_recipes(names, errors)
+
     counts = [sum(1 for f in foods if f[1] <= lv) for lv in (1, 2, 3)]
-    print("Essentiel : %d · Courant : %d · Complet : %d" % tuple(counts))
+    print("Essentiel : %d · Courant : %d · Complet : %d · Recettes : %d" % (tuple(counts) + (n_recipes,)))
     for e in errors:
         print("  ✗", e)
     print("OK" if not errors else "%d problème(s)" % len(errors))
     return 1 if errors else 0
+
+
+RECIPE_TYPES = {"petit-dejeuner", "plat", "entree", "dessert", "en-cas", "base"}
+
+
+def check_recipes(names, errors):
+    """Vérifie data/recettes.txt : champs obligatoires, types et ingrédients connus."""
+    path = os.path.join(DATA, "recettes.txt")
+    if not os.path.exists(path):
+        return 0
+    recipes, cur = [], None
+    with open(path, encoding="utf-8") as fh:
+        for n, line in enumerate(fh, 1):
+            t = line.strip()
+            where = "recettes.txt:%d" % n
+            if not t or (t.startswith("#") and not t.startswith("## ")):
+                continue
+            if t.startswith("## "):
+                cur = {"title": t[3:].strip(), "where": where, "meta": {}, "ing": 0, "steps": 0}
+                recipes.append(cur)
+            elif cur is None:
+                errors.append("%s ligne hors recette" % where)
+            elif t.startswith("- "):
+                parts = [x.strip() for x in t[2:].split("|")]
+                if len(parts) < 2:
+                    errors.append("%s ingrédient mal formé : %s" % (where, t))
+                elif norm(parts[1]) not in names:
+                    errors.append("%s ingrédient inconnu « %s »" % (where, parts[1]))
+                cur["ing"] += 1
+            elif re.match(r"^\d+\.\s", t):
+                cur["steps"] += 1
+            elif ":" in t:
+                k, v = t.split(":", 1)
+                cur["meta"][k.strip()] = v.strip()
+            else:
+                errors.append("%s ligne non reconnue : %s" % (where, t))
+    for r in recipes:
+        for k in ("emoji", "type", "temps", "portions"):
+            if k not in r["meta"]:
+                errors.append("%s « %s » : champ « %s » manquant" % (r["where"], r["title"], k))
+        if r["meta"].get("type") and r["meta"]["type"] not in RECIPE_TYPES:
+            errors.append("%s « %s » : type inconnu « %s »" % (r["where"], r["title"], r["meta"]["type"]))
+        if not r["ing"] or not r["steps"]:
+            errors.append("%s « %s » : ingrédients ou étapes manquants" % (r["where"], r["title"]))
+    return len(recipes)
 
 
 if __name__ == "__main__":
